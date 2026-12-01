@@ -2,7 +2,9 @@
 
 Állapot: Munkadokumentum; a benne jelölt szerzői döntések jóváhagyottak
 
-Utolsó frissítés: 2026-11-05
+Utolsó frissítés: 2026-12-01
+
+A kötelező nyelvi szabályok (tükörfordítás tilalma, névsorrend, írásmód, tények) az `AGENTS.md` „Nyelv és szöveg” szakaszában vannak; ez a fájl a hangot és a szövegírási elveket rögzíti.
 
 ## A brief szerinti irány
 Magyarul tegező, meleg, pontos, szemlélődő, finom öniróniával. Első személy: „felhívlak”, „én viszem”. A „Szasa” becenév ne szerepeljen. Írásmód: Tai Chi, csillagtúra, zarándoklat. Tartományok: 17–31 km.

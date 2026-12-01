@@ -7,8 +7,24 @@ Mindkét agent a repóban tárolt döntésekből és állapotból dolgozik. Indu
 1. `agy/dontesnaplo.md`
 2. `agy/munkamenet-es-allapot.md`
 3. `agy/00-iranytu.md`, majd a feladathoz tartozó ajánlati vagy főoldali anyagot.
+4. Szöveges munka előtt az `agy/kozos/markahang.md` fájlt és az alábbi „Nyelv és szöveg” szakaszt.
 
 A későbbi egyértelmű szerzői pontosítás elsőbbséget élvez. A régi hiánylistákat dátumuk szerint kezeld; egy történeti brief nem írja felül a már elkészült és igazolt elemeket.
+
+## Nyelv és szöveg
+
+A szerző kérése (2026-12-01): a Codex és a Claude Code ugyanezekből a szabályokból dolgozik. Minden látogatónak szóló szövegre vonatkoznak, a gombfeliratra, hibaüzenetre, metaadatra és képleírásra (alt) is.
+
+- **Nincs tükörfordítás angolból.** A magyar ember nem „tart embereket”, nem „tart teret”, nem „veszi a lehetőséget”, és nem keres „teret magának”. Helyette: felelősséget vállal, ügyeket visz, figyel másokra, megragadja a lehetőséget. Amikor arról van szó, hogy valakinek nem jut ideje önmagára, akkor az időt, az önuralmat és az önbecsülést nevezd meg. Próba: ha egy mondat angolul természetesebben hangzana, írd át.
+- **Nevek:** a Fák Bölcsessége nyilvános anyagaiban a nő neve áll elöl: Molnár Szilvia és Sarkadi Sándor. A „Szasa” becenév ezen az oldalon nem szerepel (lásd márkahang).
+- **Írásmód:** Tai Chi, soha nem „Thai Chi”. A „praxisalapú” szót ne cseréld „gyakorlati”-ra.
+- **Tények:** Sándor 12 éve kísér zarándokokat, legalább ezer embert vitt úton. A zarandoklat.com nagyjából tizenöt éves múltja Sebők Zsolté, ne tulajdonítsd Sándornak.
+- **Állítások:** nincs gyógyító vagy egészségügyi ígéret, „átalakulás”, kitalált szám, vélemény vagy idézet, és ellenőrzött adat nélkül nincs sürgetés vagy helyszűke.
+- **A szerző szövege:** módosításnál csak a kért részt változtasd. A megszólítást, a szóhasználatot és a saját képeit ne simítsd át általános marketingnyelvre.
+
+## Kiegészítők
+
+Pluginokat és skilleket csak a szerző jóváhagyásával használunk, és ha egyet használunk, mindkét agentben ugyanazt, hogy a kód azonos elvek szerint készüljön. Olyan kiegészítő nem írhat a repóba, amely saját `AGENTS.md`-t, `CLAUDE.md`-t vagy külön terv- és döntésnaplót hoz létre: a közös állapot helye az `agy/` mappa.
 
 ## Git és együttműködés
 
@@ -31,6 +47,7 @@ A szerző ebben a munkamenetben kifejezetten új ágat kért: `codex/eletutak-la
 ## Kód és működés
 
 - Egyszerű HTML/CSS/JavaScript és Vite, Node.js 24 ajánlott. Főoldal: `index.html`, `src/main.js`, `src/style.css`.
+- A legegyszerűbb működő megoldás az elsődleges: előbb natív HTML-elem és CSS, csak utána saját komponens vagy könyvtár. Új függőséget csak indoklással vegyél fel, az indoklás az átadásba vagy az állapotfájlba kerül.
 - Landingforrás: `src/landing/`. A `scripts/render-landing.mjs` készíti a négy nyelvi HTML-t; a generált landing-HTML helyett a forrást szerkeszd.
 - A főoldal a személyt, szemléletet és tevékenységeket mutatja be; a konkrét ajánlatok külön landingekre vezetnek. **2026-11-16 óta a főoldal, a Tai Chi és az új magyar Életutak is éles a saját domainen.** A közös ág további módosítása ettől nem válik automatikusan élessé. Kiadási átadás: `agy/atadas/claude-2026-11-16-elesites.md`.
 - Vizuális referencia az elfogadott első erdei változat: napsütötte erdő, finom zöld átmenetek, jól olvasható szöveg. Fontos a mobilos és nagyított szöveges nézet.

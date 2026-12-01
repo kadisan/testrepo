@@ -2,6 +2,8 @@
 
 Utolsó frissítés: 2026. november 12.
 
+**2026. december 1.:** a közös munkaág a `site/csendes-konyv`. Az alábbi november 12-i fejléc történeti; a legfrissebb állapot a fájl végén olvasható.
+
 **Aktuális megvalósítás ezen az ágon:** `site/chatgpt-figyelemvezetes`, kiinduló Claude-commit `3312e9a`. Az új nyitás, az előrehozott négy kapu, az olvashatóság és a célzott Tai Chi-jelzés ezen az ágon olvasható. A korábbi Claude-bejegyzések dátumozott előzmények, nem új hiánylisták.
 
 ## Közös kiinduló ág
@@ -559,3 +561,7 @@ Végleges alkalmazásforrás: `94a346e1f957be7adcb658b24bd488abf22f9744`. Előn�
 A közvetlen GYIK-horgonyra igazítás a betűk és az oldal beérkezése után a következő képkockában történik, így a böngésző újratöltési görgetés-visszaállítása nem írja felül. A végső két célzott próba 2/2 sikeres. A teljes végleges build öt helyi nézete és az öt tényleges HTTPS-nézet is sikeres, beleértve a mobilos közvetlen GYIK-újratöltést, a JavaScript nélküli működő kérdést és a kétszeres mobilos szöveget. A csomagárak és bontások, képek, nevek helyesek; nincs kilógás, böngészőhiba, hibás erőforrás vagy valódi beküldés. A szerzőnek küldött közvetlen panelhorgony mobilos megérkezése külön igazolva. A HTTPS-panel asztali képe vizuálisan is ellenőrizve.
 
 Az éles `sarkadi-site` változatlanul `a7818d42-f800-4258-b257-a79c8759d85c` (100%); a külön előnézet utáni API-összevetés ezt igazolja. A saját domain, a levelezés és a fogadói API nem módosult. **A konkrét előnézet szerzői jóváhagyása a következő lépés; élesítés még nem történt.**
+
+## 2026-12-01 — Claude: közös agentkontextus
+
+A `CLAUDE.md` mostantól `@AGENTS.md` importtal tölti be a közös szabályokat, így a Claude Code és a Codex ugyanazt a fájlt olvassa. A korábbi `CLAUDE.md` saját munkaágat és `site/prototipus` kiindulást írt elő, ez ellentmondott az `AGENTS.md` egy közös ágas szabályának; a `README.md` „Közös munka” szakaszában ugyanezt javítottuk. Az `AGENTS.md` új szakaszai: „Nyelv és szöveg” és „Kiegészítők”, a „Kód és működés” alatt az egyszerűségi elv. Alkalmazáskód, teszt és éles telepítés nem változott.

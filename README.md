@@ -73,7 +73,7 @@ A kimenet `deploy/eles-cloudflare/`. Ez a csomag csak az Életutak aloldalt tart
 
 ## Közös munka
 
-A két agent saját munkaágon dolgozik a `site/prototipus` azonos kiinduló commitjából. A repóban legyen a közös döntés és állapot; a chatelőzmény nem helyettesíti ezeket. Új tényleges döntésnél a döntésnaplót, befejezett munkánál az állapotfájlt frissítsük. Az összefésüléskor mindkét agent bejegyzéseit őrizzük meg.
+A 2026. november 13-i szerzői döntés óta a két agent egy közös munkaágon, a `site/csendes-konyv`-on dolgozik; a szabályok az [AGENTS.md](AGENTS.md)-ben vannak. A repóban legyen a közös döntés és állapot; a chatelőzmény nem helyettesíti ezeket. Új tényleges döntésnél a döntésnaplót, befejezett munkánál az állapotfájlt frissítsük. Az összefésüléskor mindkét agent bejegyzéseit őrizzük meg.
 
 A helyi képernyőképes auditok, privát átadások, munkakörnyezet-beállítások és hitelesítési adatok nem részei a forráscommitnak. A régi tervezési dokumentumok dátumozott munkaváltozatok: az aktuális állapot és a későbbi szerzői pontosítás az elsődleges.
 

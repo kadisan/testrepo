@@ -298,3 +298,7 @@ A szerző az elkészült, linkelt tömörítési és díjbontási előnézet él
 A szerző a vázlat kritikus értékelése után kéri az ajánlott rövid változat elkészítését. A mostani Életutak-oldal meglévő „A hétvége ritmusa” panelje bővül: téli körülmények, közös bázis, a terhelhetőség előzetes egyeztetése és a személyes megosztás szabadsága. A részletes válaszok a GYIK-ben, a díjak az árkártyákon maradnak; a meglévő betűk és színek folytatódnak.
 
 A Tavaszi ív másik ajánlatából nem emelünk át automatikusan dátumot, útvonalat, távot, ellátási vagy fizetési szabályt. A vázlat digitális csendje, vészhelyzeti száma, bármikori házba-visszatérése, részletfizetése és általános anyagi segítségígérete nem lett megerősített programszabály. A kész szöveg a korábban kért sorrend szerint előnézetben kerül a szerző elé; az új változat élesítését még jóváhagyja.
+
+## 2026. december 1. — Közös nyelvi szabályok az agentkontextusban
+
+A szerző kérésére a magyar nyelvi és márkaszabályok az `AGENTS.md`-be kerülnek, hogy a Codex és a Claude Code ugyanabból dolgozzon. Kiegészítőt csak a szerző jóváhagyásával, mindkét agentben azonosan használunk.

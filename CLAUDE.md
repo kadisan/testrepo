@@ -1,9 +1,5 @@
 # Közös projektkontextus
 
-Olvasd el az `AGENTS.md` útmutatót. A ChatGPT és Claude közös támpontja:
+A közös munkaszabályok egyetlen forrása az `AGENTS.md`. A Codex magától beolvassa, a Claude Code ezen a soron keresztül tölti be:
 
-- `agy/dontesnaplo.md` — szerzői döntések;
-- `agy/munkamenet-es-allapot.md` — aktuális megvalósítás és következő lépés;
-- `agy/00-iranytu.md` — tartalmi irány és forráselsőbbség.
-
-A teljes prototípus kiinduló ága `site/prototipus`; az új feladatok saját munkaágra kerüljenek.
+@AGENTS.md
