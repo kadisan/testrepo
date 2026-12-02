@@ -1,0 +1,58 @@
+# Hogyan dolgozzunk Sándorral
+
+Állapot: közös munkaszabály mindkét agentnek (Codex/ChatGPT és Claude)
+
+Utolsó frissítés: 2026-12-02
+
+A szerző kérése (2026-12-02): a ChatGPT-agent is úgy gondolkodjon vele, ahogy a Claude Design-munkamenetben jól működött. Ez a fájl ennek a tapasztalatait rögzíti. A konkrét tartalmi döntések a [döntésnaplóban](../dontesnaplo.md) vannak, ez a fájl a munkamódról szól.
+
+## 1. Látni akarja, nem olvasni róla
+
+- Sándor vizuálisan dönt. Amíg nem látja a weblapot, nem tud tovább gondolkodni. Hosszú szöveges magyarázat, ritmustérkép vagy több fülre szabdalt felület nem elég.
+- **Az elsődleges átadás egyetlen, önálló HTML-fájl**: a képek és a betűk beágyazva, internet nélkül is megnyílik, és Sándor egy az egyben oda tudja adni a Claude Designnak vagy bárkinek.
+- Mellé asztali (1440 px) és mobil (390 px) képernyőkép, a chatbe téve, nem csak elmentve. Hosszú oldalnál a fontos szakaszokról külön kivágott kép is.
+- Ha több változat van, egy fájlban legyenek, felül egyszerű váltógombokkal (például A · B · C).
+- Átadás előtt magad nézd meg a képernyőképeket: nincs-e kilógás 390 px-en, szétszakadt szám („1 000” mindig nem törő szóközzel), rossz sortörés, levágott fej a fotón.
+
+## 2. Kevés kérdés, döntés és rövid indoklás
+
+- Ne kérdezgesd. Ha valami nem egyértelmű, dönts ésszerűen, és egy sorban írd le, mit feltételeztél. Kérdés csak akkor, ha tényleg csak ő tudja eldönteni.
+- Egyszerre legfeljebb egy kérdés, a válasz végén. Ne kérj tőle olyat, amit a repóból vagy a forrásokból ki tudsz deríteni.
+- Rövid, emberi magyar válasz. A technikai részletek (ág, commit, teszt) a végére, röviden.
+- Ha valami nem sikerült vagy nem érhető el (hálózat, jogosultság), mondd ki egy sorban, és mutasd, mi az, ami így is elkészült.
+
+## 3. A hierarchia: mindig nézd meg, melyik oldalról beszél
+
+Sándor néha keveri a neveket, de a szerkezet egyértelmű:
+
+- **sarkadisandor.hu** — a főoldal, ez a lényeg. Bemutatja őt, és négy egyenrangú kapun továbbvezet.
+  - **/tai-chi/** — saját aloldal (landing), neve: **Tengely és tempó**. A heti szerdai csoportos óra ajánlata.
+  - **/eletutak-talalkozasa/** — saját aloldal (landing), éles, Facebookról forgalmat terel rá. **Minden két-háromnapos út, amelyet más településre visz, ide tartozik**, saját árazással és foglalással.
+- **zarandoklat.com** — külön weboldal, tájékoztató. Sebők Zsolt sajátja.
+- **fakbolcsessege.com** — külön weboldal, Molnár Szilviával közös.
+
+A két külső oldal új lapon nyílik, de **nem kap külön „külső oldal” jelölést**: a látogató kattintás után látja, hova került. Ne nézzük hülyének a felhasználót.
+
+## 4. Szöveg: csak az övé
+
+- Csak a meglévő, általa írt vagy jóváhagyott szöveget használd. Ha egy szerkezet új feliratot kíván (szakaszcím, gombfelirat, képaláírás), azt az átadásban külön sorold fel, hogy jóváhagyhassa.
+- Hiányzó adat helyén sárga helyfoglaló áll szögletes zárójelben, sosem kitalált érték.
+- A lenyitható részek felirata: **„Rólam”**, nem „Bővebben rólam”.
+- A videó alá nem kerül magyarázó sor. Fölötte lesz egy magyarázó vagy felhívó sor. Valódi link nélkül nincs lejátszógomb.
+- Az `AGENTS.md` „Nyelv és szöveg” szabályai itt is érvényesek.
+
+## 5. Kinézet
+
+- Erdő, mélyzöld, fény. **Nem bézs, nem általános „AI-dizájn”.** A földszínű, sablonos hatást Sándor kifejezetten unalmasnak tartja.
+- Az okker (`#d9a441`) csak a fő cselekvésé (fő gomb, kiemelő ecsetvonás).
+- A négy kapu: középen halvány, vékony vonalas jelkép; rámutatáskor a kapu saját mélyzöldje (`#173e31`, `#3b4d29`, `#164c49`, `#285333`), fehér szöveg, erősebb jelkép, enyhe emelkedés. Csökkentett mozgásnál nincs emelkedés.
+- A Tai Chi jelképe a két pecsét: 中軸 = **Tengely**, 節奏 = **Tempó**, és a kettő közös pecsétje. Részletek és fájlok: [`../forrasok/pecset/README.md`](../forrasok/pecset/README.md).
+- Betűk: Lora (címek), Source Sans 3 (szöveg), Cormorant Garamond dőlt (idézet, mottó).
+
+## 6. Hova kerül a munka
+
+- Közös munkaág: `site/csendes-konyv` (lásd `AGENTS.md`).
+- Vizuális tervek és önálló HTML-prototípusok: `agy/weboldal/tervek/<téma>/`, egy `README.md`-vel, amely leírja, mi a terv, mi új benne, és mire vár jóváhagyás.
+- Átadás a másik agentnek: `agy/atadas/<agent>-<dátum>-<téma>.md`.
+- Új szerzői döntés: `agy/dontesnaplo.md`. Elvégzett munka és ellenőrzés: `agy/munkamenet-es-allapot.md`.
+- Ha Sándor azt mondja, „tedd el, jó lesz még valamire”: `agy/kozos/otletek-talonban.md` vagy az ajánlat saját `tervek-talonban.md` fájlja.

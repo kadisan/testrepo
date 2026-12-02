@@ -565,3 +565,9 @@ Az éles `sarkadi-site` változatlanul `a7818d42-f800-4258-b257-a79c8759d85c` (1
 ## 2026-12-01 — Claude: közös agentkontextus
 
 A `CLAUDE.md` mostantól `@AGENTS.md` importtal tölti be a közös szabályokat, így a Claude Code és a Codex ugyanazt a fájlt olvassa. A korábbi `CLAUDE.md` saját munkaágat és `site/prototipus` kiindulást írt elő, ez ellentmondott az `AGENTS.md` egy közös ágas szabályának; a `README.md` „Közös munka” szakaszában ugyanezt javítottuk. Az `AGENTS.md` új szakaszai: „Nyelv és szöveg” és „Kiegészítők”, a „Kód és működés” alatt az egyszerűségi elv. Alkalmazáskód, teszt és éles telepítés nem változott.
+
+## 2026-12-02 — Claude: vizuális tervek, pecsétek, közös munkamód
+
+A szerző kérésére a Claude Design-munkamenet anyagai és tapasztalatai a repóba kerültek, hogy a ChatGPT-agent is ugyanígy dolgozhasson vele. Új: `agy/kozos/egyuttmukodes-a-szerzovel.md` (munkamód), `agy/weboldal/tervek/tai-chi-pecsetes/` (a Tai Chi-oldal pecsétes terve, önálló HTML), `agy/forrasok/pecset/` és `public/images/taichi/pecset/` (a Tengely és tempó pecsétek), `agy/weboldal/iranyok/harom-irany-2026-11-13/` (a november 13-i A/B/C főoldali irányok, történeti). Az `AGENTS.md` olvasási sorrendje és új „Munka a szerzővel” szakasza erre mutat. Átadás: `agy/atadas/claude-2026-12-02-design-es-egyuttmukodes.md`.
+
+Ellenőrzés: a Tai Chi-terv Playwrighttal 1440 és 390 px-en; nincs vízszintes kilógás, hibás kép vagy böngészőhiba, a képnéző és a szerda-választó működik. Alkalmazáskód, teszt és éles telepítés nem változott; a terv nincs beépítve. Következő lépés: a szerző jóváhagyása után a pecsétek beépítése a mostani `tai-chi/index.html`-be, a mostani szöveg megtartásával.

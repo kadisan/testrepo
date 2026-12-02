@@ -8,6 +8,7 @@ Mindkét agent a repóban tárolt döntésekből és állapotból dolgozik. Indu
 2. `agy/munkamenet-es-allapot.md`
 3. `agy/00-iranytu.md`, majd a feladathoz tartozó ajánlati vagy főoldali anyagot.
 4. Szöveges munka előtt az `agy/kozos/markahang.md` fájlt és az alábbi „Nyelv és szöveg” szakaszt.
+5. Mielőtt a szerzőnek bármit megmutatsz: `agy/kozos/egyuttmukodes-a-szerzovel.md`.
 
 A későbbi egyértelmű szerzői pontosítás elsőbbséget élvez. A régi hiánylistákat dátumuk szerint kezeld; egy történeti brief nem írja felül a már elkészült és igazolt elemeket.
 
@@ -21,6 +22,15 @@ A szerző kérése (2026-12-01): a Codex és a Claude Code ugyanezekből a szab�
 - **Tények:** Sándor 12 éve kísér zarándokokat, legalább ezer embert vitt úton. A zarandoklat.com nagyjából tizenöt éves múltja Sebők Zsolté, ne tulajdonítsd Sándornak.
 - **Állítások:** nincs gyógyító vagy egészségügyi ígéret, „átalakulás”, kitalált szám, vélemény vagy idézet, és ellenőrzött adat nélkül nincs sürgetés vagy helyszűke.
 - **A szerző szövege:** módosításnál csak a kért részt változtasd. A megszólítást, a szóhasználatot és a saját képeit ne simítsd át általános marketingnyelvre.
+
+## Munka a szerzővel
+
+A szerző kérése (2026-12-02): mindkét agent ugyanúgy dolgozzon vele. Részletek: `agy/kozos/egyuttmukodes-a-szerzovel.md`.
+
+- Sándor vizuálisan dönt. Tervet **egyetlen önálló HTML-fájlként** adj át (beágyazott képek és betűk), asztali és mobil képernyőképpel együtt, a chatben.
+- Kevés kérdés: dönts ésszerűen, és egy sorban írd le, mit feltételeztél.
+- Hierarchia: a `sarkadisandor.hu` a főoldal; saját aloldalai a `/tai-chi/` („Tengely és tempó”) és az `/eletutak-talalkozasa/` (minden két-háromnapos, más településre vitt út). A `zarandoklat.com` és a `fakbolcsessege.com` külön weboldal, új lapon nyílik, külön jelölés nélkül.
+- Új feliratot ne írj észrevétlenül: sorold fel az átadásban jóváhagyásra.
 
 ## Kiegészítők
 

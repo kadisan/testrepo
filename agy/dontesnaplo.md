@@ -302,3 +302,15 @@ A Tavaszi ív másik ajánlatából nem emelünk át automatikusan dátumot, út
 ## 2026. december 1. — Közös nyelvi szabályok az agentkontextusban
 
 A szerző kérésére a magyar nyelvi és márkaszabályok az `AGENTS.md`-be kerülnek, hogy a Codex és a Claude Code ugyanabból dolgozzon. Kiegészítőt csak a szerző jóváhagyásával, mindkét agentben azonosan használunk.
+
+## 2026. december 2. — Claude Design-munkamenet: pontosítások és közös munkamód
+
+A szerző pontosításai a Claude Design-munkamenetben:
+
+- **Hierarchia:** a `sarkadisandor.hu` a főoldal. Saját aloldalai (landingjei): `/tai-chi/` („Tengely és tempó”) és `/eletutak-talalkozasa/`. A `zarandoklat.com` és a `fakbolcsessege.com` külön weboldal. A Tai Chi-oldal és a főoldal együtt fut.
+- **Életutak találkozása:** éles, Facebookról forgalmat terel rá. Minden két-háromnapos út, amelyet más településre visz, ide tartozik, saját árazással és foglalással.
+- **Kapuk:** a külső oldalak új lapon nyílnak, de nem kapnak külön „külső oldal” jelölést.
+- **Lenyitható részek felirata:** „Rólam”, nem „Bővebben rólam”.
+- **Videó:** alatta nem lesz magyarázó sor; fölötte lesz egy magyarázó vagy felhívó sor. Valódi link nélkül nincs lejátszógomb.
+- **Tengely és tempó jelképe:** a szerző által átadott pecsétek: 中軸 = Tengely, 節奏 = Tempó, és a kettő közös pecsétje (`agy/forrasok/pecset/`). A Tai Chi-oldali felhasználásuk terv, jóváhagyásra vár.
+- **Közös munkamód:** a ChatGPT-agent is úgy dolgozzon vele, mint a Claude Design-munkamenetben: önálló HTML és képernyőkép, kevés kérdés (`agy/kozos/egyuttmukodes-a-szerzovel.md`).
