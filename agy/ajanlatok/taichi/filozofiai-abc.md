@@ -72,3 +72,9 @@ A PDF 16. oldalának saját módszertani szintézise: függőleges tengely; elen
 - A szöveges és vizuális ABC egyaránt újrafelhasználható munkatár, nem végleges oldal. A következő látványterven külön jelöld az új szövegeket.
 
 Kapcsolódó szabályok: [márkahang](../../kozos/markahang.md), [vizuális brief](../../weboldal/vizualis-munka-brief.md).
+
+
+## 7. Kapcsolódó háttéranyagok (2026-12-02)
+
+- [Ken Wilber – integrál filozófiai háttér](integral-filozofia-wilber.md): AQAL, négy kvadráns, fejlődés, integrál életpraxis, kritikai kontroll és saját Tai Chi-alkalmazási példák.
+- [Tudástár és ingyenes anyagok](tudastar-es-ingyenes-anyagok.md): Vadas Mihály referenciája és a GitHub–Cloudflare közzétételi javaslat.
