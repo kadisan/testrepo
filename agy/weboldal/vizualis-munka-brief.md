@@ -52,9 +52,10 @@ Kiindulópont:
   - lehetőleg 300 KB alatt.
 - **README:** minden képhez kell a magyar képleírás (alt). Idegen képhez forrásjelölés kell.
 
-## Arculat — kötött
+## Arculat — szerzői felülírás (2026-12-02)
 
-- **Irány:** erdő, mélyzöld, fény. **Nem bézs, nem sablonos „AI-dizájn”.**
+- **A Tai Chi-aloldalon a korábbi kötelező zölddominancia megszűnik.** A szerző a három kincs tusfestészeti képvilágából kiindulva vizuális próbákon, a vizuális munkatárssal együtt kívánja kialakítani az arculatot. A zöld csak itt-ott felbukkanó, halvány árnyalat legyen. A törtfehér papír, tusfekete, ködszürke és cinóbervörös megengedett kiindulópont, nem végleges színrendszer.
+- A lenti korábbi zöld színértékek történeti referenciák a Tai Chi-aloldalhoz, nem kötelező előírások. A többi oldal arculata nem változik ettől. Új vizuális döntéshez látványterv és szerzői jóváhagyás szükséges.
 - **Színek:**
   - háttér `#eef5ef` / `#e3eee5`;
   - szöveg `#203e32` / `#516c5c`;
