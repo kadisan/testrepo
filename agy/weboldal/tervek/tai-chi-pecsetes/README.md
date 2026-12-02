@@ -2,6 +2,8 @@
 
 Készült: 2026-12-02, Claude (Claude Design-munkamenet). Állapot: **terv, szerzői jóváhagyásra vár. Nem éles, nincs beépítve.**
 
+> **Színei elavultak (2026-12-02 késő délután):** a szerző a Tai Chi-aloldalon feloldotta a kötelező zöldet. Az új kiindulópont a törtfehér papír, a tusfekete, a ködszürke és a cinóbervörös (lásd `agy/weboldal/vizualis-munka-brief.md`). Ebből a tervből a szerkezet, a sorrend, a képnéző, a szerda-választó és a pecsétek elhelyezése vehető át; a zöld sávok nem.
+
 ## Mi ez
 
 `tai-chi-pecsetes.html` — a `/tai-chi/` („Tengely és tempó”) oldal újrarajzolt változata egyetlen önálló HTML-fájlban, a képek és a betűk beágyazva. Böngészőben megnyílik, és a szerző a Claude Designnak is ezt adja oda. A képnéző és a szerda-választó működik, az űrlap nem küld adatot.

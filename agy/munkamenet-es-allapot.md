@@ -580,3 +580,7 @@ A szerző kérésére elkészült az `agy/weboldal/vizualis-munka-brief.md`: mit
 ### 2026-12-02 — ChatGPT/Rodu: filozófiai ABC
 
 A szerző kérésére elkészült az `agy/ajanlatok/taichi/filozofiai-abc.md`: az *A mozdulat belső élete* (2026-12-01, v1.0, 18 oldal) PDF-ből válogatott öt pontos idézet, 17 fogalom, a három kincs és a hét oktatási modul kapcsolata, forráskritika és felhasználási szabályok. Szerzői meghatározás: integrált Tai Chi-oktató, integrál szemlélet, Integrál Flow, Integrált Tai Chi és Integrált Qigong; a bemutatkozás végleges mondata jóváhagyásra vár. A vizuális brief közvetlenül hivatkozik az új fájlra. Ez szerkesztési alap, nem éles webszöveg; az alkalmazáskód és az éles oldal változatlan. Következő: a Fák Bölcsessége weboldal ügyfélbarát vizuális megoldásainak vizsgálata, majd látványterv.
+
+### 2026-12-02 — Claude: összhang a Tai Chi arculati felülírással
+
+A szerző Tai Chi-aloldali arculati felülírása bekerült a döntésnaplóba. Az `egyuttmukodes-a-szerzovel.md` „Kinézet” része jelzi a kivételt; a pecsét-README már nem tiltja a papírhátteret; a pecsétes Tai Chi-terv README-je jelzi, hogy a színei elavultak, a szerkezete átvehető. A vizuális brief és a filozófiai ABC nem változott. Nyitott: a három kincs képei és a sziluett-munkapéldányok nincsenek a tárolóban; a saját generált képek forrásjelöléssel az `agy/forrasok/` alá kerülhetnek.

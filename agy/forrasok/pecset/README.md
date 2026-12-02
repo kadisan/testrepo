@@ -16,7 +16,7 @@ A szerző adta át 2026-12-02-án: „ez a Tengely és Tempó kifejezések”.
   - `tengely.webp`, `tempo.webp` — a két külön pecsét
   - `pecset-64.png` — kis méret böngészőfül-ikonhoz
 
-A kivágásnál csak a papírt vettük le: a tus vörös színe (`#ba2a16` körül) és a pecsét saját textúrája megmaradt. Ne színezd át, és ne tedd vissza papírszínű dobozba. Világos zöld és mélyzöld háttéren is jól olvasható, mert a közös pecsétben az írásjegyek átlátszók.
+A kivágásnál csak a papírt vettük le: a tus vörös színe (`#ba2a16` körül) és a pecsét saját textúrája megmaradt. Ne színezd át. Világos zöld, mélyzöld és a Tai Chi-aloldal törtfehér papírháttere előtt is jól olvasható, mert a közös pecsétben az írásjegyek átlátszók. Papírháttérre a kivágott változatot tedd, ne az eredeti fotót, mert annak saját papírszíne eltérhet az oldalétól.
 
 ## Felhasználás (javaslat, jóváhagyásra vár)
 

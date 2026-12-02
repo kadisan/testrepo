@@ -44,6 +44,7 @@ A két külső oldal új lapon nyílik, de **nem kap külön „külső oldal”
 ## 5. Kinézet
 
 - Erdő, mélyzöld, fény. **Nem bézs, nem általános „AI-dizájn”.** A földszínű, sablonos hatást Sándor kifejezetten unalmasnak tartja.
+- **Kivétel a Tai Chi-aloldal (szerzői felülírás, 2026-12-02):** ott a zöld nem kötelező, csak halványan, itt-ott jelenik meg. A kiindulópont a három kincs tusfestészeti képvilága: törtfehér papír, tusfekete, ködszürke, cinóbervörös. Ez kísérleti irány, nem végleges paletta, és a többi oldalt nem érinti. Részletek: [`../weboldal/vizualis-munka-brief.md`](../weboldal/vizualis-munka-brief.md), [`../ajanlatok/taichi/filozofiai-abc.md`](../ajanlatok/taichi/filozofiai-abc.md).
 - Az okker (`#d9a441`) csak a fő cselekvésé (fő gomb, kiemelő ecsetvonás).
 - A négy kapu: középen halvány, vékony vonalas jelkép; rámutatáskor a kapu saját mélyzöldje (`#173e31`, `#3b4d29`, `#164c49`, `#285333`), fehér szöveg, erősebb jelkép, enyhe emelkedés. Csökkentett mozgásnál nincs emelkedés.
 - A Tai Chi jelképe a két pecsét: 中軸 = **Tengely**, 節奏 = **Tempó**, és a kettő közös pecsétje. Részletek és fájlok: [`../forrasok/pecset/README.md`](../forrasok/pecset/README.md).

@@ -314,3 +314,7 @@ A szerző pontosításai a Claude Design-munkamenetben:
 - **Videó:** alatta nem lesz magyarázó sor; fölötte lesz egy magyarázó vagy felhívó sor. Valódi link nélkül nincs lejátszógomb.
 - **Tengely és tempó jelképe:** a szerző által átadott pecsétek: 中軸 = Tengely, 節奏 = Tempó, és a kettő közös pecsétje (`agy/forrasok/pecset/`). A Tai Chi-oldali felhasználásuk terv, jóváhagyásra vár.
 - **Közös munkamód:** a ChatGPT-agent is úgy dolgozzon vele, mint a Claude Design-munkamenetben: önálló HTML és képernyőkép, kevés kérdés (`agy/kozos/egyuttmukodes-a-szerzovel.md`).
+
+## 2026. december 2. (délután) — Tai Chi-aloldal: arculati felülírás
+
+A szerző a Tai Chi-aloldalon („Tengely és tempó”) feloldja a kötelező zölddominanciát. Az arculatot a három kincs (Jing, Qi, Shen) tusfestészeti képvilágából kiindulva, vizuális próbákon, a vizuális munkatárssal együtt alakítja ki. A zöld csak halványan, itt-ott jelenik meg. Kiindulópont: törtfehér papír, tusfekete, ködszürke, cinóbervörös; ez kísérleti irány, nem végleges színrendszer. A főoldal és a többi ajánlat arculata nem változik. Új vizuális döntéshez látványterv és szerzői jóváhagyás kell. Szerzői meghatározás: integrált Tai Chi-oktató (integrál szemlélet, Integrál Flow, Integrált Tai Chi, Integrált Qigong); a bemutatkozás végleges mondata jóváhagyásra vár. Forrás: `agy/weboldal/vizualis-munka-brief.md`, `agy/ajanlatok/taichi/filozofiai-abc.md`.
