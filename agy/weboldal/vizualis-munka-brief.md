@@ -84,6 +84,8 @@ Kiindulópont:
 
 ## Szöveg
 
+- **Filozófiai ABC / mondatbank:** [`agy/ajanlatok/taichi/filozofiai-abc.md`](../ajanlatok/taichi/filozofiai-abc.md). A vizuális ABC párja; elsődleges nyelvi és filozófiai forrás a Tai Chi-aloldal tervezéséhez. Az integrált oktatói identitás szerzői pontosítása és a jóváhagyási szabályok is itt találhatók.
+
 - Csak Sándor meglévő szövegét használd. Új feliratot a README-ben sorolj fel jóváhagyásra; hiányzó adat helyén `[helyfoglaló]` áll.
 - Tai Chi, soha nem „Thai”. Nincs gyógyító ígéret, kitalált szám vagy sürgetés.
 - A lenyitható rész felirata „Rólam”.
