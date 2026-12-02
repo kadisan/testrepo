@@ -571,3 +571,7 @@ A `CLAUDE.md` mostantól `@AGENTS.md` importtal tölti be a közös szabályokat
 A szerző kérésére a Claude Design-munkamenet anyagai és tapasztalatai a repóba kerültek, hogy a ChatGPT-agent is ugyanígy dolgozhasson vele. Új: `agy/kozos/egyuttmukodes-a-szerzovel.md` (munkamód), `agy/weboldal/tervek/tai-chi-pecsetes/` (a Tai Chi-oldal pecsétes terve, önálló HTML), `agy/forrasok/pecset/` és `public/images/taichi/pecset/` (a Tengely és tempó pecsétek), `agy/weboldal/iranyok/harom-irany-2026-11-13/` (a november 13-i A/B/C főoldali irányok, történeti). Az `AGENTS.md` olvasási sorrendje és új „Munka a szerzővel” szakasza erre mutat. Átadás: `agy/atadas/claude-2026-12-02-design-es-egyuttmukodes.md`.
 
 Ellenőrzés: a Tai Chi-terv Playwrighttal 1440 és 390 px-en; nincs vízszintes kilógás, hibás kép vagy böngészőhiba, a képnéző és a szerda-választó működik. Alkalmazáskód, teszt és éles telepítés nem változott; a terv nincs beépítve. Következő lépés: a szerző jóváhagyása után a pecsétek beépítése a mostani `tai-chi/index.html`-be, a mostani szöveg megtartásával.
+
+### 2026-12-02 — Brief a vizuális munkatársnak
+
+A szerző kérésére elkészült az `agy/weboldal/vizualis-munka-brief.md`: mit hova kell tenni a tárolóban (tervek, irányok, weboldalra kész képek, eredeti források, logó, átadás), fájlnév- és méretszabályok a meglévő `public/images` alapján, a kötött arculati pontok, az átadási ellenőrzőlista és a terv útja az élesítésig. Az `egyuttmukodes-a-szerzovel.md` erre hivatkozik. Kód és éles telepítés nem változott.

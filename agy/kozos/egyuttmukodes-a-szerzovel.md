@@ -52,7 +52,7 @@ A két külső oldal új lapon nyílik, de **nem kap külön „külső oldal”
 ## 6. Hova kerül a munka
 
 - Közös munkaág: `site/csendes-konyv` (lásd `AGENTS.md`).
-- Vizuális tervek és önálló HTML-prototípusok: `agy/weboldal/tervek/<téma>/`, egy `README.md`-vel, amely leírja, mi a terv, mi új benne, és mire vár jóváhagyás.
+- Vizuális tervek és önálló HTML-prototípusok: `agy/weboldal/tervek/<téma>/`, egy `README.md`-vel, amely leírja, mi a terv, mi új benne, és mire vár jóváhagyás. A teljes térkép (képek, méretek, mappák) a vizuális munkatársnak: [`../weboldal/vizualis-munka-brief.md`](../weboldal/vizualis-munka-brief.md).
 - Átadás a másik agentnek: `agy/atadas/<agent>-<dátum>-<téma>.md`.
 - Új szerzői döntés: `agy/dontesnaplo.md`. Elvégzett munka és ellenőrzés: `agy/munkamenet-es-allapot.md`.
 - Ha Sándor azt mondja, „tedd el, jó lesz még valamire”: `agy/kozos/otletek-talonban.md` vagy az ajánlat saját `tervek-talonban.md` fájlja.
