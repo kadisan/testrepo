@@ -575,3 +575,8 @@ Ellenőrzés: a Tai Chi-terv Playwrighttal 1440 és 390 px-en; nincs vízszintes
 ### 2026-12-02 — Brief a vizuális munkatársnak
 
 A szerző kérésére elkészült az `agy/weboldal/vizualis-munka-brief.md`: mit hova kell tenni a tárolóban (tervek, irányok, weboldalra kész képek, eredeti források, logó, átadás), fájlnév- és méretszabályok a meglévő `public/images` alapján, a kötött arculati pontok, az átadási ellenőrzőlista és a terv útja az élesítésig. Az `egyuttmukodes-a-szerzovel.md` erre hivatkozik. Kód és éles telepítés nem változott.
+
+
+### 2026-12-02 — ChatGPT/Rodu: filozófiai ABC
+
+A szerző kérésére elkészült az `agy/ajanlatok/taichi/filozofiai-abc.md`: az *A mozdulat belső élete* (2026-12-01, v1.0, 18 oldal) PDF-ből válogatott öt pontos idézet, 17 fogalom, a három kincs és a hét oktatási modul kapcsolata, forráskritika és felhasználási szabályok. Szerzői meghatározás: integrált Tai Chi-oktató, integrál szemlélet, Integrál Flow, Integrált Tai Chi és Integrált Qigong; a bemutatkozás végleges mondata jóváhagyásra vár. A vizuális brief közvetlenül hivatkozik az új fájlra. Ez szerkesztési alap, nem éles webszöveg; az alkalmazáskód és az éles oldal változatlan. Következő: a Fák Bölcsessége weboldal ügyfélbarát vizuális megoldásainak vizsgálata, majd látványterv.
