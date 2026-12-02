@@ -584,3 +584,7 @@ A szerző kérésére elkészült az `agy/ajanlatok/taichi/filozofiai-abc.md`: a
 ### 2026-12-02 — Claude: összhang a Tai Chi arculati felülírással
 
 A szerző Tai Chi-aloldali arculati felülírása bekerült a döntésnaplóba. Az `egyuttmukodes-a-szerzovel.md` „Kinézet” része jelzi a kivételt; a pecsét-README már nem tiltja a papírhátteret; a pecsétes Tai Chi-terv README-je jelzi, hogy a színei elavultak, a szerkezete átvehető. A vizuális brief és a filozófiai ABC nem változott. Nyitott: a három kincs képei és a sziluett-munkapéldányok nincsenek a tárolóban; a saját generált képek forrásjelöléssel az `agy/forrasok/` alá kerülhetnek.
+
+### 2026-12-02 este — Claude: szerzői döntések átvezetése
+
+A döntésnaplóba került a Tai Chi-aloldal közös kerete (betűk), a cinóbervörös fő gomb, az „integrál” írásmód, az „Öt perc reggel” sorsa, az F01–F02 opcionális jelölése és a munkasorrend. Átvezetve: vizuális brief (bevezető, fő gomb, fakbolcsessege.com-átjárás), `AGENTS.md` vizuális sora, filozófiai ABC (F01–F02 opcionális; „integrál” írásmód), Wilber-háttér (írásmód). A tusfestészeti README nem változott. Következő: a Tai Chi-aloldal látványterve; a három kincs képei és a sziluettek még nincsenek a tárolóban.

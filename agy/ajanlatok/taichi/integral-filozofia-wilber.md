@@ -2,7 +2,7 @@
 
 2026-12-02 · v1.0 · forrásolt szerkesztési háttéranyag, nem jóváhagyott webszöveg.
 
-Kapcsolat: [Filozófiai ABC](filozofiai-abc.md). A szerző saját meghatározása: integrált Tai Chi-oktató, Integrál Flow, Integrált Tai Chi és Integrált Qigong; a szemlélet filozófiai gyökere Ken Wilber integrál elmélete. Nem következik ebből Wilberhez vagy az Integral Institute-hoz tartozó akkreditáció.
+Kapcsolat: [Filozófiai ABC](filozofiai-abc.md). A szerző saját meghatározása: integrál Tai Chi-oktató, Integrál Flow, Integrál Tai Chi és Integrál Qigong; a szemlélet filozófiai gyökere Ken Wilber integrál elmélete. Nem következik ebből Wilberhez vagy az Integral Institute-hoz tartozó akkreditáció.
 
 ## 1. Kiindulás
 

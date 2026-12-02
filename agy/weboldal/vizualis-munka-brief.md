@@ -4,7 +4,7 @@
 
 ## Min dolgozol
 
-A **Tai Chi-aloldalon**: `sarkadisandor.hu/tai-chi/`, neve **„Tengely és tempó”**. Ez a sarkadisandor.hu saját aloldala, a főoldallal együtt él és fut. Nem külön márka és nem külön projekt: **ugyanaz az arculat, ugyanaz a tároló, ugyanaz a munkamód, mint a főoldalon.**
+A **Tai Chi-aloldalon**: `sarkadisandor.hu/tai-chi/`, neve **„Tengely és tempó”**. Ez a sarkadisandor.hu saját aloldala, a főoldallal együtt él és fut. Nem külön márka és nem külön projekt: **ugyanaz a tároló és ugyanaz a munkamód, mint a főoldalon.** Az arculata saját irányt kap (lásd lent); a közös keret a főoldallal a **betűkészlet**.
 
 A hierarchia, hogy ne keveredjen:
 - **sarkadisandor.hu**: a főoldal, négy egyenrangú kapuval.
@@ -12,6 +12,7 @@ A hierarchia, hogy ne keveredjen:
   - `/tai-chi/`, ezen dolgozol;
   - `/eletutak-talalkozasa/`, ami éles, külön ágon fut, **ehhez ne nyúlj**.
 - **Külön weboldalak:** `zarandoklat.com` és `fakbolcsessege.com`. Új lapon nyílnak, külön jelölés nélkül.
+- **Kötelező átjárás:** a Tai Chi-oldalról látható út vezessen a `fakbolcsessege.com`-ra, ahogy a főoldalról a Tai Chi-oldalra (szerzői kérés, 2026-12-02).
 
 Kiindulópont:
 - **a kész pecsétes terv:** `agy/weboldal/tervek/tai-chi-pecsetes/`;
@@ -62,7 +63,7 @@ Kiindulópont:
   - fő zöld `#305b40`;
   - mély sáv `#173e31`;
   - a Tai Chi-kapu zöldje `#173e31`.
-- **Okker `#d9a441`:** csak a fő gomb („Jelzem, hogy jövök”) és az ecsetvonás.
+- **Fő gomb a Tai Chi-aloldalon: cinóbervörös** (szerzői döntés, 2026-12-02 este), nem okker. A pontos árnyalatot a látványterv adja; a kontraszt fehér felirattal legalább 4,5:1. Az okker `#d9a441` a főoldalon marad.
 - **Betűk:**
   - Lora a címekhez;
   - Source Sans 3 a szöveghez, 18 px;
@@ -84,7 +85,7 @@ Kiindulópont:
 
 ## Szöveg
 
-- **Filozófiai ABC / mondatbank:** [`agy/ajanlatok/taichi/filozofiai-abc.md`](../ajanlatok/taichi/filozofiai-abc.md). A vizuális ABC párja; elsődleges nyelvi és filozófiai forrás a Tai Chi-aloldal tervezéséhez. Az integrált oktatói identitás szerzői pontosítása és a jóváhagyási szabályok is itt találhatók.
+- **Filozófiai ABC / mondatbank:** [`agy/ajanlatok/taichi/filozofiai-abc.md`](../ajanlatok/taichi/filozofiai-abc.md). A vizuális ABC párja; elsődleges nyelvi és filozófiai forrás a Tai Chi-aloldal tervezéséhez. Az integrál oktatói identitás szerzői pontosítása és a jóváhagyási szabályok is itt találhatók.
 
 - Csak Sándor meglévő szövegét használd. Új feliratot a README-ben sorolj fel jóváhagyásra; hiányzó adat helyén `[helyfoglaló]` áll.
 - Tai Chi, soha nem „Thai”. Nincs gyógyító ígéret, kitalált szám vagy sürgetés.

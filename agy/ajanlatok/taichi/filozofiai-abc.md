@@ -2,7 +2,7 @@
 
 **2026-12-02 · v1.0 · szerkesztési alap, nem végleges webszöveg**
 
-A vizuális ABC párja. A designer és a szöveggel dolgozó agent közös szótára a sarkadisandor.hu/tai-chi/ oldalhoz. Nem új iskola, nem egyetlen tradicionális stílus képviselete: a szerző saját meghatározása szerint integrált Tai Chi-oktató; integrál szemlélet, Integrál Flow, Integrált Tai Chi és Integrált Qigong. E megnevezéseket a bemutatkozásban kell megjeleníteni, a végleges mondatot a szerző hagyja jóvá. Az oktatói oklevél megnevezését nem írjuk át.
+A vizuális ABC párja. A designer és a szöveggel dolgozó agent közös szótára a sarkadisandor.hu/tai-chi/ oldalhoz. Nem új iskola, nem egyetlen tradicionális stílus képviselete: a szerző saját meghatározása szerint integrál Tai Chi-oktató; integrál szemlélet, Integrál Flow, Integrál Tai Chi és Integrál Qigong. E megnevezéseket a bemutatkozásban kell megjeleníteni, a végleges mondatot a szerző hagyja jóvá. Az oktatói oklevél megnevezését nem írjuk át.
 
 ## 1. Elsődleges forrás
 
@@ -19,6 +19,8 @@ Az alábbi idézetek pontosan a magyar munkadokumentumból valók. A rövid rés
 | F03 | „A következő nyitás az összegyűjtésből bontakozik ki.” | 9. o., szerkesztői ábrafelirat | Qi, átmenet |
 | F04 | „A részmozzanatok lassan egyetlen folyamatba olvadjanak össze. A figyelem ne szakadjon meg.” | 15. o., saját módszertani szintézis | Gyakorlás, Integrál Flow |
 | F05 | „A forma az eszköz; a megfigyelés és a kiművelt készség a cél.” | 18. o., szerkesztői zárszó | Tanulási út, oktatói szemlélet |
+
+**F01 és F02 (fordított mesteri tanítás) opcionális:** a weboldalra kerülésükről a szerző később dönt (2026-12-02). A tervekben így jelöld; F03–F05 használható.
 
 A fenti mondatok válogatott forrásrészletek, nem a szerző személyes idézetei. Az oldalra kerülő idézethez a forrás megfelelő feltüntetését és a végleges használatot ellenőrizni kell.
 

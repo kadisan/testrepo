@@ -318,3 +318,11 @@ A szerző pontosításai a Claude Design-munkamenetben:
 ## 2026. december 2. (délután) — Tai Chi-aloldal: arculati felülírás
 
 A szerző a Tai Chi-aloldalon („Tengely és tempó”) feloldja a kötelező zölddominanciát. Az arculatot a három kincs (Jing, Qi, Shen) tusfestészeti képvilágából kiindulva, vizuális próbákon, a vizuális munkatárssal együtt alakítja ki. A zöld csak halványan, itt-ott jelenik meg. Kiindulópont: törtfehér papír, tusfekete, ködszürke, cinóbervörös; ez kísérleti irány, nem végleges színrendszer. A főoldal és a többi ajánlat arculata nem változik. Új vizuális döntéshez látványterv és szerzői jóváhagyás kell. Szerzői meghatározás: integrált Tai Chi-oktató (integrál szemlélet, Integrál Flow, Integrált Tai Chi, Integrált Qigong); a bemutatkozás végleges mondata jóváhagyásra vár. Forrás: `agy/weboldal/vizualis-munka-brief.md`, `agy/ajanlatok/taichi/filozofiai-abc.md`.
+
+## 2026. december 2. (este) — Tai Chi-aloldal: keret, írásmód, ajándék, sorrend
+
+- **Közös keret a főoldallal:** a betűkészlet (Lora, Source Sans 3, Cormorant Garamond). A Tai Chi-aloldal **fő gombja cinóbervörös**, nem okker. A gomb feliratának pontosítása nyitott (a szerző szóbeli megfogalmazása: „érdekkel jelentkezem”).
+- **Írásmód: „integrál”.** Integrál Flow, Integrál Tai Chi, Integrál Qigong; integrál Tai Chi-oktató. Az „Integrál Flow” Sápi Ádám kifejezése, nem védett, használható. A korábbi „integrált” alak felülírva; a forrásmunka címét nem írjuk át.
+- **„Öt perc reggel”:** feliratkozási ajándék marad. A szerző tíz percre emelné; a tíz perces változat tartalmát és címét ő adja meg.
+- **F01–F02 (fordított mesteri tanítás):** opcionális, később dönt.
+- **Sorrend:** 1. a Tai Chi-aloldal látványterve képekkel, kötelező átjárással a `fakbolcsessege.com`-ra (ahogy a főoldalról a Tai Chi-ra); 2. tudástár; 3. a Fák Bölcsessége vizsgálata ráér.
