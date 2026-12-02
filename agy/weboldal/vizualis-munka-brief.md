@@ -75,6 +75,13 @@ Kiindulópont:
   - csökkentett mozgásnál nincs animáció;
   - 390 px-en nincs kilógás.
 
+## Képi világ — munkapéldány, nem végleges (2026-12-02)
+
+- A három kincs tusfestészeti sorozata: Jing (sziklába gyökerező fenyő, életerő), Qi (kanyargó folyó, áramlás), Shen (hold és főnix, jelenlét és megújulás). Három önálló, külön használható kép; törtfehér papír, tusfekete és ködszürke, ritka cinóbervörös közös pecsét; halványzöld későbbi kísérlet.
+- Az oktató saját mozgáskultúrájára épülő figurák: négy, világosított szürkés-tusfestett sziluettszerű munkapéldány, lehetőleg átlátszó háttérrel. Ugyanaz a személy, szemüveg, sapka, az áll alatt őszesebb szakáll; testarány és mozdulat hűsége fontosabb a dekorációnál. A jóváhagyott eredeti fotó- és videókockákból kell a végleges technikai pózokat ellenőrizni. A mostani generált képek illusztrációk, nem hitelesített mozgásdokumentációk.
+- A képi irány javaslat, nem végleges arculat és nem publikálási jóváhagyás. Külső referenciaanyagok felhasználási joga nem igazolt; ne töltsük fel nyilvános repóba az engedély nélküli eredetiket. A generált képek eredetét dokumentálni kell; a tényleges képfeltöltés külön ellenőrzendő. A meglévő közös pecsét az arculati referencia.
+- Következő munkafázis: a Tai Chi-aloldal blokksorrendje és szerkezeti látványterve, a jelenlegi szöveg és ajánlat megőrzésével.
+
 ## Szöveg
 
 - Csak Sándor meglévő szövegét használd. Új feliratot a README-ben sorolj fel jóváhagyásra; hiányzó adat helyén `[helyfoglaló]` áll.
