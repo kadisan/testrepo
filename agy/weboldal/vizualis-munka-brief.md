@@ -1,0 +1,96 @@
+# Brief a vizuális munkatársnak
+
+2026-12-02, Sándor kérésére.
+
+## Min dolgozol
+
+A **Tai Chi-aloldalon**: `sarkadisandor.hu/tai-chi/`, neve **„Tengely és tempó”**. Ez a sarkadisandor.hu saját aloldala, a főoldallal együtt él és fut. Nem külön márka és nem külön projekt: **ugyanaz az arculat, ugyanaz a tároló, ugyanaz a munkamód, mint a főoldalon.**
+
+A hierarchia, hogy ne keveredjen:
+- **sarkadisandor.hu**: a főoldal, négy egyenrangú kapuval.
+- **Saját aloldalai:**
+  - `/tai-chi/`, ezen dolgozol;
+  - `/eletutak-talalkozasa/`, ami éles, külön ágon fut, **ehhez ne nyúlj**.
+- **Külön weboldalak:** `zarandoklat.com` és `fakbolcsessege.com`. Új lapon nyílnak, külön jelölés nélkül.
+
+Kiindulópont:
+- **a kész pecsétes terv:** `agy/weboldal/tervek/tai-chi-pecsetes/`;
+- **a mostani élő szöveg:** `tai-chi/index.html`.
+
+## Tároló
+
+`github.com/kadisan/testrepo`, nyilvános. Munkaág: **`site/csendes-konyv`**.
+
+- Munka előtt és feltöltés előtt mindig `git pull --rebase`.
+- Kicsi, egy témájú commitok, magyar üzenettel.
+- **Tilos:**
+  - a `main` ág;
+  - az erőltetett feltöltés (`--force`);
+  - az Életutak-ág;
+  - kulcs, `.env`, privát adat, engedély nélküli arc.
+
+## Mit hova
+
+| Mit | Hova |
+|---|---|
+| Terv (önálló HTML + képernyőkép + README) | `agy/weboldal/tervek/<téma>/` |
+| Weboldalra kész kép | `public/images/taichi/…` (képsor: `taichi/mozdulatsor/`, pecsétek: `taichi/pecset/`) |
+| Eredeti, nyers forrás | `agy/forrasok/<téma>/` + README (ki készítette, engedély) |
+| Üzenet a fejlesztő agentnek | `agy/atadas/<neved>-<dátum>-<téma>.md` |
+| Ötlet későbbre | `agy/kozos/otletek-talonban.md` |
+
+**Kódhoz nem nyúlsz:** `tai-chi/`, `index.html`, `src/`, `scripts/`, `functions/`, `public/config.js`. A jóváhagyott tervet a fejlesztő agent építi be.
+
+## Képek
+
+- **Fájlnév:** kisbetű, ékezet nélkül, kötőjellel. Például: `sarkadi-sandor-tai-chi-kert.webp`.
+- **Formátum:** `.webp`, körülbelül 80-as minőséggel. Átlátszó grafika `.webp` vagy `.png`.
+- **Méretek:**
+  - álló fotó 1100–1200 × 1400 px;
+  - háttér 1600–2000 px széles;
+  - képsorban bélyegkép 480 × 600 és nagy nézet 720 × 1280, `-teljes` utótaggal, ahogy a mostani `mozdulatsor/` mappában;
+  - lehetőleg 300 KB alatt.
+- **README:** minden képhez kell a magyar képleírás (alt). Idegen képhez forrásjelölés kell.
+
+## Arculat — kötött
+
+- **Irány:** erdő, mélyzöld, fény. **Nem bézs, nem sablonos „AI-dizájn”.**
+- **Színek:**
+  - háttér `#eef5ef` / `#e3eee5`;
+  - szöveg `#203e32` / `#516c5c`;
+  - fő zöld `#305b40`;
+  - mély sáv `#173e31`;
+  - a Tai Chi-kapu zöldje `#173e31`.
+- **Okker `#d9a441`:** csak a fő gomb („Jelzem, hogy jövök”) és az ecsetvonás.
+- **Betűk:**
+  - Lora a címekhez;
+  - Source Sans 3 a szöveghez, 18 px;
+  - Cormorant Garamond dőlt az idézethez.
+- **A Tai Chi jelképe a két pecsét:** 中軸 = Tengely, 節奏 = Tempó, és a kettő közös pecsétje. A vörösüket nem színezzük át, és nem tesszük papírdobozba. Leírás: `agy/forrasok/pecset/README.md`.
+- **Akadálymentesség:**
+  - kontraszt legalább 4,5:1;
+  - érintési felület legalább 44 px;
+  - látható fókusz;
+  - csökkentett mozgásnál nincs animáció;
+  - 390 px-en nincs kilógás.
+
+## Szöveg
+
+- Csak Sándor meglévő szövegét használd. Új feliratot a README-ben sorolj fel jóváhagyásra; hiányzó adat helyén `[helyfoglaló]` áll.
+- Tai Chi, soha nem „Thai”. Nincs gyógyító ígéret, kitalált szám vagy sürgetés.
+- A lenyitható rész felirata „Rólam”.
+- A videó fölé kerül felhívó sor, alá nem. Valódi link nélkül nincs lejátszógomb.
+
+## Átadás és útja az élesig
+
+1. A tervmappába kerül:
+   - **egy önálló HTML**, beágyazott képekkel és betűkkel;
+   - **képernyőkép** 1440 és 390 px-en;
+   - **README:** mi változik, új szöveg, képek forrása, mi kell a beépítéshez.
+2. Sándor megnézi, és jóváhagyja vagy módosítást kér. Neki mindig látványt adj, ne leírást.
+3. A fejlesztő agent beépíti, teszteli, és képet küld róla.
+4. Élesítés csak külön jóváhagyással. A GitHub-feltöltés önmagában nem élesít.
+
+Ha nincs GitHub-hozzáférésed, a csomagot ugyanebben a mappaszerkezetben, zip-ben küldd Sándornak.
+
+Bővebben: `AGENTS.md`, `agy/kozos/egyuttmukodes-a-szerzovel.md`, `agy/dontesnaplo.md`.
