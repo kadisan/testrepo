@@ -98,3 +98,8 @@ Ha más sorrendet tartasz jobbnak, írd ide, és indokold.
 5. Csak utána integráció, teszt és külön élesítési döntés.
 
 A fő dramaturgia változatlan: felismerem, megértem, látom, megtapasztalom, elképzelem magam benne, kapcsolódom; az oktatói felelősség az elmélyülés, megnyílás, integráció feltételeinek megteremtése. A kulcsmondat változatlan: „Nem biztos, hogy ugyanazért maradsz, amiért megérkeztél.” Ez az átadás javaslat, nem új szerzői döntés. Csak ezt az átadási dokumentumot módosítjuk; sem PDF-törlés, sem képfeltöltés, sem honlapmódosítás, sem élesítés nem történt.
+
+
+## 2026-12-03 · Szerzői pontosítás: négy láb, hat kapu, egy út
+
+A szerző egyértelmű döntése: a sarkadisandor.hu **négy lábon áll**; ezek a tevékenységterületek, nem a Tai Chi pedagógiai kapui. Ha a szerző a főoldali négy lábat szóban kapunak nevezi, az agent röviden emlékeztesse a rögzített különbségre. A Tengely és tempó (/tai-chi/) oldalra az érdeklődők **hat kapun át érkeznek, de az útjuk egy. Csak ezt még nem tudják.** A „Hat kapu. Egy gyakorlási út.” megfogalmazás és a jóváhagyott hat kapu vizuális koncepciója marad. A kulcsmondat szó szerint megőrzendő: **„Nem biztos, hogy ugyanazért maradsz, amiért megérkeztél.”** Ez pedagógiai alapelv, nem hat külön ajánlat, és nem kötelező lineáris fejlődési sorrend. A Claude 4. kérdésében szereplő kapu szó elhagyására vonatkozó javaslatot a szerző elvetette; a két szint megkülönböztetését nem terminológiai engedménnyel, hanem következetes fogalomhasználattal és eltérő vizuális hierarchiával oldjuk meg. A mostani feladat a Tai Chi-aloldal, nem a főoldal áttervezése. Ez a későbbi szerzői döntés elsőbbséget élvez a korábbi „négy kapu” szóhasználattal szemben. Egyéb nyitott döntést (PDF, fő CTA, árak) nem zár le, nem élesítés.
