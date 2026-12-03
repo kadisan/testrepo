@@ -41,3 +41,14 @@ Szerzői irány: a 2. látványterv történetvezetése és a 3. látványterv s
 - `prefers-reduced-motion: reduce` esetén nincs animáció, minden elem látható és hozzáférhető. Billentyűzetes kezelés, 44 px érintési cél, legalább 4,5:1 szövegkontraszt, 390 px-en nincs kilógás.
 
 A szerzői döntések fent rögzítettek; a konkrét animációs időzítések és opacitások tervezői javaslatok. A privát főnix-háttértörténet nem publikálandó, és nem kerül a nyilvános repóba. A grafikai fájlok teljes archiválása, reszponzív HTML és animációs implementáció külön ellenőrzendő; ez nem élesítés.
+
+
+## 2026-12-03 — Írásaim, főnix-interakció és tipográfiai finomítás
+
+A legutóbbi, kevesebb heggyel és több üres papírfelülettel készült látványváltozat is megőrzendő a választási lehetőségek között; nem végleges arculati jóváhagyás, nem írja felül a 2. változat történetvezetését és a 3. változat szerkezeti irányát. A három eredeti kincs grafikája, a közös pecsét alakja és színe, valamint a felismerhető oktatói sziluett továbbra is megőrzendő.
+
+**Új szerzői kérés:** csak az Írásaim/blog felületén jelenjen meg az eredeti főnix finom, áttetsző háttérelemként, egérrel a felületre érve vagy érintőképernyőn tudatos koppintásra. A szöveg és a navigáció maradjon olvasható és működő; az érintés ne akadályozza a cikk megnyitását. Billentyűzettel is hozzáférhető; csökkentett mozgás esetén animáció nélkül. Ne legyen automatikus ismétlődés, más blokkokban duplikált főnixeffekt vagy lebegő kurzorkövető grafika.
+
+**Kipróbált prototípus:** az eredeti Shen-grafika WebP-változata, CSS-opacitás, 850 ms áttűnés, 5 px finom elmozdulás, asztali 0,82 és mobil 0,78 maximális rétegopacitás, a szöveg védelmére maszkoló színátmenet. Az értékek próbaértékek. 1200 px asztali hover és 390 px érintéses be/ki kapcsolás ellenőrizve. A prototípus külön HTML-ként a beszélgetésben elérhető; a bináris kép és az önálló HTML repóba másolása nincs igazolva. Nem éles funkció.
+
+**Tipográfiai szabály:** a szerző kifejezetten kéri a túl hosszú gondolatjelek és díszítő vízszintes vonalak kerülését. Magyar szövegben mondattagoláshoz elsősorban pont, vessző, kettőspont; indokolt gondolatjelnél a magyar tipográfia szerinti nagykötőjel (–), nem em dash. Grafikai elválasztó csak funkcióval, rövid jelzésként (például 18–24 px), ne ismétlődjön sablonosan a címsorok mellett. Az eredeti idézetek írásjeleit nem változtatjuk meg észrevétlenül.
