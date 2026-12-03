@@ -126,3 +126,8 @@ A hat kapu hat belépési pont ugyanabba a gyakorlási világba. Átjárhatók, 
 
 ## 6. Nyitott feladatok
 A végleges szöveg, konkrét helyszínek/időpontok/árak, teljes mesternévsor, grafikai állományok teljes archiválása, mozdulatszekvenciák szakmai validálása, reszponzív HTML-prototípus és online előfizetői implementáció. Ez a dokumentum szerkezeti átadás; nem élő weboldal-módosítás és nem engedély az élesítésre. A forrásként használt képzési jegyzet teljes szövegét nem publikáljuk.
+
+
+## 2026-12-03 · Szerzői pontosítás: négy láb, hat kapu, egy út
+
+A szerző egyértelmű döntése: a sarkadisandor.hu **négy lábon áll**; ezek a tevékenységterületek, nem a Tai Chi pedagógiai kapui. Ha a szerző a főoldali négy lábat szóban kapunak nevezi, az agent röviden emlékeztesse a rögzített különbségre. A Tengely és tempó (/tai-chi/) oldalra az érdeklődők **hat kapun át érkeznek, de az útjuk egy. Csak ezt még nem tudják.** A „Hat kapu. Egy gyakorlási út.” megfogalmazás és a jóváhagyott hat kapu vizuális koncepciója marad. A kulcsmondat szó szerint megőrzendő: **„Nem biztos, hogy ugyanazért maradsz, amiért megérkeztél.”** Ez pedagógiai alapelv, nem hat külön ajánlat, és nem kötelező lineáris fejlődési sorrend. A Claude 4. kérdésében szereplő kapu szó elhagyására vonatkozó javaslatot a szerző elvetette; a két szint megkülönböztetését nem terminológiai engedménnyel, hanem következetes fogalomhasználattal és eltérő vizuális hierarchiával oldjuk meg. A mostani feladat a Tai Chi-aloldal, nem a főoldal áttervezése. Ez a későbbi szerzői döntés elsőbbséget élvez a korábbi „négy kapu” szóhasználattal szemben. Egyéb nyitott döntést (PDF, fő CTA, árak) nem zár le, nem élesítés.
