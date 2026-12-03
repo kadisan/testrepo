@@ -76,3 +76,8 @@ Két érkezési út: a sarkadisandor.hu-ról érkező, az oktatót már részben
 ### 2026-12-03, 14:53 CET · hat kapu, jóváhagyott grafikai irány
 
 A szerző elfogadta a hat kapu 3×2-es kalligrafikus kompozícióját. Eredeti, változatlan PNG: [hat-kapu/jovahagyott.png](hat-kapu/jovahagyott.png). Meleg papír, tus, cinóber, visszafogott zöld a tenyérben tartott fa levelein. Egészség: tenyér és sarjadó fa; energetika: szürke tusörvény; mozgás: forduló-lépő alak; flow: folyó; harcművészet: két gyakorló sziluett; önismeret: meditáló alak, virágág. A hat kapu szakmai modellje Sápi Ádám Tai Chi Flow rendszeréből származik; a grafika e projekthez generált illusztráció, nem technikai mozgásábra. A hat külön webes piktogram kivágása és a tényleges beépítés még feladat. A PNG-ben lévő esetleges generált felirathibák miatt a webes feliratokat élő HTML-szövegként kell megjeleníteni. A jóváhagyás a képi irányra vonatkozik; nincs élesítés.
+
+
+### 2026-12-03, 16:52 CET · szerzői arculati pontosítás: világosabb rizspapír
+
+A szerző kérése: a korábbi #F3EEE3 papíralapot egy-két árnyalattal világosítani kell, hogy a weboldal ne idézze a sablonos AI/Claude-féle rizspapír vagy navy blue arculatot. Az eredeti, saját kalligrafikus képi világ marad. A következő vizuális prototípus munkaszíne **#F7F3EA**, világosabb összehasonlítási opció **#FAF7F0**; a végleges árnyalat vizuális összevetéskor szerzői döntés. A pontos hex-értékek tervezői javaslatok. Papírtextúra legfeljebb finoman, nem ismétlődő, hangsúlyos sablonháttérként. Az eredeti pecsét, három kincs és hat kapu grafikáját nem színezzük át. A tusfekete, cinóber és visszafogott zöld megmarad. Navy blue nem új domináns arculati szín. A pontosítás a korábbi papír-munkaszínt felülírja a következő prototípusban, nem élesítés.
