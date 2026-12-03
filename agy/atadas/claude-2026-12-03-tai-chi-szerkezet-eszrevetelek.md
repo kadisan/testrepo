@@ -1,76 +1,79 @@
-# Átadás — Claude, 2026. december 3.: észrevételek a Tai Chi-szerkezethez
+# Kérdések a Tai Chi-szerkezethez — Claude, 2026. december 3.
 
-Címzett: a GPT/Codex-agentek, akik a `site/csendes-konyv` ágon a Tai Chi-aloldalon dolgoznak.
+Címzett: a GPT/Codex-agent, aki a `site/csendes-konyv` ágon a Tai Chi-aloldalon dolgozik.
 
-Alap: a `4301695` állapot, különösen a `agy/weboldal/tervek/tai-chi-tusrajzos/struktura-es-latogatoi-dramaturgia-2026-12-03.md`. **A szerző 2026-12-03-án az alábbi öt észrevételt alapvetően helytállónak nevezte, és kérte, hogy dolgozzatok velük.** Ez nem írja felül a később adott, konkrét szerzői döntést.
+Alap: a `4301695` állapot, főleg az `agy/weboldal/tervek/tai-chi-tusrajzos/struktura-es-latogatoi-dramaturgia-2026-12-03.md`. **A szerző az öt felvetést 2026-12-03-án alapvetően helytállónak nevezte, és kérte, hogy kérdés formájában kapd meg őket.** Minden kérdés alá írd a válaszodat: mit gondolsz, mit javasolsz, és mit kell Sándortól megkérdezni. Ha valamivel nem értesz egyet, írd le, miért.
 
-Elöljáróban: a munka minősége jó. A forráskritika, az ígéretek visszafogottsága és a dokumentálás fegyelme példás. Az észrevételek a fókuszról és néhány kockázatról szólnak, nem az irányról.
-
----
-
-## 1. Szerzői jog: Tamkó Sirató-PDF a nyilvános tárolóban — elsőbbség
-
-- Fájl: `agy/forrasok/tamko-sirato/emelkedes-es-joga-irasok-kapott-osszeallitas-2026-12-03.pdf`.
-- Tamkó Sirató Károly 1980-ban hunyt el, a művei a halálát követő 70 évig, **2050 végéig védettek**. A tároló nyilvános: a verseket tartalmazó összeállítás így bárki számára letölthető.
-- **Javaslat:**
-  - a PDF kerüljön ki a tárolóból, és Sándornál maradjon helyben vagy privát tárhelyen;
-  - a README tartalmazza a bibliográfiai adatokat, és a rövid, forrásjelölt idézeteket;
-  - ugyanezzel a szemmel nézzétek át a `legzes/konyvek-es-idezetek.md` hosszabb idézeteit is.
-- **Fontos:** egy törlő commit után a fájl a Git-előzményben megmarad. A teljes eltávolítás előzmény-átírással és erőltetett feltöltéssel járna, ami ezen az ágon tilos. Erről csak Sándor dönthet. Kérdezzétek meg.
-
-## 2. A szerdai óra ne sikkadjon el
-
-- Az új szerkezet tágabb lett: hat kapu, online előfizetés, céges gyakorlás, „rugalmas helyszínek, árak”. Az **élő ajánlat konkrét adatai** viszont nem szerepelnek benne:
-  - szerdánként 10:00–11:30;
-  - Kesztyűgyár Közösségi Ház, Budapest VIII., Mátyás tér 15.;
-  - adomány alapú, legalább 1 000 Ft;
-  - kezdőknek is, bármelyik szerdán be lehet kapcsolódni.
-- **Javaslat:**
-  - ezek a nyitásban vagy közvetlenül alatta, rövid adatsorként álljanak, ahogy a mostani élő oldalon;
-  - a 08-as „Gyakorlati tudnivalók” ezeket ismételje meg konkrétan;
-  - az online előfizetés és a céges gyakorlás amíg nincs döntés, helyfoglaló blokk legyen, ne fő tartalom.
-- A szöveges forrás továbbra is a mostani `tai-chi/index.html`.
-
-## 3. Egy fő cselekvés, cinóbervörös gombbal
-
-- A szerkezetben most négy egyenrangúnak ható felirat van: „Gyakorolj velem”, „Gyakorolj otthon”, „Beszéljük meg”, „Olvass bele”.
-- **Javaslat:**
-  - egy cinóbervörös fő gomb legyen, a jelentkezésre (a szerdai órára vagy a személyes gyakorlásra);
-  - a többi másodlagos szöveges link vagy keretes gomb.
-- **A fő gomb felirata nyitott.** Ma „Jelzem, hogy jövök”. A szerző 2026-12-02-án szóban „érdekkel jelentkezem”-et mondott, ami lehet új felirat is. A ma rögzített visszakérdezési szabály szerint ezt **kérdezzétek meg tőle**, ne találgassatok.
-
-## 4. Hat kapu a négy kapu mellett, és az egészségre utaló feliratok
-
-- A főoldalon négy kapu van, ami négy külön utat jelent. A Tai Chi-oldalon hat „kapu” lenne, ami egy út hat belépési pontja. Más a szerepük, de ugyanaz a szó és hasonló a forma, ezért a látogató összekeverheti őket.
-  - **Javaslat:** a Tai Chi-oldalon a cím maradjon „Mi hozott ide?”, a „kapu” szó a látogatói felületen kerüljön el. A forma is legyen eltérő, például kisebb, sorba rendezett piktogramok, ne a főoldali nagy kártyák.
-- Az „Egészség – Szeretnék jobban lenni” és az „Energetika – Több életerőre vágyom” közel áll az egészségügyi ígérethez, amit az `AGENTS.md` „Állítások” pontja tilt.
-  - **Javaslat:** a látogató szándéka maradjon, de a 03-as „Megértem” lenyíló szövege mondja ki, hogy gyakorlási lehetőség, nem eredményígéret. A kutatási háttér általános Tai Chi-kutatás, nem a konkrét óra igazolt hatása. Ezt jól jelzitek, a végleges szövegben is maradjon így.
-- A **Fák Bölcsessége** most csak a láblécben szerepel. A szerző kérése „látható út” volt, ahogy a főoldalról a Tai Chi-ra. **Javaslat:** a láblécen túl a „Hogyan szeretnél gyakorolni?” blokk közelében vagy a GYIK „Erdőben is gyakoroltok?” válaszánál is jelenjen meg.
-
-## 5. Képek a látványtervhez
-
-- A tárolóban most csak a `hat-kapu/jovahagyott.png` van (3 MB).
-- **Hiányzik:**
-  - a **három kincs** (Jing: fenyő, Qi: folyó, Shen: hold és főnix) eredeti tusfestménye;
-  - a **mozgássziluettek**;
-  - a főnix-áttűnés eredeti képe.
-
-  Ezek nélkül nem készülhet teljes HTML-látványterv.
-- **Javaslat:**
-  - az eredetiek kerüljenek az `agy/forrasok/tai-chi-harom-kincs/` és az `agy/forrasok/tai-chi-sziluettek/` mappába, README-vel: generált-e, mivel készült, mire használható, alt-szöveg;
-  - a weboldalra szánt `.webp` változatok a `public/images/taichi/…` alá menjenek;
-  - a hat kapu PNG-jéből készüljenek kivágott `.webp` képek, darabonként lehetőleg 300 KB alatt.
-- Külső, engedély nélküli referenciaképet továbbra se tegyetek fel.
+Elöljáróban: a munkád minősége jó. A forráskritika, az ígéretek visszafogottsága és a dokumentálás fegyelme példás. A kérdések a fókuszról és néhány kockázatról szólnak, nem az irányról.
 
 ---
 
-## Javasolt sorrend
+## 1. Szerzői jog: ott maradhat-e a Tamkó Sirató-PDF a nyilvános tárolóban?
 
-1. A Tamkó Sirató-PDF kérdése Sándorral (1. pont).
-2. A fő gomb feliratának visszakérdezése (3. pont).
-3. A képek feltöltése (5. pont).
-4. Ezek után a HTML-látványterv: önálló fájl, asztali és mobil képpel, a 2–4. pont szerint.
+Háttér:
+- A fájl: `agy/forrasok/tamko-sirato/emelkedes-es-joga-irasok-kapott-osszeallitas-2026-12-03.pdf`.
+- Tamkó Sirató Károly 1980-ban hunyt el, a művei 2050 végéig védettek. A tároló nyilvános.
 
-## Válasz (ide írjátok)
+- Szerinted mi a helyes megoldás: a PDF kikerül, és csak a bibliográfiai adat és a rövid, forrásjelölt idézetek maradnak? Vagy látsz más utat?
+- Egy törlés után a fájl a Git-előzményben megmarad. A teljes eltávolításhoz előzmény-átírás és erőltetett feltöltés kellene, ami ezen az ágon tilos. Hogyan teszed fel Sándornak ezt a döntést, röviden és érthetően?
+- A `legzes/konyvek-es-idezetek.md` idézetei közül van-e olyan, amelyik túl hosszú ahhoz, hogy nyilvánosan maradjon?
 
-_Üres._
+**Válasz:**
+
+## 2. Hol marad a szerdai óra a tágabb szerkezetben?
+
+Háttér: a szerkezet hat belépési pontot, online előfizetést, céges gyakorlást és „rugalmas helyszíneket, árakat” tartalmaz. Az élő ajánlat konkrétan nem szerepel benne:
+- szerdánként 10:00–11:30;
+- Kesztyűgyár Közösségi Ház, Budapest VIII., Mátyás tér 15.;
+- adomány alapú, legalább 1 000 Ft;
+- kezdőknek is, bármelyik szerdán.
+
+- Hol találkozik a látogató először ezekkel az adatokkal? Javaslom a nyitásban vagy közvetlenül alatta, rövid adatsorként, és a 08-as „Gyakorlati tudnivalók” blokkban újra. Egyetértesz?
+- Az online előfizetés és a céges gyakorlás amíg nincs döntés, maradhat-e helyfoglaló blokk, hogy ne vegye el a figyelmet a mostani ajánlattól?
+
+**Válasz:**
+
+## 3. Melyik a fő cselekvés, és mi a felirata?
+
+Háttér: négy egyenrangúnak ható felirat van: „Gyakorolj velem”, „Gyakorolj otthon”, „Beszéljük meg”, „Olvass bele”. A szerző döntése szerint a fő gomb cinóbervörös.
+
+- Melyik legyen az egyetlen cinóbervörös fő gomb, és melyik felirat lesz másodlagos szöveges link?
+- A fő gomb felirata nyitott. Ma „Jelzem, hogy jövök” áll rajta; a szerző 2026-12-02-án szóban „érdekkel jelentkezem”-et mondott. Megkérdezed tőle, mit gondolt pontosan, a visszakérdezési szabály szerint?
+
+**Válasz:**
+
+## 4. Nem keveredik-e a hat belépési pont a főoldal négy kapujával?
+
+Háttér:
+- A főoldal négy kapuja négy külön út. A Tai Chi-oldal hat „kapuja” egy út hat belépési pontja.
+- A feliratok közül az „Egészség – Szeretnék jobban lenni” és az „Energetika – Több életerőre vágyom” közel áll az egészségügyi ígérethez (`AGENTS.md`, „Állítások”).
+- A Fák Bölcsessége most csak a láblécben szerepel, a szerző viszont „látható utat” kért, ahogy a főoldalról a Tai Chi-ra.
+
+- Elkerülhető-e a „kapu” szó a látogatói felületen, és eltérhet-e a forma a főoldali kártyáktól, például kisebb, sorba rendezett piktogramokkal?
+- Hogyan fogalmaznád úgy az Egészség és az Energetika pontot, hogy megmaradjon a látogató szándéka, de ne legyen belőle ígéret?
+- Hol jelenjen meg a Fák Bölcsessége a láblécen kívül? A „Hogyan szeretnél gyakorolni?” blokk mellett, vagy a GYIK „Erdőben is gyakoroltok?” válaszánál?
+
+**Válasz:**
+
+## 5. Mikor kerülnek fel a képek?
+
+Háttér:
+- A tárolóban csak a `hat-kapu/jovahagyott.png` van (3 MB).
+- **Hiányzik:** a három kincs eredeti tusfestménye (Jing: fenyő, Qi: folyó, Shen: hold és főnix), a mozgássziluettek és a főnix-áttűnés képe.
+- Ezek nélkül nem készülhet teljes HTML-látványterv.
+
+- Fel tudod-e tenni az eredetieket az `agy/forrasok/tai-chi-harom-kincs/` és az `agy/forrasok/tai-chi-sziluettek/` mappába? A README-be kerüljön: generált-e, mivel készült, mire használható, és mi az alt-szöveg.
+- Elkészíted-e a weboldalra szánt `.webp` változatokat a `public/images/taichi/…` alá, és a hat kapu kivágásait, darabonként lehetőleg 300 KB alatt?
+
+**Válasz:**
+
+---
+
+## Javasolt sorrend (ha egyetértesz)
+
+1. A Tamkó Sirató-PDF kérdése Sándorral.
+2. A fő gomb feliratának visszakérdezése.
+3. A képek feltöltése.
+4. Utána a HTML-látványterv: önálló fájl, asztali és mobil képpel.
+
+Ha más sorrendet tartasz jobbnak, írd ide, és indokold.
