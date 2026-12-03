@@ -330,7 +330,7 @@ A szerző a Tai Chi-aloldalon („Tengely és tempó”) feloldja a kötelező z
 ## 2026. december 3. — Filozófiai könyvtár: légzés és nemtudás
 
 - **SZERZŐI KÉRÉS:** a meglévő Wilber-anyag mellé forrásolt légzésszótár és gyakorlattár készüljön, külön Buteyko-résszel, történeti, statisztikai és eltérő irányzati háttérrel. A felhasználás: Tai Chi, mozgás, zarándoklat, testtudat, harcművészet, munka és szemlélődés. Az anyag kerüljön a repóba, a hiteles honlapszöveg és későbbi ajándékanyag alapjaként.
-- **SZERZŐI FORRÁSNYOM:** egy angol szerző „Lélegezz” című, HVG-kiadásként felidézett könyve, valamint Weninger Antal Az idő partján című művében felidézett, Teilhard de Chardinhoz kapcsolt légzésvers. Az emlék rögzítése nem igazolja a pontos könyvazonosságot vagy a vers szerzőségét.
+- **KORÁBBI, KÉSŐBB HELYESBÍTETT FORRÁSNYOM:** a „Lélegezz” / HVG könyvadat és a Teilhard de Chardin név a korábbi átiratból került a jegyzetbe. Ezeket a későbbi pontosítások felülírják; a téves versattribúció nem kezelhető a szerző hitelesített irodalmi állításaként. A pontosítások alább és a könyvjegyzetben szerepelnek.
 - **ÚJ SZERZŐI REFERENCIA:** Steven D’Souza és Diana Renner: A nemtudás – Hogyan formáljuk versenyelőnnyé a bizonytalanságot? A zen és a szervezetfejlesztés találkozása fontos a szerzőnek. Sárvári György Intuitív út című könyve rokon referencia. A „Hunyd be a szemed, hogy láss” a szerző saját átfordításaként megőrzendő, a Gauguin-hivatkozás külön ellenőrzésével.
 - **KAPCSOLÓDÁSI KÉRÉS:** a munka a Tai Chi oktató műhely elérhető megállapításaira és folyamatára is támaszkodjon. A teljes ChatGPT-projekt megnyitását nem állítjuk; a hozzáférhető előzmény és a repóban rögzített anyag külön jelölendő.
 
@@ -341,3 +341,8 @@ A repóba mentés kifejezetten kért feladat. Új honlapszöveg, feliratkozási 
 - **PONTOSÍTOTT KÖNYVREFERENCIA:** a szerző James Nestor **Lélegzet** című könyvének eKönyv-adatlapját küldte el. Ez lezárja a korábbi „Lélegezz” / HVG-emlék alapján nyitva maradt könyvazonosítást. Adatlap: https://www.ekonyv.hu/ekonyvek/eletmod-egeszseg/egeszseges-eletmod/james_nestor-lelegzet .
 - **MŰHELYEGYEZTETÉS:** a szerző a végleges feltöltés előtt kérte a Tai Chi oktató műhely munkatársának helyzetjelentését, majd átadta Rodu 2026. december 3-i v1.1 briefjét. A beszámoló bekerült a kapcsolódási háttérbe, külön forrásjelöléssel.
 - **FELTÖLTÉSI ENGEDÉLY:** a konkrét helyi anyag és a közös GitHub-cél bemutatása után a szerző kifejezetten engedélyezte a változtatásokat: „Megadom az engedélyt, hogy a GitHubon elvégezd a változásokat. Hajrá”. Ez a meglévő `kadisan/testrepo` repó `site/csendes-konyv` ágán elkészült légzéses és nemtudás-bővítés feltöltésére vonatkozik. Honlapélesítési kérés ebben az üzenetben nincs.
+
+### 2026. december 3. — Verskeresés és visszakérdezési szabály
+
+- **PONTOSÍTOTT KERESÉSI KÉRÉS:** a szerző Tersánszky Józsi Jenő nevét, a jó légzéshez és tetterőhöz kapcsolódó verssort, valamint a felfelé és lefelé olvasható lépcsőformát adta meg. Kéri a vers megtalálását. Lehetséges idéző könyvként a Sport és jóga című kötetet is megnevezte; a kiadás és oldalszám nincs megadva. Az elhangzott név keresési támpont, a forrás szerinti szerzőség ellenőrzendő.
+- **KIFEJEZETT MUNKAMÓD:** ha egy diktált nevet, címet vagy szöveget nem értünk tisztán, röviden vissza kell kérdezni. A kevés kérdésre vonatkozó korábbi elv ilyen esetben nem indokolja a találgatást. Ez a közös együttműködési fájlba is bekerül.

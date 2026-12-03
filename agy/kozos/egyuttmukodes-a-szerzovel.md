@@ -2,7 +2,7 @@
 
 Állapot: közös munkaszabály mindkét agentnek (Codex/ChatGPT és Claude)
 
-Utolsó frissítés: 2026-12-02
+Utolsó frissítés: 2026-12-03
 
 A szerző kérése (2026-12-02): a ChatGPT-agent is úgy gondolkodjon vele, ahogy a Claude Design-munkamenetben jól működött. Ez a fájl ennek a tapasztalatait rögzíti. A konkrét tartalmi döntések a [döntésnaplóban](../dontesnaplo.md) vannak, ez a fájl a munkamódról szól.
 
@@ -17,6 +17,7 @@ A szerző kérése (2026-12-02): a ChatGPT-agent is úgy gondolkodjon vele, ahog
 ## 2. Kevés kérdés, döntés és rövid indoklás
 
 - Ne kérdezgesd. Ha valami nem egyértelmű, dönts ésszerűen, és egy sorban írd le, mit feltételeztél. Kérdés csak akkor, ha tényleg csak ő tudja eldönteni.
+- **Szerzői pontosítás, 2026-12-03:** ha diktált nevet, címet vagy verssort nem értesz tisztán, röviden kérdezz vissza. A kevés kérdés elve nem jogosít fel egy bizonytalan név biztosként kezelésére. A keresés találatát és a diktált alakot különböztesd meg; eltérésnél mutasd meg az ellenőrzött forrást.
 - Egyszerre legfeljebb egy kérdés, a válasz végén. Ne kérj tőle olyat, amit a repóból vagy a forrásokból ki tudsz deríteni.
 - Rövid, emberi magyar válasz. A technikai részletek (ág, commit, teszt) a végére, röviden.
 - Ha valami nem sikerült vagy nem érhető el (hálózat, jogosultság), mondd ki egy sorban, és mutasd, mi az, ami így is elkészült.

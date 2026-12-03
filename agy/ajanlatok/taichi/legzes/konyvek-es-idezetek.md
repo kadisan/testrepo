@@ -1,6 +1,6 @@
 # Könyvek, hozzáférés és a felidézett vers
 
-2026-12-03 · v1.1 · bibliográfiai és forráskritikai jegyzet
+2026-12-03 · v1.2 · bibliográfiai és forráskritikai jegyzet
 
 ## Azonosított könyv: James Nestor — Lélegzet
 
@@ -36,19 +36,34 @@ Ellenőrzött cím: **Az idő partján – Jóga és személyiség**. Az 1988-as
 
 A korai kiadás elérhető tartalomjegyzékében a pránajáma-rész a 98. oldalon indul; külön téma a természetes légzésszünet és a lélek–légzés kapcsolata, a 124. oldal környezetében. Ez keresési támpont, nem a felidézett vers szöveghelyének igazolása. [L25]
 
-## Teilhard de Chardin „Légzés” verse — nyitott azonosítás
+## Megtalált vers: Tamkó Sirató Károly — Emelkedés
 
-**Szerzői emlék:** Weninger Az idő partján című könyve Teilhard de Chardin jezsuita szerzetes légzésről szóló versét idézi. Pontos kezdősor, fordító és oldalszám most nem ismert.
+**Helyesbítés:** a korábbi Teilhard de Chardin-nyomot félrehallásból eredő téves azonosításként visszavonjuk. A szerző frissen megadott verssora és a lépcsőforma alapján a keresett mű **Tamkó Sirató Károly Emelkedés című képverse**. A szerzőséget és a címet a versközlés és az irodalomtörténeti forrás egyaránt megerősíti. [L37, L38]
 
-**Ellenőrzési eredmény:** a név-, cím- és szöveghelykeresések nem adtak megbízható eredeti forrást ehhez az attribúcióhoz. A könyvből elérhető, felhasználó által feltöltött OCR-szöveg ellenőrzése sem oldotta fel; ennek teljessége és szöveghűsége nem igazolt. Nem használjuk hiteles kiadásként, és teljes másolatát nem tároljuk.
+Rövid, ellenőrzött részlet, a lépcsőn felfelé haladó olvasás sorrendjében:
 
-**Szerkesztési státusz: NYITOTT.** Nincs kitalált versszöveg, fordító vagy oldalszám. A hiányzó találat nem cáfolja az emléket, de egyelőre nem kerülhet a honlapra igazolt Teilhard-idézetként.
+> A jó légzés\
+> izmodba tetterőt feszít
 
-### Ellenőrzött irodalmi párhuzam
+Az Óbudai Anziksz a verset lépcsőzetes elrendezésben közli. Aczél Géza **Tamkó Sirató Károly** című, 1981-es akadémiai monográfiája a nyomtatott 159. oldalon szintén megnevezi az Emelkedést, és alulról felfelé építkező versként tárgyalja. A monográfia teljes könyvként, a vers szövege a folyóiratcikkben volt olvasható; az első versközlés évét és lapszámát most nem igazoltuk. [L37, L38]
+
+**Szerkesztési státusz:** a vers szerzője, címe, a keresett sor és a lépcsőforma azonosított. Az külön nyitott, hogy Sándor **Az idő partján** vagy a **Sport és jóga** melyik kiadásában, melyik oldalon olvasta. A Weninger-könyv nyilvános, nem hitelesített OCR-átirata nem igazolta a vershelyet; a hiányos találatból nem állítjuk, hogy a vers nincs a könyvben. Sem az OCR teljes másolatát, sem a teljes verset nem tároljuk.
+
+**Saját szerkesztési alkalmazás:** a lépcsőforma kapcsolható a figyelem, a mozgás és a cselekvőképesség témájához. Az alulról felfelé és visszafelé olvasás jelentéskülönbsége önálló irodalmi megfigyelési feladat lehet. Az idézet irodalmi kapcsolódás, nem klinikai állítás vagy légzésütem-előírás.
+
+## Selva Raja Yesudian / Selvarajan Yesudian: Sport és jóga
+
+A megadott könyv bibliográfiailag azonosított. A korai Stádium-kiadás adatlapján a szerző neve **Selva Raja Yesudian**, a fordító **Dr. Balogh Barna**. Az ellenőrzött példány harmadik kiadás, 179 oldal; az adatlap az évét nem adja meg. Ezt nem datáljuk automatikusan. [L40]
+
+Az OSZK Magyar Nemzeti Bibliográfiájának 2004-es rekordja a **Sport és jóga – Ősi hindu testgyakorlatok és légzésszabályozás európaiak számára** című kötetet **Selvarajan Yesudian és Haich Erzsébet** neve alatt rögzíti: Szeged, LAZI, 2004; 200 oldal; ISBN **963-9416-72-X**. A korai és a későbbi kiadás szerzői adatait külön kezeljük. [L39]
+
+Aczél monográfiája külön jóga-fejezetben tárgyalja Tamkó és Yesudian munkásságának kapcsolatát (143–145. nyomtatott oldal). Ez a légzés és a magyar irodalom találkozásához ellenőrizhető történeti háttér. A Sport és jóga teljes könyvszövegét most nem dolgoztuk fel; a vers benne való előfordulását nem igazoltuk. A történeti egészségállításokat nem vesszük át mai terápiás ígéretként. [L38]
+
+## Önálló irodalmi párhuzam: Rilke
 
 Rainer Maria Rilke *Szonettek Orpheuszhoz* ciklusának második részében az első szonett így kezdődik: **„Atmen, du unsichtbares Gedicht!”** [L30]
 
-Saját, szó szerinti magyar közelítés: „Lélegzés, te láthatatlan költemény!” Ez nem megnevezett magyar műfordító változata, és nem állítjuk, hogy Weningernél ezt a verset idézi a könyv. Használható további irodalmi kutatási irányként, külön Rilke-hivatkozással.
+Saját, szó szerinti magyar közelítés: „Lélegzés, te láthatatlan költemény!” Ez nem megnevezett magyar műfordító változata. Rilke itt külön referencia; a most megtalált lépcsővers Tamkó Sirató Emelkedése.
 
 ## Újonnan megadott filozófiai könyvek
 
