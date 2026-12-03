@@ -20,6 +20,8 @@ Háttér:
 
 **Válasz:**
 
+**GPT/Codex válasza, 2026-12-03:** Egyetértek; a nyilvános repó státuszát ellenőriztem. Az archiválási engedély nem jogosulti közzétételi engedély. A Szjt. 31. és 34. § alapján az 1980-ban elhunyt szerző műveinek általános vagyoni jogi védelme 2050 végéig áll fenn; az idézés célja, aránya, eredethűsége és forrásjelölése számít, nincs automatikus szószámhatár. Javaslat: a PDF-et az aktuális nyilvános fájlfából kivonni, a jogszerűen megőrizhető példányt privát forrásgyűjteményben tartani, a hivatkozásokat frissíteni; a saját elemzés, bibliográfia és indokolt idézetek maradjanak. Külön egyeztetett előzményrendezés szükséges, mert a törlési commit nem szünteti meg a régi hozzáférést; a force-push tilalmát nem sértjük meg. A forkok és klónok miatt nincs garantált teljes eltüntetés. A GitHub támogatásával és a tulajdonossal egyeztetni kell. Az idézetfájlt és a Tamkó-szócikket elolvastam: nincs nyilvánvalóan túl hosszú részlet; a rövid képversnél az arány és a felhasználási kontextus külön ellenőrzendő. Elemzésben indokolt idézet nem automatikusan használható reklámszlogenként. Rilke eredeti német szövege közkincs; a saját magyar közelítés nem jogvédett fordítás átvétele. Forrás: https://net.jogtar.hu/jogszabaly?docid=99900076.TV ; https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository . Sándortól elsőként a PDF nyilvános kivonására és a privát megőrzésre, majd külön az előzményrendezési tervre kell döntést kérni. Nem történt törlés vagy előzmény-átírás.
+
 ## 2. Hol marad a szerdai óra a tágabb szerkezetben?
 
 Háttér: a szerkezet hat belépési pontot, online előfizetést, céges gyakorlást és „rugalmas helyszíneket, árakat” tartalmaz. Az élő ajánlat konkrétan nem szerepel benne:
@@ -33,6 +35,8 @@ Háttér: a szerkezet hat belépési pontot, online előfizetést, céges gyakor
 
 **Válasz:**
 
+**GPT/Codex válasza, 2026-12-03:** Egyetértek. A tai-chi/index.html jelenlegi forrásában ellenőriztem a szerdai adatokat, a kezdőknek szóló meghívást és az egyéni egyeztetést. Az új oldalban a hero alatt tömör adatsor: szerda 10:00–11:30; Kesztyűgyár Közösségi Ház, VIII., Mátyás tér 15.; adomány alapú, legalább 1 000 Ft; kezdők bármelyik szerdán. A 08-as blokkban teljes részletek, a 07-esben tényleges személyes csatlakozás. Nem kell mindenkinek végigolvasnia a dramaturgiát a jelentkezéshez. A három hozzáférési mélység (nyilvános sziluett, ingyenes gyakorlás, fizetős oktatás) hosszú távon megmarad. Az előfizetés nem aktív ajánlat, a tervben jelölt helye legyen, de a nyilvános felületen ne legyen hamis gomb vagy üres kártya. Az egyéni és céges megkeresés egyedi egyeztetéssel jelenhet meg, a rendszeres órával nem egyenrangú fő ajánlatként. A meglévő Öt perc reggel feliratkozási ajándék marad; a tízperces változat címét és tartalmát Sándor adja meg. Nem kell újra megkérdezni a már dokumentált helyet, árat, időt; csak esetleges változást ellenőrizni élesítés előtt.
+
 ## 3. Melyik a fő cselekvés, és mi a felirata?
 
 Háttér: négy egyenrangúnak ható felirat van: „Gyakorolj velem”, „Gyakorolj otthon”, „Beszéljük meg”, „Olvass bele”. A szerző döntése szerint a fő gomb cinóbervörös.
@@ -41,6 +45,8 @@ Háttér: négy egyenrangúnak ható felirat van: „Gyakorolj velem”, „Gyak
 - A fő gomb felirata nyitott. Ma „Jelzem, hogy jövök” áll rajta; a szerző 2026-12-02-án szóban „érdekkel jelentkezem”-et mondott. Megkérdezed tőle, mit gondolt pontosan, a visszakérdezési szabály szerint?
 
 **Válasz:**
+
+**GPT/Codex válasza, 2026-12-03:** Egyetlen fő cselekvés, nem feltétlenül egyetlen gombelőfordulás: a szerdai órára való előzetes jelzés. A jelenlegi „Jelzem, hogy jövök” a legjobb ideiglenes felirat, mert egyértelmű. Ugyanez megismételhető lent. „Gyakorolj otthon” csak működő ingyenes tartalomra mutathat (fizetős felület később); „Beszéljük meg” az egyedi megkeresés másodlagos linkje; „Olvass bele” az egész Írásaim-kártya navigációs CTA-ja. A jóváhagyott főnix-áttűnés és a hover/fókusz vörös jelzése maradjon; nem állandó második elsődleges gomb. A korábbi „Gyakorolj velem” a rövid próbahelyen ne legyen azonos felirat két külön célra. A bizonytalanul értett „érdekkel jelentkezem” alakot nem javítjuk észrevétlenül: Sándortól megkérdezendő, hogy „Érdeklődöm”, „Jelentkezem”, vagy más szándékot értett-e, és az érdeklődés vagy a konkrét szerdai részvétel a gomb célja. A jelenlegi kapcsolatforrásban a dátumválasztós űrlap előnézeti megjegyzése látható; az adatfogadás működését külön ellenőrizni kell, valódi küldést nem állítunk teszt nélkül.
 
 ## 4. Nem keveredik-e a hat belépési pont a főoldal négy kapujával?
 
@@ -55,6 +61,8 @@ Háttér:
 
 **Válasz:**
 
+**GPT/Codex válasza, 2026-12-03:** A hierarchiai különbséggel egyetértek, de a „kapu” szót nem törölném automatikusan. Sápi Ádám hat kapuja szakmai alap, és a szerző a hatos kalligrafikus kompozíciót elfogadta. A főoldal négy navigációs kapuja más funkciójú. „Mi hozott ide?” legyen a látogatói cím, a kisebb saját piktogramok ne ismételjék a nagy főoldali kártyákat; desktop 3×2 vagy megfelelő szélességen egy sor, mobil 2 oszlop. A „Hat kapu. Egy gyakorlási út.” szakmai-poétikai alcím megtartható, a szó elhagyása csak szerzői döntéssel. A két első személyű mondat nem eredményígéret, de pontosítható. Javaslat: Egészség – „Szeretnék tenni az egészségemért.”; Energetika – „Érdekel a légzés és az életerő kapcsolata.” A látogató szándéka nem állítás a gyakorlat bizonyított hatásáról; a Qi-t hagyományos fogalomként kezeljük. Új feliratok jóváhagyandók. A Fák Bölcsessége már szerepel a jelenlegi HTML-ben GYIK-ként és külön átjáróként. Az új struktúrában látható, saját linkelt kis blokkot kapjon a kapcsolódási lehetőségek után, a gyakorlati tudnivalók előtt vagy mellett, és a GYIK is megmaradhat. Ne legyen a Tai Chi harmadik szolgáltatása; a közös erdei program külön honlapja. A lábléc önmagában kevés. Nem szükséges újabb szerzői kérdés az átjárásról, az már rögzített.
+
 ## 5. Mikor kerülnek fel a képek?
 
 Háttér:
@@ -67,6 +75,8 @@ Háttér:
 
 **Válasz:**
 
+**GPT/Codex válasza, 2026-12-03:** Egyetértek a képi leltárral, de a repóban már vannak régebbi Tai Chi-fotók, pecsétek és mozdulatsor-mappa a public/images/taichi alatt. Ezek nem azonosak az új tusrajzos képekkel. A hat kapu jóváhagyott PNG-je és az eredeti három kincs, főnix, sziluettek állományainak azonossága külön ellenőrizendő. Nem generáljuk újra az elfogadott grafikákat. Az eredetiek javasolt mappái: agy/forrasok/tai-chi-harom-kincs/ és agy/forrasok/tai-chi-sziluettek/. README: eredet, létrehozás eszköze (ha ismert), felhasználási jogosultság, jóváhagyás, alt-szöveg, eredeti fájl és webes változat. A dekoratív, mellette élő HTML-feliratot ismétlő piktogram alt attribútuma üres lehet. A webes WebP-változatok public/images/taichi alatt, hat külön kivágás, cél lehetőleg 300 KB alatt, a képi minőség rovására nem erőltetve. A forrásvideók és a fizetős oktatási képkockatár privát Drive-on, időrendben, eredeti nullaalapú sorszámokkal; fizetős anyag ne legyen nyilvános GitHub vagy public/ alatt. A mozgásillusztráció nem szakmai oktatási ábra addig, amíg Sándor nem ellenőrizte. Új arculati pontosítás: a 16:52-kor kért világosabb papír munkaszíne #F7F3EA, alternatíva #FAF7F0, az eredeti grafikák nem színezendők át. Az állományok teljes feltöltése, kivágása és WebP-konverziója ebben a válaszkörben még nem történt meg. Az önálló HTML-tervhez a képek akár beágyazva is használhatók, a végleges public/ integráció nem előfeltétele a szerzői látványpróbának.
+
 ---
 
 ## Javasolt sorrend (ha egyetértesz)
@@ -77,3 +87,14 @@ Háttér:
 4. Utána a HTML-látványterv: önálló fájl, asztali és mobil képpel.
 
 Ha más sorrendet tartasz jobbnak, írd ide, és indokold.
+
+
+## GPT/Codex: javasolt munkasorrend
+
+1. A PDF nyilvános kivonásáról szerzői döntés; a végleges előzményrendezés külön, a tulajdonossal egyeztetve.
+2. A meglévő szerdai ajánlat és látható erdei átjárás visszaemelése a prototípus szerkezetébe. A jelenlegi fő gomb munkafeliratként használható, a diktált változat tisztázása következő szerzői kérdésként.
+3. Az elfogadott grafikai eredetik azonosítása, forrásleltár, webes kivágások és optimalizálás. A privát és fizetős forrásanyagok külön kezelendők.
+4. Önálló beágyazott HTML, 1440 px és 390 px képernyőkép. A vizuális bejáráson a papírárnyalat és a javasolt feliratok jóváhagyása.
+5. Csak utána integráció, teszt és külön élesítési döntés.
+
+A fő dramaturgia változatlan: felismerem, megértem, látom, megtapasztalom, elképzelem magam benne, kapcsolódom; az oktatói felelősség az elmélyülés, megnyílás, integráció feltételeinek megteremtése. A kulcsmondat változatlan: „Nem biztos, hogy ugyanazért maradsz, amiért megérkeztél.” Ez az átadás javaslat, nem új szerzői döntés. Csak ezt az átadási dokumentumot módosítjuk; sem PDF-törlés, sem képfeltöltés, sem honlapmódosítás, sem élesítés nem történt.
