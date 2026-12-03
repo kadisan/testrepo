@@ -38,3 +38,9 @@ Források: [Cloudflare Workers limits](https://developers.cloudflare.com/workers
 ## Szerkesztési alapok
 
 [Filozófiai ABC](filozofiai-abc.md) · [Ken Wilber – integrál filozófiai háttér](integral-filozofia-wilber.md). A meglévő Tai Chi-oldal ajánlati adatai és a jelentkezési folyamat változatlanok. Első lépés a szerzői szövegválogatás és vizuális terv, utána fejlesztői ellenőrzés, végül külön élesítési jóváhagyás.
+
+## 2026-12-03 — Elkészült tartalmi bővítés
+
+A [légzéses gyűjtemény](legzes/README.md) összekapcsolja a közös szókincset, a Buteyko-módszert, az eltérő hagyományokat és a kutatási adatokat. [Honlapszöveg-javaslatok](legzes/webszoveg-es-csali.md) és egy önálló [hét napos ajándékanyag-kézirat](legzes/het-nap-legzesfigyelem.md) is készült. A [nemtudás-háttér](nemtudas-es-bizonytalansag.md) külön filozófiai kapcsolódás, nem légzésterápia.
+
+A későbbi, 2026-12-02 esti szerzői döntés szerint az „Öt perc reggel” **feliratkozási ajándék marad**; a tízperces bővítéshez a tartalmat és címet a szerző adja meg. Ez a döntés az első, december 2-i tudástárjavaslatnál későbbi. A mostani gyűjtés nem alakít ki új feliratkozási feltételt vagy letöltési folyamatot. Az új kézirat önálló javaslat, nem a meglévő ajándék átdolgozása.

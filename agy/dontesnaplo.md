@@ -326,3 +326,18 @@ A szerző a Tai Chi-aloldalon („Tengely és tempó”) feloldja a kötelező z
 - **„Öt perc reggel”:** feliratkozási ajándék marad. A szerző tíz percre emelné; a tíz perces változat tartalmát és címét ő adja meg.
 - **F01–F02 (fordított mesteri tanítás):** opcionális, később dönt.
 - **Sorrend:** 1. a Tai Chi-aloldal látványterve képekkel, kötelező átjárással a `fakbolcsessege.com`-ra (ahogy a főoldalról a Tai Chi-ra); 2. tudástár; 3. a Fák Bölcsessége vizsgálata ráér.
+
+## 2026. december 3. — Filozófiai könyvtár: légzés és nemtudás
+
+- **SZERZŐI KÉRÉS:** a meglévő Wilber-anyag mellé forrásolt légzésszótár és gyakorlattár készüljön, külön Buteyko-résszel, történeti, statisztikai és eltérő irányzati háttérrel. A felhasználás: Tai Chi, mozgás, zarándoklat, testtudat, harcművészet, munka és szemlélődés. Az anyag kerüljön a repóba, a hiteles honlapszöveg és későbbi ajándékanyag alapjaként.
+- **SZERZŐI FORRÁSNYOM:** egy angol szerző „Lélegezz” című, HVG-kiadásként felidézett könyve, valamint Weninger Antal Az idő partján című művében felidézett, Teilhard de Chardinhoz kapcsolt légzésvers. Az emlék rögzítése nem igazolja a pontos könyvazonosságot vagy a vers szerzőségét.
+- **ÚJ SZERZŐI REFERENCIA:** Steven D’Souza és Diana Renner: A nemtudás – Hogyan formáljuk versenyelőnnyé a bizonytalanságot? A zen és a szervezetfejlesztés találkozása fontos a szerzőnek. Sárvári György Intuitív út című könyve rokon referencia. A „Hunyd be a szemed, hogy láss” a szerző saját átfordításaként megőrzendő, a Gauguin-hivatkozás külön ellenőrzésével.
+- **KAPCSOLÓDÁSI KÉRÉS:** a munka a Tai Chi oktató műhely elérhető megállapításaira és folyamatára is támaszkodjon. A teljes ChatGPT-projekt megnyitását nem állítjuk; a hozzáférhető előzmény és a repóban rögzített anyag külön jelölendő.
+
+A repóba mentés kifejezetten kért feladat. Új honlapszöveg, feliratkozási rendszer vagy ajándékanyag élesítése nem része ennek a kérésnek.
+
+### 2026. december 3. — Könyvazonosítás és GitHub-feltöltési engedély
+
+- **PONTOSÍTOTT KÖNYVREFERENCIA:** a szerző James Nestor **Lélegzet** című könyvének eKönyv-adatlapját küldte el. Ez lezárja a korábbi „Lélegezz” / HVG-emlék alapján nyitva maradt könyvazonosítást. Adatlap: https://www.ekonyv.hu/ekonyvek/eletmod-egeszseg/egeszseges-eletmod/james_nestor-lelegzet .
+- **MŰHELYEGYEZTETÉS:** a szerző a végleges feltöltés előtt kérte a Tai Chi oktató műhely munkatársának helyzetjelentését, majd átadta Rodu 2026. december 3-i v1.1 briefjét. A beszámoló bekerült a kapcsolódási háttérbe, külön forrásjelöléssel.
+- **FELTÖLTÉSI ENGEDÉLY:** a konkrét helyi anyag és a közös GitHub-cél bemutatása után a szerző kifejezetten engedélyezte a változtatásokat: „Megadom az engedélyt, hogy a GitHubon elvégezd a változásokat. Hajrá”. Ez a meglévő `kadisan/testrepo` repó `site/csendes-konyv` ágán elkészült légzéses és nemtudás-bővítés feltöltésére vonatkozik. Honlapélesítési kérés ebben az üzenetben nincs.

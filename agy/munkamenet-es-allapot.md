@@ -588,3 +588,21 @@ A szerző Tai Chi-aloldali arculati felülírása bekerült a döntésnaplóba. 
 ### 2026-12-02 este — Claude: szerzői döntések átvezetése
 
 A döntésnaplóba került a Tai Chi-aloldal közös kerete (betűk), a cinóbervörös fő gomb, az „integrál” írásmód, az „Öt perc reggel” sorsa, az F01–F02 opcionális jelölése és a munkasorrend. Átvezetve: vizuális brief (bevezető, fő gomb, fakbolcsessege.com-átjárás), `AGENTS.md` vizuális sora, filozófiai ABC (F01–F02 opcionális; „integrál” írásmód), Wilber-háttér (írásmód). A tusfestészeti README nem változott. Következő: a Tai Chi-aloldal látványterve; a három kincs képei és a sziluettek még nincsenek a tárolóban.
+
+### 2026-12-03 — ChatGPT: légzéses és nemtudás-háttéranyag
+
+A szerző kérésére az `agy/ajanlatok/taichi/legzes/` mappában elkészült a légzéses gyűjtemény: 44 saját meghatározás, Buteyko-háttér, 13 gyakorlatkártya, történeti/irányzati táblák, hat számszerű kutatási példa, könyv- és idézetazonosítás, 35 soros forrásjegyzék, honlapszöveg-javaslat és egy hét napos, önálló ajándékanyag-kézirat. A forrásoknál szerepel a hozzáférési szint és korlát, nem állítunk mindenhol teljes szövegű hozzáférést. A CP/BOLT nem oxigénmérés vagy általános egészségpontszám.
+
+Külön készült a `nemtudas-es-bizonytalansag.md`: D’Souza–Renner és Sárvári azonosított könyvei, 12 saját munkafogalom, öt saját műhelygyakorlat és szervezetfejlesztési alkalmazási váz. A `muhely-kapcsolodas.md` megőrzi a korábbi műhelyalapok és az új javaslatok különbségét, valamint a teljes projekttörténethez való részleges hozzáférést. A filozófiai ABC és a tudástár indexe mindkét témához hivatkozást kapott.
+
+Nyitott: a „Lélegezz” + HVG + angol szerző pontos könyvazonossága; a Weningernél felidézett Teilhard-vers; a Gauguinnek tulajdonított gondolat eredeti szöveghelye. A Nestor-könyv legális 17 oldalas magyar beleolvasója elérhető, de nem állítjuk, hogy biztosan ez a keresett kötet. A teljes idegen könyvek nem kerültek a repóba.
+
+A mostani munka dokumentációt bővít. Az alkalmazáskód, a publikus letöltési mappa és a saját domain kiadása nem módosult. Az új ajándék nem váltja le az „Öt perc reggel” meglévő anyagát. Ellenőrzési eredmény és átadás: `agy/atadas/chatgpt-2026-12-03-legzes-es-nemtudas.md`.
+
+### 2026-12-03 — Nestor azonosítása és a műhelybeszámoló átvétele
+
+A szerző által elküldött adatlap lezárta a légzéskönyv azonosítását: **James Nestor: Lélegzet**. A könyvjegyzet, a légzéses index és a filozófiai ABC ennek megfelelően frissült; az eKönyv-adatlap L36 rekordként bekerült a forrásjegyzékbe, amely így 36 egyedi forrást tartalmaz. Az adatlap 2021-es kiadást, 372 oldalt, 9789635681006 azonosítót és EPUB/MOBI formátumot közöl. A teljes könyv most nem feldolgozott; továbbra is a 17 oldalas legális magyar beleolvasó a hozzáfért könyvszöveg. Ez a bejegyzés felülírja az előző állapot könyvazonosítási bizonytalanságát.
+
+A `muhely-kapcsolodas.md` a szerző által átadott Rodu v1.1 helyzetjelentését is feldolgozza: meglévő Tai Chi-aloldal, három látogatói út, hét oktatási modul, megőrzendő grafikai alapok és közös átadási rend. A teljes másik ChatGPT-projekt közvetlen elérését továbbra sem állítjuk. A Teilhard-vers és a Gauguin-szöveghely nyitott maradt.
+
+A korábbi feltöltést az automatikus jóváhagyási ellenőrzés a pontos célra és tartalomra szóló engedély hiánya miatt megállította. A szerző az egyeztetés és könyvazonosítás után külön engedélyezte a GitHub-változtatásokat; ez a döntésnaplóban rögzítve. A végleges feltöltési tartalom 17 dokumentációs fájl. A friss könyvadat és a műhelyegyeztetés után a 44 fogalom, 13 kártya, 36 forrás és 14 Markdown-dokumentum relatív hivatkozásai ismét ellenőrizve, a CSV-sorok 11 mezősek, a `git diff --check` sikeres. Az előző 48/48 alkalmazásteszt és build óta csak dokumentáció változott. A feltöltés után a távoli commit egyezése igazolandó; a következő tartalmi lépés a szerzői válogatás. A honlap kiadása külön feladat marad.

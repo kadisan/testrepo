@@ -80,3 +80,13 @@ Kapcsolódó szabályok: [márkahang](../../kozos/markahang.md), [vizuális brie
 
 - [Ken Wilber – integrál filozófiai háttér](integral-filozofia-wilber.md): AQAL, négy kvadráns, fejlődés, integrál életpraxis, kritikai kontroll és saját Tai Chi-alkalmazási példák.
 - [Tudástár és ingyenes anyagok](tudastar-es-ingyenes-anyagok.md): Vadas Mihály referenciája és a GitHub–Cloudflare közzétételi javaslat.
+
+## 8. Bővítés — légzés, nemtudás és műhelykapcsolat (2026-12-03)
+
+- [Légzés — központi tartalomjegyzék](legzes/README.md): 44 fogalom, Buteyko-háttér, 13 gyakorlatkártya, történeti és irányzati összevetés, kutatási adatok és forrásjegyzék.
+- [Légzés — fogalmi szótár](legzes/fogalmi-szotar.md): fiziológiai, módszertani és hagyományos fogalmak saját magyar meghatározásokkal. Külön kezeli az érzést, a mérést és a spirituális értelmezést.
+- [A nemtudás és az intuitív tanulás](nemtudas-es-bizonytalansag.md): D’Souza–Renner, Sárvári György, 12 saját munkafogalom és öt saját műhelygyakorlat. A „Hunyd be a szemed, hogy láss” a szerző saját átfordításaként őrzendő; a Gauguin-eredet nem lezárt.
+- [Kapcsolódás a Tai Chi oktató műhelyhez](muhely-kapcsolodas.md): a ténylegesen hozzáférhető műhelyeredmények, a részleges hozzáférés határa és a forrásból tananyagig vezető szerkesztési sorrend.
+- [Hét nap légzésfigyelem](legzes/het-nap-legzesfigyelem.md): önálló, szerzői átnézésre kész ajándékanyag-kézirat. Nem váltja le az „Öt perc reggel” meglévő anyagát.
+
+Az új dokumentumok forrásolt szerkesztési alapok. Nem jelentik új képesítés, légzésterápia, meghirdetett szervezetfejlesztői program vagy jóváhagyott honlapszöveg létrejöttét. A keresett légzéskönyvet a szerző megadott adatlapja alapján James Nestor **Lélegzet** című műveként azonosítottuk. A Weningernél felidézett Teilhard-vers pontos azonosítása továbbra is nyitottként dokumentált.
