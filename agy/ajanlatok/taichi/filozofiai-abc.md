@@ -90,3 +90,12 @@ Kapcsolódó szabályok: [márkahang](../../kozos/markahang.md), [vizuális brie
 - [Hét nap légzésfigyelem](legzes/het-nap-legzesfigyelem.md): önálló, szerzői átnézésre kész ajándékanyag-kézirat. Nem váltja le az „Öt perc reggel” meglévő anyagát.
 
 Az új dokumentumok forrásolt szerkesztési alapok. Nem jelentik új képesítés, légzésterápia, meghirdetett szervezetfejlesztői program vagy jóváhagyott honlapszöveg létrejöttét. A keresett légzéskönyvet a szerző megadott adatlapja alapján James Nestor **Lélegzet** című műveként azonosítottuk. A felidézett lépcsővers a szövegegyezés alapján **Tamkó Sirató Károly: Emelkedés** című műve. A korábbi Teilhard-nyom visszavont téves azonosítás. A vers konkrét Weninger- vagy Yesudian-kötetbeli helye továbbra is nyitott.
+
+## 9. Tamkó Sirató Károly — megőrzött referencia (2026-12-03)
+
+A szerző kérésére az **Emelkedés és a jógaírások** önálló helyet kaptak a filozófiai szótárban:
+
+- [Tamkó Sirató — szócikk, hat munkafogalom és három rövid idézet](tamko-sirato-kepvers-es-joga.md).
+- [A szerző által átadott teljes, kétoldalas PDF](../../forrasok/tamko-sirato/emelkedes-es-joga-irasok-kapott-osszeallitas-2026-12-03.pdf), változatlan másolatként megőrizve; [eredet és ellenőrzés](../../forrasok/tamko-sirato/README.md).
+
+A felhasználás iránya: légzés, testtudat, figyelem, hétköznapi gyakorlás és irodalmi megszólítás a Tai Chi-oldalhoz. A pontos idézet, a történeti forrás és a saját honlapszöveg-javaslat külön jelölést kapott.

@@ -44,3 +44,7 @@ Források: [Cloudflare Workers limits](https://developers.cloudflare.com/workers
 A [légzéses gyűjtemény](legzes/README.md) összekapcsolja a közös szókincset, a Buteyko-módszert, az eltérő hagyományokat és a kutatási adatokat. [Honlapszöveg-javaslatok](legzes/webszoveg-es-csali.md) és egy önálló [hét napos ajándékanyag-kézirat](legzes/het-nap-legzesfigyelem.md) is készült. A [nemtudás-háttér](nemtudas-es-bizonytalansag.md) külön filozófiai kapcsolódás, nem légzésterápia.
 
 A későbbi, 2026-12-02 esti szerzői döntés szerint az „Öt perc reggel” **feliratkozási ajándék marad**; a tízperces bővítéshez a tartalmat és címet a szerző adja meg. Ez a döntés az első, december 2-i tudástárjavaslatnál későbbi. A mostani gyűjtés nem alakít ki új feliratkozási feltételt vagy letöltési folyamatot. Az új kézirat önálló javaslat, nem a meglévő ajándék átdolgozása.
+
+### Megőrzött irodalmi referencia — Tamkó Sirató
+
+A szerző kérésére a [Tamkó Sirató-szócikk](tamko-sirato-kepvers-es-joga.md) a filozófiai szótár része: hat munkafogalom, három rövid, forrással megadott idézet és az ellenőrzött jógaírások térképe. A [kapott kétoldalas PDF](../../forrasok/tamko-sirato/emelkedes-es-joga-irasok-kapott-osszeallitas-2026-12-03.pdf) változatlanul megőrizve. Lehetséges későbbi felhasználás: légzésről szóló esszé, a gyakorlás személyes bemutatása vagy egy ajándékanyag irodalmi nyitánya. A konkrét honlapközlés szövegét és helyét még szerkesztjük.

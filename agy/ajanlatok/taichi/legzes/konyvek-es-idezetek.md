@@ -1,6 +1,6 @@
 # Könyvek, hozzáférés és a felidézett vers
 
-2026-12-03 · v1.2 · bibliográfiai és forráskritikai jegyzet
+2026-12-03 · v1.3 · bibliográfiai és forráskritikai jegyzet
 
 ## Azonosított könyv: James Nestor — Lélegzet
 
@@ -47,7 +47,9 @@ Rövid, ellenőrzött részlet, a lépcsőn felfelé haladó olvasás sorrendjé
 
 Az Óbudai Anziksz a verset lépcsőzetes elrendezésben közli. Aczél Géza **Tamkó Sirató Károly** című, 1981-es akadémiai monográfiája a nyomtatott 159. oldalon szintén megnevezi az Emelkedést, és alulról felfelé építkező versként tárgyalja. A monográfia teljes könyvként, a vers szövege a folyóiratcikkben volt olvasható; az első versközlés évét és lapszámát most nem igazoltuk. [L37, L38]
 
-**Szerkesztési státusz:** a vers szerzője, címe, a keresett sor és a lépcsőforma azonosított. Az külön nyitott, hogy Sándor **Az idő partján** vagy a **Sport és jóga** melyik kiadásában, melyik oldalon olvasta. A Weninger-könyv nyilvános, nem hitelesített OCR-átirata nem igazolta a vershelyet; a hiányos találatból nem állítjuk, hogy a vers nincs a könyvben. Sem az OCR teljes másolatát, sem a teljes verset nem tároljuk.
+**Szerkesztési státusz:** a vers szerzője, címe, a keresett sor és a lépcsőforma azonosított. Az külön nyitott, hogy Sándor **Az idő partján** vagy a **Sport és jóga** melyik kiadásában, melyik oldalon olvasta. A Weninger-könyv nyilvános, nem hitelesített OCR-átirata nem igazolta a vershelyet; a hiányos találatból nem állítjuk, hogy a vers nincs a könyvben. Az OCR teljes másolatát nem tároljuk. A szerző később átadott, teljes versátiratot tartalmazó kétoldalas PDF-jét kifejezett kérésére [változatlanul archiváltuk](../../../forrasok/tamko-sirato/README.md).
+
+[Önálló Tamkó Sirató-szócikk és idézetbank](../tamko-sirato-kepvers-es-joga.md): a kapott PDF, a további jógaírások forrásai és a honlapszerkesztésben használható saját kapcsolódások együtt elérhetők.
 
 **Saját szerkesztési alkalmazás:** a lépcsőforma kapcsolható a figyelem, a mozgás és a cselekvőképesség témájához. Az alulról felfelé és visszafelé olvasás jelentéskülönbsége önálló irodalmi megfigyelési feladat lehet. Az idézet irodalmi kapcsolódás, nem klinikai állítás vagy légzésütem-előírás.
 

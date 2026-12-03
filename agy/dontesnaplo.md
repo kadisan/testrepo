@@ -346,3 +346,7 @@ A repóba mentés kifejezetten kért feladat. Új honlapszöveg, feliratkozási 
 
 - **PONTOSÍTOTT KERESÉSI KÉRÉS:** a szerző Tersánszky Józsi Jenő nevét, a jó légzéshez és tetterőhöz kapcsolódó verssort, valamint a felfelé és lefelé olvasható lépcsőformát adta meg. Kéri a vers megtalálását. Lehetséges idéző könyvként a Sport és jóga című kötetet is megnevezte; a kiadás és oldalszám nincs megadva. Az elhangzott név keresési támpont, a forrás szerinti szerzőség ellenőrzendő.
 - **KIFEJEZETT MUNKAMÓD:** ha egy diktált nevet, címet vagy szöveget nem értünk tisztán, röviden vissza kell kérdezni. A kevés kérdésre vonatkozó korábbi elv ilyen esetben nem indokolja a találgatást. Ez a közös együttműködési fájlba is bekerül.
+
+### 2026. december 3. — Tamkó Sirató: a kapott PDF megőrzése és idézetreferencia
+
+A szerző átadta a `Tamko_Sirato_Karoly_Emelkedes_es_joga_irasok.pdf` című, kétoldalas összeállítást. Kifejezetten kéri a repóban való elhelyezését a filozófiai szótárhoz kapcsolva. Az Emelkedést és a kapcsolódó szövegeket későbbi honlapszöveghez és idézéshez használható irodalmi referenciának választotta. A teljes kapott PDF megőrzendő; a pontos szövegforrások és a saját szerkesztési felhasználások megkülönböztetendők. Konkrét új honlapszakaszt, elrendezést vagy közzétételi időpontot ebben a kérésben nem adott meg.
