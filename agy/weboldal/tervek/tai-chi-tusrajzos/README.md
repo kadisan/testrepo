@@ -18,3 +18,26 @@ Törtfehér papír, tusfekete, ködszürke, visszafogott cinóbervörös; halvá
 
 ## Átadási állapot
 A vizuális irány szöveges rögzítése megtörtént. A beszélgetésben elkészült asztali és mobil képi kroki bináris állományainak repóba feltöltése külön ellenőrzendő. Nem jóváhagyott végleges dizájn, nem működő előfizetői felület.
+
+
+## 2026-12-03, 11:41 CET — vizuális ABC pontosítása
+
+Szerzői irány: a 2. látványterv történetvezetése és a 3. látványterv szerkezete a folytatás alapja. A Tai Chi-aloldal saját arculata, nem a teljes főoldal újratervezése.
+
+### Pecsét és szín
+- Az eredeti közös 中軸節奏 pecsét alakja, írásjegyei, nyomati textúrája és vöröse megőrzendő. Forrás: [pecsét-README](../../../forrasok/pecset/README.md); az eredeti vörös közelítő értéke `#ba2a16`. Nem újraszínezendő. A webes kivágás átlátszó hátterű.
+- Javasolt színtokenek (a pecsét kivételével munkaváltozat): papír `#F3EEE3`, tus `#292824`, pára `#A49F93`, halványzöld `#C5D2C1`. A fő gomb cinóbervörös; pontos árnyalat és kontraszt ellenőrizendő. A zöld csak ritka kiegészítő. A főoldal arculata változatlan.
+
+### Üres tér és képi ritmus
+- Kevesebb hegy: a hegyvonulat nem ismétlődő háttérminta. A három kincs jóváhagyott eredeti tusfestményei érintetlenek; az azokban eleve megjelenő táj megmarad. Az egyéb szakaszok alapja a nyugodt papírfelület, legfeljebb egy-egy ritka, finom tusnyom.
+- Az oktató mozgássziluettjein nincs kerti vagy ipari háttér. Szemüveg, jellegzetes arc, az **áll környékén egyértelműen látható őszülő szakáll**. A tényleges mozdulatok eredeti felvételhez kötött ellenőrzése kötelező a tananyagban.
+- A tudástár és a személyes/online kapcsolódás blokkja jól olvasható, tiszta felületet kap. Ne legyen mindenhol hegy, bambusz, virág vagy ecsetvonás.
+
+### Mozgási nyelv — megvalósítási javaslat
+- Belépő grafika: finom áttűnés (400–700 ms), minimális elmozdulás (0–8 px), egyszer, nem folyamatos hurokban. A szöveg azonnal olvasható.
+- Háttér: szükség esetén áttetsző, 4–10% körüli opacitású tusmotívum, dekorációként, a szöveg mögött megfelelő kontraszttal. Nem kötelező minden szakaszban. Nem animált parallax-háttér.
+- Mozdulatsor: kézi léptetés vagy felhasználó által indított lejátszás, csak az eredeti felvételek sorrendjében ellenőrzött fázisokból. Nincs önkényes interpoláció vagy kitalált technikai állítás. A jelen illusztrációk nem hitelesített oktatási fázisok.
+- A pecsét statikus, nincs pulzálás, forgás vagy folyamatos effekt. Videó csak valódi forrással, indítás felhasználói döntésre.
+- `prefers-reduced-motion: reduce` esetén nincs animáció, minden elem látható és hozzáférhető. Billentyűzetes kezelés, 44 px érintési cél, legalább 4,5:1 szövegkontraszt, 390 px-en nincs kilógás.
+
+A szerzői döntések fent rögzítettek; a konkrét animációs időzítések és opacitások tervezői javaslatok. A privát főnix-háttértörténet nem publikálandó, és nem kerül a nyilvános repóba. A grafikai fájlok teljes archiválása, reszponzív HTML és animációs implementáció külön ellenőrzendő; ez nem élesítés.
