@@ -101,3 +101,8 @@ A szerző az előző, vízszintes hatos látványpróba helyett ismét az eredet
 ### 2026-12-04 · Hat kapu: válaszok és beúszás
 
 A [hat kapu látogatói válaszai](hat-kapu/valaszok-2026-12-04.md) Sápi Ádám jegyzetének ellenőrzött témáiból készített önálló, rövid honlapszövegek, szerzői jóváhagyásra várnak. Minden kapu a „Miért jó neked a Tai Chi?” kérdésre válaszol. A korábbi grafikai döntés változatlan. Az önálló HTML-próbában a hat válaszváltás, 320 ms beúszás, billentyűzet, bezárás, csökkentett mozgás és 390 px-es vízszintes túlcsordulás ellenőrzése sikeres a böngészőbe betöltött HTML-tartalommal. A bináris képek és önálló HTML repóarchiválása nem történt meg ebben a körben; nincs élesítés.
+
+
+### 2026-12-04 · Szerzői döntés: A mozgás íve parkoltatása
+
+A szerző az első mozgásszekvencia-próba után kéri a funkció parkoltatását: „legyen ott, de a használata felhasználó jelzése alapján. Tehát akkor vesszük elő, a felhasználó kéri”. A nyilvános oldal szerkezetében megőrizzük a lehetőséget, de a szekvencia nem indul automatikusan, nem kötelező látogatói állomás; csak kifejezett felhasználói aktiválásra nyílik meg. A pontos vezérlő és a végleges grafika nem jóváhagyott. A tananyagok és videók korábbi helyfenntartása változatlan. A mozgásszekvencia további kidolgozását most nem folytatjuk. Következő vizuális iteráció: A három kincs (Jing, Qi, Shen), a korábban elfogadott eredeti tusrajzok megőrzésével. Nem élesítés.
