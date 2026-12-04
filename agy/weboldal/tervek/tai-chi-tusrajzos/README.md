@@ -93,3 +93,6 @@ A szerző a három bemutatott, javított vizuális koncepció közül a **3. (C)
 ### 2026-12-04 · Szerzői vizuális döntés: hat kapu, eredeti 3×2 kompozíció
 
 A szerző az előző, vízszintes hatos látványpróba helyett ismét az eredeti, csatolt „Tengely és tempó – Hat kapu útja” képet jelölte meg: „ezt és így!”. A 3×2 kompozíció, az eredeti hat tusrajz, sorrend (Egészség, Energetika, Mozgás / Flow, Harcművészet, Önismeret), eredeti kalligrafikus hangulat, rövid cinóber ecsetvonások, növényi motívumok megőrzendők. Nem rajzoljuk újra és nem cseréljük le a figurákat; nem rendezzük a hat kaput egy sorba. A C interakciós irány marad: kiválasztott kapu hangsúlyos, többi finoman halványul, tartalma külön kibomlik a kompozíció alatt. A mobil alkalmazkodás során a sorrend megőrzendő. A feliratok élő HTML-szövegek legyenek, a korábban rögzített helyes „Szabadabban mozognék.” alakot használva, nem a raszteres felirathibát. A kulcsmondat a Hová juthatsz el? szakaszban marad. Ez vizuális döntés, nem élesítés; a csatolt bináris kép újbóli archiválását ez a szöveges commit nem igazolja.
+
+
+**Kötelező szerzői referencia és eltéréskezelés:** [Hat kapu – végleges döntés, 2026-12-04](hat-kapu/szerzoi-dontes-2026-12-04.md). A két PNG eltérő fájlazonosságú; az utolsó csatolmány az irányadó. Eltérést dokumentálni és érdemi változtatás előtt a szerzővel jóváhagyatni kell.
