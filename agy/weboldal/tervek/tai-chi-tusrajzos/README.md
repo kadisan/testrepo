@@ -96,3 +96,8 @@ A szerző az előző, vízszintes hatos látványpróba helyett ismét az eredet
 
 
 **Kötelező szerzői referencia és eltéréskezelés:** [Hat kapu – végleges döntés, 2026-12-04](hat-kapu/szerzoi-dontes-2026-12-04.md). A két PNG eltérő fájlazonosságú; az utolsó csatolmány az irányadó. Eltérést dokumentálni és érdemi változtatás előtt a szerzővel jóváhagyatni kell.
+
+
+### 2026-12-04 · Hat kapu: válaszok és beúszás
+
+A [hat kapu látogatói válaszai](hat-kapu/valaszok-2026-12-04.md) Sápi Ádám jegyzetének ellenőrzött témáiból készített önálló, rövid honlapszövegek, szerzői jóváhagyásra várnak. Minden kapu a „Miért jó neked a Tai Chi?” kérdésre válaszol. A korábbi grafikai döntés változatlan. Az önálló HTML-próbában a hat válaszváltás, 320 ms beúszás, billentyűzet, bezárás, csökkentett mozgás és 390 px-es vízszintes túlcsordulás ellenőrzése sikeres a böngészőbe betöltött HTML-tartalommal. A bináris képek és önálló HTML repóarchiválása nem történt meg ebben a körben; nincs élesítés.
