@@ -99,3 +99,8 @@ A szerző kérésére az **Emelkedés és a jógaírások** önálló helyet kap
 - [A szerző által átadott teljes, kétoldalas PDF](../../forrasok/tamko-sirato/emelkedes-es-joga-irasok-kapott-osszeallitas-2026-12-03.pdf), változatlan másolatként megőrizve; [eredet és ellenőrzés](../../forrasok/tamko-sirato/README.md).
 
 A felhasználás iránya: légzés, testtudat, figyelem, hétköznapi gyakorlás és irodalmi megszólítás a Tai Chi-oldalhoz. A pontos idézet, a történeti forrás és a saját honlapszöveg-javaslat külön jelölést kapott.
+
+
+## 10. Akik formálták az utamat — jóváhagyott szellemi és szakmai referenciák (2026-12-04)
+
+A [szerző által jóváhagyott névsor és kapcsolódó gondolatok](../../weboldal/tervek/tai-chi-tusrajzos/akik-formaltak-az-utamat/szerzoi-dontes-2026-12-04.md) négy területet különít el: a mozgás, a jelenlét, a megértés és a lélegzet művészete. A dokumentum a személyes tanítói kapcsolatokat megkülönbözteti a szakmai és szellemi referenciáktól. A Vivien Chao névalak a szerző utolsó pontosítása szerint irányadó. A honlapszöveg jóváhagyott; a konkrét HTML-integráció és élesítés külön feladat.
