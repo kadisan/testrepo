@@ -8,17 +8,20 @@
 - **v5 önálló előnézet:** `fejlesztes-v5/tengely-es-tempo-v5-1-onallo.html` (`python3 onallo-html.py`).
 
 ## Sorrend és forrás
-1. Nyitás, C · Galéria: `claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html`
+1. Nyitás, C · Galéria, visszahúzó figura: `claude-design-atadas-2026-12-07/01-hero-C-visszahuzas.html`
 2. Mi hozott ide? (hat kapu): `hat-kapu/tengely-es-tempo-hat-kapu-v2.html`
 3. A három kincs: `harom-kincs/tengely-es-tempo-harom-kincs-v3.html`
 4–6. Hová juthatsz el?, Akik formálták az utamat, gyakorlás és jelentkezés: `fejlesztes-v5/`
 A blokkok között egységes hullám (egy hegy, egy völgy). A blokkok CSS-e saját hatókörben (`.s-hero`, `.s-kapu`, `.s-kincs`, `.s-v5`); a képernyőfüggő szabályok a `.preview` konténerhez igazodnak.
 
+## Viszony a ChatGPT `claude-design-atadas-2026-12-07/` csomagjához
+A két összefűzés párhuzamosan készült, ugyanazokból a forrásokból. A `claude-design-atadas-2026-12-07/index.html` a ChatGPT vizuális átadása; a `teljes-oldal/` ugyanezt a sorrendet mutatja egyetlen önálló fájlban, **kiegészítve a szerző esti kéréseivel** (alább). A szerző 2026-12-07 19:00-kor kérte, hogy ez a változat kerüljön a közös ágra, és a kolléga innen dolgozzon vissza. Javaslat: a két csomag összevezetésekor az alábbi négy pont kerüljön át a `claude-design-atadas` blokkjaiba is.
+
 ## Szerzői kérések ma este (döntésnapló, 2026-12-07)
 - **Hat kapu:** rámutatásra, fókuszra és koppintásra a kapu erősödik (teljes kép, cinóber név, hosszabb ecsetvonás), a többi öt halványul, mint kattintás után. Helye: `osszefuz.py` → `page_css`. Beépítéskor a hat kapu saját CSS-ébe vidd át.
 - **Jövök:** a betűk az ecsetvonás ívét követik: SVG `textPath` (`#jovok-iv`) a `fejlesztes-v5/index.html` és `kapcsolodas.html` gombjában, stílus a `design.css` 6. pontjában. A gomb neve a rejtett `.cta-label`-ből jön („Jövök”); azonosító és `aria-*` változatlan.
 - **További tanítók és hatások:** natív lenyitó marad.
-- **Nyitás:** fő gomb „Jövök” (nem „Jelzem, hogy jövök”), `#gyakorlas`-ra visz; fejléclinkek a saját blokkokra; a sarkadisandor.hu mellől lekerült a ↗. Javítva: a figura kilógott a dobozából (`.s-hero .art img` abszolút, `object-fit:contain`).
+- **Nyitás:** a Jövök ecsetgomb betűi itt is az ívet követik (`#hero-jovok-iv`), `#gyakorlas`-ra visz; fejléclinkek a saját blokkokra; a sarkadisandor.hu mellől lekerült a ↗. A figura a dobozán belül marad, a széle lágyan a papírba olvad (`.s-hero .art img`: abszolút, `object-fit:contain`, `multiply`, maszk).
 - **Betű:** a próbaként bevezetett betűcserét visszavontam; Georgia és rendszerbetű marad mindenhol.
 
 ## v5.1 javítások (`fejlesztes-v5/design.css` végén, jelölt réteg)

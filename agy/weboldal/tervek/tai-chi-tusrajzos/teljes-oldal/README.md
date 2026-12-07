@@ -10,7 +10,7 @@ A szerző kérése (2026-12-07): a v5 csak a három záróblokkot mutatta; az ol
 
 ## Sorrend és forrás
 
-1. **Nyitás** – fejléc és hero, a december 3-án választott C · Galéria kompozíció: [claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html](../claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html) (a ChatGPT 2026-12-07 18:46-kor pótolta vissza)
+1. **Nyitás** – fejléc és hero, C · Galéria, a „Kapd el a madár tollát” visszahúzó figurával: [claude-design-atadas-2026-12-07/01-hero-C-visszahuzas.html](../claude-design-atadas-2026-12-07/01-hero-C-visszahuzas.html) (a ChatGPT 2026-12-07-i átadása szerint ez a keresett hero; a régebbi kinyújtott karú változat csak referencia)
 2. **Mi hozott ide?** – a hat kapu (ág, közös pecsét), C interakcióval: [hat-kapu/tengely-es-tempo-hat-kapu-v2.html](../hat-kapu/tengely-es-tempo-hat-kapu-v2.html)
 3. **A három kincs** – Jing, Qi, Shen: [harom-kincs/tengely-es-tempo-harom-kincs-v3.html](../harom-kincs/tengely-es-tempo-harom-kincs-v3.html)
 4. **Hová juthatsz el?**, **Akik formálták az utamat**, **Találkozzunk a gyakorlásban!** és a jelentkezés: [fejlesztes-v5/](../fejlesztes-v5/README.md)
@@ -29,7 +29,7 @@ A blokkok között ugyanaz a hullámív áll (egy hegy, egy völgy).
 
 ## Nyitott, szerzői döntés
 
-- **Nyitás, jóváhagyásra:** a hero fő gombja a szerzői döntés szerint „Jövök” (a próbában „Jelzem, hogy jövök” volt), és a gyakorlás blokkjához visz; a fejléc linkjei az oldal saját blokkjaira mutatnak; a sarkadisandor.hu mellől lekerült a ↗ jel. A próbában a tusrajzos figura kilógott a dobozából és rácsúszott az óraadatokra; ez javítva. A betűk itt is Georgia és rendszerbetű, mint az oldal többi részén. A próba eszközsávja és a „Mi hozott ide?” előzetese kimaradt, mert utána a hat kapu következik.
+- **Nyitás, jóváhagyásra:** a hero Jövök ecsetgombjának betűi is az ívet követik; a fejléclinkek az oldal saját blokkjaira mutatnak; a sarkadisandor.hu mellől lekerült a ↗ jel; a kivágott figura széle lágyan beleolvad a papírba (a kivágat háttere melegebb volt a papírnál, és téglalapként látszott). A „Mi hozott ide?” előzetes kimaradt, mert utána a hat kapu következik.
 - A „TENGELY ÉS TEMPÓ” felső sor négy blokkban is megjelenik; egy oldalon belül elég lehet egyszer.
 - Az oldalon három `h1` cím van (hat kapu, három kincs, Hová juthatsz el?); beépítéskor egy maradjon.
 

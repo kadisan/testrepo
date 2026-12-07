@@ -5,7 +5,7 @@ Sorrend: nyitás (fejléc + hero, C · Galéria) → Mi hozott ide? (hat kapu) �
 Hová juthatsz el? → Akik formálták az utamat → Találkozzunk a gyakorlásban!
 
 A forrásokat nem módosítja; mindegyik blokk a saját, jóváhagyott fájljából jön:
-  ../claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html
+  ../claude-design-atadas-2026-12-07/01-hero-C-visszahuzas.html
   ../hat-kapu/tengely-es-tempo-hat-kapu-v2.html
   ../harom-kincs/tengely-es-tempo-harom-kincs-v3.html
   ../fejlesztes-v5/ (index.html, design.css, join-core.mjs, join-ui.mjs)
@@ -94,23 +94,23 @@ def strip_scripts(html):
     return re.sub(r"<script[^>]*>.*?</script>", "", html, flags=re.S), scripts
 
 
-# Nyitás: a C (Galéria) kompozíció, a próba eszközsávja és a „Mi hozott ide?”
-# előzetes nélkül (utána úgyis a hat kapu jön). A fő gomb felirata a szerzői
-# döntés szerint „Jövök”, és a jelentkezéshez visz.
-hero_html = read("claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html")
+# Nyitás: a C (Galéria) kompozíció a „Kapd el a madár tollát” visszahúzó
+# figurával (a ChatGPT 2026-12-07-i átadása szerint ez a keresett hero), a
+# „Mi hozott ide?” előzetes nélkül, mert utána úgyis a hat kapu jön. A Jövök
+# betűi itt is az ecsetvonás ívét követik (szerzői kérés, 2026-12-07).
+hero_html = read("claude-design-atadas-2026-12-07/01-hero-C-visszahuzas.html")
 hero_body, _ = strip_scripts(body_of(hero_html))
-hero_body = re.sub(r'<aside class="tools".*?</aside>', "", hero_body, count=1, flags=re.S)
 hero_body = re.sub(r'<section class="peek".*?</section>', "", hero_body, count=1, flags=re.S)
 hero_body = re.sub(r'<p class="note">.*?</p>', "", hero_body, count=1, flags=re.S)
 hero_body = hero_body.replace('<main class="wrap">', '<div class="c"><div class="blokk-main wrap">', 1).replace("</main>", "</div></div>", 1)
-for a, b in [('href="#practice">Gyakorlás', 'href="#gyakorlas">Gyakorlás'),
-             ('href="#gates">A hat kapu', 'href="#kapuk">A hat kapu'),
-             ('<a class="primary" href="#practice">Jelzem, hogy jövök <span aria-hidden="true">→</span></a>',
-              '<a class="primary" href="#gyakorlas">Jövök <span aria-hidden="true">→</span></a>'),
-             ('<a class="quiet" href="#gates">', '<a class="quiet" href="#kapuk">'),
-             ('sarkadisandor.hu ↗</a>', 'sarkadisandor.hu</a>')]:
+hero_body = re.sub(r' data-design-target="[^"]*"', "", hero_body)
+for a, b in [('href="#kapcsolodas"', 'href="#gyakorlas"'),
+             ('href="#hat-kapu"', 'href="#kapuk"'),
+             ('sarkadisandor.hu ↗</a>', 'sarkadisandor.hu</a>'),
+             ('</svg><span>Jövök</span></a>',
+              '<path id="hero-jovok-iv" d="M40 36 C85 33 125 44 170 50 S215 47 235 40" fill="none"/><text class="cta-text"><textPath href="#hero-jovok-iv" startOffset="50%" text-anchor="middle">Jövök</textPath></text></svg><span class="cta-label">Jövök</span></a>')]:
     assert a in hero_body, a
-    hero_body = hero_body.replace(a, b, 1)
+    hero_body = hero_body.replace(a, b)
 hero_css = styles(hero_html).replace("'Lora',", "").replace("'Source Sans 3','Noto Sans',", "system-ui,")
 hero_css = scope_css(hero_css, ".s-hero", viewport_to_container=True)
 
@@ -158,7 +158,9 @@ page_css = """
 .s-hero{background:#F7F3EA}
 /* A hero-próbában a figura kilógott a saját dobozából, és rácsúszott az
    óraadatokra; most a doboz határain belül marad, arányosan. */
-.s-hero .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.s-hero .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(ellipse 50% 50% at center,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at center,#000 72%,transparent 100%)}
+.s-hero .hero-brush .cta-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.s-hero .hero-brush .cta-text{font:italic 33px Georgia,'Times New Roman',serif;fill:#fff;letter-spacing:.06em}
 .s-kapu,.s-kincs{background:#F7F3EA;color:#292824;font-family:Georgia,'Times New Roman',serif}
 .s-kapu .blokk-main{padding-top:48px}
 .s-v5 .people{padding-top:44px}
