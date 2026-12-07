@@ -137,3 +137,8 @@ A szerző a kapcsolódási blokk fő gombjának végleges feliratát **Jövök**
 ### 2026-12-07 · Helyszínválasztás a Jövök gomb után
 
 Szerzői döntés: két választási lehetőség — **Kesztyűgyár** vagy **Máshol**. Az első a szerdai alkalom dátumválasztását nyitja meg; a második a kívánt helyszín megadását, egyéni egyeztetéssel. A személyre szabott alkalom linkje a Máshol ágat nyitja meg. [Összefűzött v3](osszefuzott-elonezet-2026-12-07-v3.html), commit b9d8d42329956c7b825ac98170a8178dc8053892. A v2 és a jóváhagyott hullámátmenetek, szövegek és Jövök ecsetgomb megmaradnak. Ez helyszínválasztási prototípus, nem igazolt óranaptár, nem foglalás és nem adatbeküldés; böngészős teszt és a fogadó bekötése még nyitott.
+
+
+### 2026-12-07 · Jelentkezés v4 és ellenőrzés
+
+A Jövök → Kesztyűgyár / Máshol választás után kötelező név és egy érvényes elérhetőség (e-mail vagy telefon), opcionális üzenet, ágspecifikus dátum/helyszín és adatkezelési jelölés, majd beküldés. [V4 előnézet](osszefuzott-elonezet-2026-12-07-v4.html) (f270ffa8209ac6bb9839010d27df4915394932f5), [tesztjegyzőkönyv](jelentkezes-teszt-2026-12-07.md): 16/16 JavaScript-függvényteszt sikeres, kizárólag szimulált fogadás. A két fájl visszaolvasva azonos. A meglévő Életutak API telefonszámot követel, a Tai Chi mezőket nem kezeli; külön bővítés szükséges. A valódi Google-mentés, Gmail-értesítés, adatkezelési véglegesítés és böngészős végponttól végpontig teszt nyitott. Nem élesítés. A korábbi dizájn és parkoltatási döntések változatlanok.
