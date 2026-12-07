@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""A Tengely és tempó teljes oldalának összefűzése egyetlen önálló HTML-be.
+
+Sorrend: Mi hozott ide? (hat kapu, a fejléccel) → A három kincs →
+Hová juthatsz el? → Akik formálták az utamat → Találkozzunk a gyakorlásban!
+
+A forrásokat nem módosítja; mindegyik blokk a saját, jóváhagyott fájljából jön:
+  ../hat-kapu/tengely-es-tempo-hat-kapu-v2.html
+  ../harom-kincs/tengely-es-tempo-harom-kincs-v3.html
+  ../fejlesztes-v5/ (index.html, design.css, join-core.mjs, join-ui.mjs)
+
+A blokkok CSS-e saját hatókört kap (.s-kapu, .s-kincs, .s-v5), hogy ne
+írják felül egymást; a képernyőfüggő szabályok a közös .preview konténerhez
+igazodnak, így a „Telefon · 390 px” nézet is működik.
+Futtatás a mappából:  python3 osszefuz.py
+"""
+import pathlib
+import re
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parent
+OUT = HERE / "tengely-es-tempo-teljes-oldal.html"
+
+
+# --- egyszerű CSS-hatókörző ----------------------------------------------
+def split_blocks(css):
+    """Legfelső szintű (előtag, tartalom) párok; a megjegyzéseket eldobja."""
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    out, i, n = [], 0, len(css)
+    while i < n:
+        j = css.find("{", i)
+        if j < 0:
+            break
+        head = css[i:j].strip()
+        depth, k = 1, j + 1
+        while depth and k < n:
+            depth += {"{": 1, "}": -1}.get(css[k], 0)
+            k += 1
+        out.append((head, css[j + 1:k - 1]))
+        i = k
+    return out
+
+
+def scope_selector(sel, scope, keep_global):
+    sel = sel.strip()
+    if not sel:
+        return sel
+    if any(sel.startswith(g) for g in keep_global):
+        return sel
+    if sel in ("body", "html", ":root"):
+        return scope
+    if sel.startswith("*"):
+        return f"{scope} {sel}"
+    if re.match(r"main\b", sel):
+        sel = ".blokk-main" + sel[4:]
+    return f"{scope} {sel}"
+
+
+def scope_css(css, scope, keep_global=(), viewport_to_container=False):
+    parts = []
+    for head, body in split_blocks(css):
+        if head.startswith("@keyframes"):
+            parts.append(f"{head}{{{body}}}")
+        elif head.startswith("@media") or head.startswith("@container"):
+            inner = scope_css(body, scope, keep_global, viewport_to_container)
+            if viewport_to_container and re.search(r"\((max|min)-width", head):
+                head = "@container" + head[len("@media"):] if head.startswith("@media") else head
+            parts.append(f"{head}{{{inner}}}")
+        else:
+            sels = ",".join(scope_selector(s, scope, keep_global) for s in head.split(","))
+            parts.append(f"{sels}{{{body}}}")
+    out = "\n".join(parts)
+    if viewport_to_container:
+        out = re.sub(r"(\d)vw\b", r"\1cqw", out)
+    return out
+
+
+# --- források ------------------------------------------------------------
+def read(rel):
+    return (ROOT / rel).read_text(encoding="utf-8")
+
+
+def styles(html):
+    return "\n".join(re.findall(r"<style[^>]*>(.*?)</style>", html, flags=re.S))
+
+
+def body_of(html):
+    return re.search(r"<body[^>]*>(.*)</body>", html, flags=re.S).group(1)
+
+
+def strip_scripts(html):
+    scripts = re.findall(r"<script[^>]*>(.*?)</script>", html, flags=re.S)
+    return re.sub(r"<script[^>]*>.*?</script>", "", html, flags=re.S), scripts
+
+
+# Hat kapu: a munkasáv és a „Eredeti kép” nézet nélkül.
+kapu_html = read("hat-kapu/tengely-es-tempo-hat-kapu-v2.html")
+kapu_body, (kapu_js,) = strip_scripts(body_of(kapu_html))
+kapu_body = re.sub(r'<div class="work">.*?</div>', "", kapu_body, count=1, flags=re.S)
+kapu_body = re.sub(r'<div id="original" hidden>.*?</div>', "", kapu_body, count=1, flags=re.S)
+kapu_body = kapu_body.replace("<main>", '<div class="blokk-main">', 1).replace("</main>", "</div>", 1)
+kapu_js = re.sub(r"document\.querySelector\('#reset'\)\.onclick=.*?b\.textContent=on\?'Működési próba':'Eredeti kép'\}document\.querySelector\('#reference'\)\.onclick=[^;]*;", "", kapu_js, flags=re.S)
+kapu_js = kapu_js.replace("matchMedia('(max-width:700px)').matches", "document.getElementById('preview').clientWidth<=700")
+assert "#reset" not in kapu_js and "#reference" not in kapu_js
+kapu_css = scope_css(styles(kapu_html), ".s-kapu", viewport_to_container=True)
+
+# Három kincs: a munkasáv, a saját átmenet és a „következő szakasz” felirat nélkül
+# (a blokkok között egységes hullám áll).
+kincs_html = read("harom-kincs/tengely-es-tempo-harom-kincs-v3.html")
+kincs_body, (kincs_js,) = strip_scripts(body_of(kincs_html))
+kincs_body = re.sub(r'<div class="demo">.*?</div>', "", kincs_body, count=1, flags=re.S)
+kincs_body = re.sub(r'<svg class="transition".*?</svg><p class="next">.*?</p>', "", kincs_body, count=1, flags=re.S)
+kincs_body = kincs_body.replace('<main class="section">', '<div class="blokk-main section">', 1).replace("</main>", "</div>", 1)
+kincs_css = scope_css(styles(kincs_html), ".s-kincs", viewport_to_container=True)
+kincs_css += "\n.s-kincs .blokk-main{padding-bottom:12px}"
+
+# A v5 három blokkja és a kapcsolódás.
+v5_html = read("fejlesztes-v5/index.html")
+v5_css = scope_css(read("fejlesztes-v5/design.css"), ".s-v5",
+                   keep_global=(":root", "body", "*", ".toolbar", ".preview", "[hidden]", "button:focus-visible"))
+v5_body = body_of(v5_html)
+v5_body = re.sub(r"<script[^>]*></script>", "", v5_body)
+toolbar = re.search(r'<div class="toolbar".*?</div>', v5_body, flags=re.S).group(0)
+toolbar = toolbar.replace("ÖSSZEFŰZÖTT ELŐNÉZET", "TELJES OLDAL")
+inner = re.search(r'<main class="preview" id="preview">(.*)</main>', v5_body, flags=re.S).group(1)
+nav = re.search(r'<nav class="preview-index".*?</nav>', inner, flags=re.S).group(0)
+inner = inner.replace(nav, "", 1)
+nav = nav.replace('aria-label="Ugrás a három blokk egyikére">',
+                  'aria-label="Ugrás az oldal egyik blokkjára"><a href="#kapuk">Mi hozott ide?</a><a href="#kincsek">A három kincs</a>')
+wave = re.search(r'<div class="transition wave-transition".*?</div>', inner, flags=re.S).group(0)
+
+core = read("fejlesztes-v5/join-core.mjs").replace("export function", "function")
+ui = re.sub(r"^\s*import .*?;\s*$", "", read("fejlesztes-v5/join-ui.mjs"), count=1, flags=re.M)
+
+page_css = """
+/* teljes oldal */
+.s-kapu,.s-kincs{background:#F7F3EA;color:#292824;font-family:Georgia,'Times New Roman',serif}
+.s-kapu .blokk-main{padding-top:48px}
+.s-v5 .people{padding-top:44px}
+.s-v5.wave-only{background:var(--paper)}
+#kapuk,#kincsek{scroll-margin-top:12px}
+"""
+
+html = f"""<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tengely és tempó – teljes oldal, előnézet</title><style>
+{v5_css}
+{kapu_css}
+{kincs_css}
+{page_css}
+</style></head><body>{toolbar}<main class="preview" id="preview">
+<div class="s-v5">{nav}</div>
+<section class="s-kapu" id="kapuk" aria-label="Mi hozott ide?">{kapu_body}</section>
+<div class="s-v5 wave-only">{wave}</div>
+<section class="s-kincs" id="kincsek" aria-label="A három kincs">{kincs_body}</section>
+<div class="s-v5 wave-only">{wave}</div>
+<div class="s-v5">{inner}</div>
+</main>
+<script>(()=>{{{kapu_js}}})();</script>
+<script>(()=>{{{kincs_js}}})();</script>
+<script type="module">
+{core}
+{ui}
+</script>
+</body></html>"""
+
+assert html.count('id="preview"') == 1
+OUT.write_text(html, encoding="utf-8")
+print(f"{OUT.name}: {OUT.stat().st_size // 1024} KB")

@@ -39,11 +39,11 @@ Csak tesztüzem: nincs valódi hálózati küldés, nincs Google-írás, nincs G
 
 A `design.css` v4-es része változatlan; a végére került egy jelölt réteg, amely csak felülír. Szöveg, SVG, azonosító és validációs szerződés nem változott; az invariánsok (egy hullámhegy és egy völgy, íves cinóber Jövök, két történet + lenyíló névsor, Írásaim és videótár parkol) megmaradtak.
 
-- **Betűk:** Lora (címek), Source Sans 3 (szöveg), Cormorant Garamond dőlt (mottók) a közös arculati keret szerint, a `fonts/` mappából (OFL). Eddig Georgia és rendszerbetű volt. **Szerzői jóváhagyásra vár**, mert ez látható változás.
-- **Mottók egy hangon:** a „Nemcsak egy mozdulatsort tanítok…” zárómondat eddig talpatlan dőlt volt, a többi mottó Georgia; most mind Cormorant.
+- **Betűk:** maradnak a jóváhagyott v4-es betűk (Georgia és rendszerbetű). Egy korábbi próbában a főoldal betűire (Lora, Source Sans 3, Cormorant Garamond) cseréltem őket; ezt a szerző visszajelzése után visszavontam, mert a hat kapu és a három kincs is Georgiával készült.
+- **Zárómondat:** a „Nemcsak egy mozdulatsort tanítok…” a v4 egyesítésekor talpatlan dőltre váltott; most újra talpas dőlt, mint a D változatban.
 - **Egy szövegtükör:** az első blokk eddig keskenyebb volt, és máshol kezdődött, mint a másik kettő; most mindhárom ugyanabban a 729 px-es oszlopban áll.
 - **Űrlap:** a hozzájárulási sor három oszlopra szakadt (a link külön oszlopba került) — javítva. A címkék eddig Times betűvel jelentek meg; most a szöveg betűjével, levegővel a mezők között. A státuszüzenet semleges színű, bal oldali cinóber vonallal, sikernél sem piros.
 - **Érintés:** a navigációs, a telefon/e-mail és az adatkezelési link, valamint az előnézeti kapcsolók legalább 44 px-es célt kaptak a sorköz megbontása nélkül.
 - **Szám:** „1&nbsp;000&nbsp;Ft” nem törő szóközzel (`index.html`, `kapcsolodas.html`).
 
-Új látogatói felirat nincs. Nyitott: a dátummező formátumát a látogató böngészőjének nyelve adja (magyar böngészőben magyar); ez CSS-ből nem állítható.
+A teljes oldal (hat kapu, három kincs és ez a három blokk együtt): [../teljes-oldal/](../teljes-oldal/README.md). Új látogatói felirat nincs. Nyitott: a dátummező formátumát a látogató böngészőjének nyelve adja (magyar böngészőben magyar); ez CSS-ből nem állítható.

@@ -17,7 +17,7 @@ Kiindulás: v4 16/16 függvényteszt a [korábbi jegyzőkönyvben](../jelentkeze
 ## Kiadási kapuk
 [x] V5 Node tesztek önálló futtatása — 2026-12-07, Claude: `node --test join-core.test.mjs tai-chi-api.test.mjs` 33/33 sikeres (Node 22).
 [x] Desktop és mobil teljes böngészős ellenőrzés (képernyőképek, konzol) — 2026-12-07, Claude, Chrome: index.html, kapcsolodas.html és az önálló fájl 320/390/768/1440 px-en; nincs vízszintes kilógás, konzolhiba csak a hiányzó favicon (404) a helyi kiszolgálón.
-[~] Vizuális QA Claude Design / szerző — Claude-rész kész (v5.1 réteg, lásd README); szerzői jóváhagyás hátra, különösen a betűcsere.
+[~] Vizuális QA Claude Design / szerző — Claude-rész kész (v5.1 réteg, lásd README; a betűcsere visszavonva); szerzői jóváhagyás hátra.
 [ ] Benedek tartalmi ellenőrzés.
 [ ] Valódi fogadó kódja és szerveroldali tesztek.
 [ ] Tulajdonosi konfiguráció, külön Google munkalap és e-mail próba.
