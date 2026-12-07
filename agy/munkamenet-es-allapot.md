@@ -636,3 +636,7 @@ A `agy/weboldal/tervek/tai-chi-tusrajzos/fejlesztes-v5/` mappában a `design.css
 ### 2026-12-07 este — Claude: kapu-rámutatás, íves Jövök
 
 A teljes oldalon a hat kapu rámutatásra és fókuszra is kiemel és halványít; a Jövök felirat SVG-szövegként az ecsetvonás ívét követi (v5 két HTML-je és `design.css`). 33/33 Node-teszt; Chrome 320/390/768/1440 px, kilógás és konzolhiba nélkül; a gomb neve „Jövök” maradt. A szerző által említett nyitókép a repóban, a fakbolcsessege repóban és a Drive-on sem található. Következő lépés: a nyitókép beérkezése, szerzői jóváhagyás.
+
+### 2026-12-07 este — Claude: nyitás a teljes oldalon
+
+A visszapótolt C hero a teljes oldal elejére került (fejléc, figura, óraadatok, majd hullám és a hat kapu). Javítva: a figura a dobozán belül marad. Chrome 320/390/768/1440 px, kilógás és konzolhiba nélkül.

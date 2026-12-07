@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """A Tengely és tempó teljes oldalának összefűzése egyetlen önálló HTML-be.
 
-Sorrend: Mi hozott ide? (hat kapu, a fejléccel) → A három kincs →
+Sorrend: nyitás (fejléc + hero, C · Galéria) → Mi hozott ide? (hat kapu) → A három kincs →
 Hová juthatsz el? → Akik formálták az utamat → Találkozzunk a gyakorlásban!
 
 A forrásokat nem módosítja; mindegyik blokk a saját, jóváhagyott fájljából jön:
+  ../claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html
   ../hat-kapu/tengely-es-tempo-hat-kapu-v2.html
   ../harom-kincs/tengely-es-tempo-harom-kincs-v3.html
   ../fejlesztes-v5/ (index.html, design.css, join-core.mjs, join-ui.mjs)
@@ -93,6 +94,26 @@ def strip_scripts(html):
     return re.sub(r"<script[^>]*>.*?</script>", "", html, flags=re.S), scripts
 
 
+# Nyitás: a C (Galéria) kompozíció, a próba eszközsávja és a „Mi hozott ide?”
+# előzetes nélkül (utána úgyis a hat kapu jön). A fő gomb felirata a szerzői
+# döntés szerint „Jövök”, és a jelentkezéshez visz.
+hero_html = read("claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html")
+hero_body, _ = strip_scripts(body_of(hero_html))
+hero_body = re.sub(r'<aside class="tools".*?</aside>', "", hero_body, count=1, flags=re.S)
+hero_body = re.sub(r'<section class="peek".*?</section>', "", hero_body, count=1, flags=re.S)
+hero_body = re.sub(r'<p class="note">.*?</p>', "", hero_body, count=1, flags=re.S)
+hero_body = hero_body.replace('<main class="wrap">', '<div class="c"><div class="blokk-main wrap">', 1).replace("</main>", "</div></div>", 1)
+for a, b in [('href="#practice">Gyakorlás', 'href="#gyakorlas">Gyakorlás'),
+             ('href="#gates">A hat kapu', 'href="#kapuk">A hat kapu'),
+             ('<a class="primary" href="#practice">Jelzem, hogy jövök <span aria-hidden="true">→</span></a>',
+              '<a class="primary" href="#gyakorlas">Jövök <span aria-hidden="true">→</span></a>'),
+             ('<a class="quiet" href="#gates">', '<a class="quiet" href="#kapuk">'),
+             ('sarkadisandor.hu ↗</a>', 'sarkadisandor.hu</a>')]:
+    assert a in hero_body, a
+    hero_body = hero_body.replace(a, b, 1)
+hero_css = styles(hero_html).replace("'Lora',", "").replace("'Source Sans 3','Noto Sans',", "system-ui,")
+hero_css = scope_css(hero_css, ".s-hero", viewport_to_container=True)
+
 # Hat kapu: a munkasáv és a „Eredeti kép” nézet nélkül.
 kapu_html = read("hat-kapu/tengely-es-tempo-hat-kapu-v2.html")
 kapu_body, (kapu_js,) = strip_scripts(body_of(kapu_html))
@@ -134,11 +155,15 @@ ui = re.sub(r"^\s*import .*?;\s*$", "", read("fejlesztes-v5/join-ui.mjs"), count
 
 page_css = """
 /* teljes oldal */
+.s-hero{background:#F7F3EA}
+/* A hero-próbában a figura kilógott a saját dobozából, és rácsúszott az
+   óraadatokra; most a doboz határain belül marad, arányosan. */
+.s-hero .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .s-kapu,.s-kincs{background:#F7F3EA;color:#292824;font-family:Georgia,'Times New Roman',serif}
 .s-kapu .blokk-main{padding-top:48px}
 .s-v5 .people{padding-top:44px}
 .s-v5.wave-only{background:var(--paper)}
-#kapuk,#kincsek{scroll-margin-top:12px}
+#nyitas,#kapuk,#kincsek{scroll-margin-top:12px}\n.s-hero .wrap{padding-bottom:8px}
 /* Hat kapu: rámutatásra vagy fókuszra a kapu erősödik, a többi halványul
    (szerzői kérés, 2026-12-07), ugyanúgy, mint kattintás után. */
 .s-kapu .gates:has(.gate:hover) .gate:not(:hover) .art,
@@ -154,11 +179,14 @@ page_css = """
 
 html = f"""<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tengely és tempó – teljes oldal, előnézet</title><style>
 {v5_css}
+{hero_css}
 {kapu_css}
 {kincs_css}
 {page_css}
 </style></head><body>{toolbar}<main class="preview" id="preview">
 <div class="s-v5">{nav}</div>
+<section class="s-hero" id="nyitas" aria-label="Tengely és tempó">{hero_body}</section>
+<div class="s-v5 wave-only">{wave}</div>
 <section class="s-kapu" id="kapuk" aria-label="Mi hozott ide?">{kapu_body}</section>
 <div class="s-v5 wave-only">{wave}</div>
 <section class="s-kincs" id="kincsek" aria-label="A három kincs">{kincs_body}</section>

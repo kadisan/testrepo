@@ -10,9 +10,10 @@ A szerző kérése (2026-12-07): a v5 csak a három záróblokkot mutatta; az ol
 
 ## Sorrend és forrás
 
-1. **Mi hozott ide?** – a fejléc (TENGELY ÉS TEMPÓ, ág, közös pecsét) és a hat kapu, C interakcióval: [hat-kapu/tengely-es-tempo-hat-kapu-v2.html](../hat-kapu/tengely-es-tempo-hat-kapu-v2.html)
-2. **A három kincs** – Jing, Qi, Shen: [harom-kincs/tengely-es-tempo-harom-kincs-v3.html](../harom-kincs/tengely-es-tempo-harom-kincs-v3.html)
-3. **Hová juthatsz el?**, **Akik formálták az utamat**, **Találkozzunk a gyakorlásban!** és a jelentkezés: [fejlesztes-v5/](../fejlesztes-v5/README.md)
+1. **Nyitás** – fejléc és hero, a december 3-án választott C · Galéria kompozíció: [claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html](../claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html) (a ChatGPT 2026-12-07 18:46-kor pótolta vissza)
+2. **Mi hozott ide?** – a hat kapu (ág, közös pecsét), C interakcióval: [hat-kapu/tengely-es-tempo-hat-kapu-v2.html](../hat-kapu/tengely-es-tempo-hat-kapu-v2.html)
+3. **A három kincs** – Jing, Qi, Shen: [harom-kincs/tengely-es-tempo-harom-kincs-v3.html](../harom-kincs/tengely-es-tempo-harom-kincs-v3.html)
+4. **Hová juthatsz el?**, **Akik formálták az utamat**, **Találkozzunk a gyakorlásban!** és a jelentkezés: [fejlesztes-v5/](../fejlesztes-v5/README.md)
 
 A blokkok között ugyanaz a hullámív áll (egy hegy, egy völgy).
 
@@ -28,7 +29,7 @@ A blokkok között ugyanaz a hullámív áll (egy hegy, egy völgy).
 
 ## Nyitott, szerzői döntés
 
-- **Külön nyitókép (hero):** 2026-12-07 18:45-kor is ellenőrizve: sem ebben a repóban (minden ág), sem a fakbolcsessege repóban, sem a Drive-on nincs; a szerző szerint a ChatGPT visszatöltötte, de feltöltés nem érkezett. A repóban nincs olyan tusrajzos nyitás, amely a hat kapu fölött állna. A december 3-i C változat aszimmetrikus nyitása generált látványterv volt, a képe nem került a repóba. A december 2-i pecsétes terv nyitása (`../../tai-chi-pecsetes/`) zöld, azóta elavult színvilágú. Most a hat kapu fejléce (ág, pecsét, „Mi hozott ide?”) nyitja az oldalt.
+- **Nyitás, jóváhagyásra:** a hero fő gombja a szerzői döntés szerint „Jövök” (a próbában „Jelzem, hogy jövök” volt), és a gyakorlás blokkjához visz; a fejléc linkjei az oldal saját blokkjaira mutatnak; a sarkadisandor.hu mellől lekerült a ↗ jel. A próbában a tusrajzos figura kilógott a dobozából és rácsúszott az óraadatokra; ez javítva. A betűk itt is Georgia és rendszerbetű, mint az oldal többi részén. A próba eszközsávja és a „Mi hozott ide?” előzetese kimaradt, mert utána a hat kapu következik.
 - A „TENGELY ÉS TEMPÓ” felső sor négy blokkban is megjelenik; egy oldalon belül elég lehet egyszer.
 - Az oldalon három `h1` cím van (hat kapu, három kincs, Hová juthatsz el?); beépítéskor egy maradjon.
 
