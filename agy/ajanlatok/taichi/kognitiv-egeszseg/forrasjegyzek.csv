@@ -1,0 +1,9 @@
+id;tipus;szerzo_vagy_intezmeny;cim;ev;url;ellenorzesi_allapot;felhasznalas
+F01;interju;BAZU Interviews;Agykutató: ennyit számítanak a mindennapi szokásaid az agyad jövőjére;;https://podhub.hu/bazu-interviews/agykutato-ennyit-szamitanak-a-mindennapi-szokasaid-az-agyad-jovojere/;valószínű azonosítás indexelt adatlappal a közvetlen megnyitás sikertelen;01:42:20 prioritások egyezése
+F02;intézményi;Magyar Tudományos Akadémia;Lendületesek: Horváth András Attila;2024;https://mta.hu/lendulet/lenduletesek-horvath-andras-attila-113764;indexelt intézményi forrás;kutató szakmai azonosítása
+F03;intézményi;Semmelweis Egyetem;Dr. Horváth András Attila: a korai prevenció csökkentheti a demenciában szenvedők számát;2021;https://semmelweis.hu/hirek/2021/07/03/dr-horvath-andras-attila-a-korai-prevencio-csokkentheti-a-demenciaban-szenvedok-szamat/;indexelt intézményi forrás;kutatási háttér
+F04;áttekintés;Vinod Menon;20 years of the default mode network: a review and synthesis;2023;https://pmc.ncbi.nlm.nih.gov/articles/PMC10524518/;indexelt cikk és absztrakt;DMN és háromhálózatos modell
+F05;áttekintés;Menon és Uddin;Saliency switching attention and control: a network model of insula function;2010;https://pubmed.ncbi.nlm.nih.gov/20512370/;absztrakt;hálózati váltás és szaliencia
+F06;konszenzus;Stern és mtsai;Whitepaper: Defining and investigating cognitive reserve brain reserve and brain maintenance;2020;https://pubmed.ncbi.nlm.nih.gov/30222945/;absztrakt és indexelt teljes szöveg;rezerv fogalmi különbségek
+F07;bizottsági jelentés;Livingston és mtsai;Dementia prevention intervention and care: 2024 report of the Lancet standing Commission;2024;https://doi.org/10.1016/S0140-6736(24)01296-0;indexelt jelentés;14 módosítható kockázati tényező
+F08;hivatalos definíció;WHO;Constitution of the World Health Organization;1946;https://www.who.int/about/governance/constitution;indexelt hivatalos definíció;fizikai mentális szociális jóllét
