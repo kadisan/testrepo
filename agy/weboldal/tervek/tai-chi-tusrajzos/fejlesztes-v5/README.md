@@ -28,3 +28,7 @@ Minden változtatásnál külön commit és rövid leírás: mi változott, mié
 
 ## Határ
 Csak tesztüzem: nincs valódi hálózati küldés, nincs Google-írás, nincs Gmail-értesítés. A meglévő éles HTML-t, Életutak API-t, konfigurációt és fogadót nem érinti. A valódi fogadó fejlesztése és tulajdonosi konfigurálása külön munkacsomag.
+
+## 2026-12-07 · Külön fogadójelölt hozzáadva
+
+[tai-chi-api.mjs](tai-chi-api.mjs), [TaiChi.gs](TaiChi.gs), [tai-chi-api.test.mjs](tai-chi-api.test.mjs), [fogadó fejlesztési napló](FOGADO-FEJLESZTES.md). A közös szerveroldali validáció 14/14 közvetlen függvénypróbája sikeres. Az API és Apps Script jelölt nincs telepítve, nincs útvonalhoz vagy HTML-hez kötve. A teljes tesztparancs a mappából: `node --test join-core.test.mjs tai-chi-api.test.mjs`; a Node-futtatás még ellenőrizendő. Éles adatfogadás csak a QA-kapuk teljesülése után.
