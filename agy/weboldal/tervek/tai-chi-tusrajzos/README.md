@@ -142,3 +142,8 @@ Szerzői döntés: két választási lehetőség — **Kesztyűgyár** vagy **M�
 ### 2026-12-07 · Jelentkezés v4 és ellenőrzés
 
 A Jövök → Kesztyűgyár / Máshol választás után kötelező név és egy érvényes elérhetőség (e-mail vagy telefon), opcionális üzenet, ágspecifikus dátum/helyszín és adatkezelési jelölés, majd beküldés. [V4 előnézet](osszefuzott-elonezet-2026-12-07-v4.html) (f270ffa8209ac6bb9839010d27df4915394932f5), [tesztjegyzőkönyv](jelentkezes-teszt-2026-12-07.md): 16/16 JavaScript-függvényteszt sikeres, kizárólag szimulált fogadás. A két fájl visszaolvasva azonos. A meglévő Életutak API telefonszámot követel, a Tai Chi mezőket nem kezeli; külön bővítés szükséges. A valódi Google-mentés, Gmail-értesítés, adatkezelési véglegesítés és böngészős végponttól végpontig teszt nyitott. Nem élesítés. A korábbi dizájn és parkoltatási döntések változatlanok.
+
+
+### 2026-12-07 · V5 közös fejlesztői munkacsomag
+
+A szerző kérésére külön HTML, CSS, JS és QA fájlok: [fejlesztes-v5/README.md](fejlesztes-v5/README.md). A v4 önálló előnézet érintetlen; v5 három összefűzött blokkja és külön kapcsolódási oldala azonos megjelenést és logikát használ. Javasolt munkamegosztás: ChatGPT fejlesztés, Benedek tartalmi/szerkezeti ellenőrzés, Claude Design vizuális QA, szerző jóváhagyás. [QA-kapuk](fejlesztes-v5/QA.md), [fogadói szerződés](fejlesztes-v5/FOGADO-SZERZODES.md), [külön fogadójelölt](fejlesztes-v5/FOGADO-FEJLESZTES.md). A v4 16/16 korábbi tesztje reprodukálható, a szerveroldali validátor 14/14 közvetlen próbája sikeres; teljes böngészős és integrációs teszt nyitott. Minden új fájl visszaolvasva. A fogadójelölt nem aktív és nincs az űrlaphoz kötve; az Életutak és éles weboldal változatlan. Az arculati invariánsok, parkoltatás és portréteendő változatlan.
