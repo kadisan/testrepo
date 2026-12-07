@@ -13,6 +13,8 @@
 | 02-hat-kapu.html | Elfogadott 3×2 eredeti tusrajz, v2 aktív/halvány/hover állapot és kibomló válasz |
 | 03-harom-kincs.html | Jóváhagyott v3 eredeti Jing/Qi/Shen képek és visszafogott hover/fókusz/érintés |
 | 04-06-zaroblokkok.html | Hová juthatsz el? D; Akik formálták az utamat (Sápi Ádám, Niklaus Brantschen, lenyitható névsor); Találkozzunk a gyakorlásban, Jövök, két helyszín, vizuális űrlap |
+| referencia/hero-C-visszahuzas-eredeti.png | Változatlan teljes felbontású eredeti C látványterv |
+| referencia/hero-visszahuzas.webp | Ellenőrzött webes kivágat a hero alakjából |
 | referencia/hero-01-eredeti.html | A korábbi eredeti háromkompozíciós hero HTML, visszaállítási és tipográfiai referencia; nem a legfrissebb póz |
 | parkoltatva/irasaim-fonix-proba-v3.html | Az eredeti főnix-áttűnéses, Olvass bele HTML; csak vizuális referencia, nem aktív oldalblokk |
 | STRUKTURA.md | Aktuális teljes oldaltérkép, parkoltatás és függő döntések |
@@ -21,7 +23,7 @@ A videótár parkol. A mozgás íve a szerző 2026-12-07-i utasítása szerint n
 
 ## Hero — a keresett konkrét kép
 
-Forrás: a 2026-12-04-i beszélgetésben létrejött tengely_és_tempó_tai_chi_mozdulat.png, 1672×941, gen ID 51b4f68f-153e-497a-9c11-3db9f55720c1. Nem a korábbi kinyújtott karú változat és nem a december 7-i új kapcsolódási portré. Az eredeti képből kivágott, átméretezett 440×342 WebP (minőség 36; Git blob f2e9872351664a292ad2d3ce798e43248615c996, a helyi kivágat hashével egyező) be van ágyazva az 01 HTML-be; nem újragenerálás. A teljes eredeti PNG a beszélgetés fájlja; a repóban jelenleg a kép kivágata, nem a teljes eredeti PNG binárisa van. A forrás egész kompozíciója a C referencia alapján rekonstruált, a régebbi eredeti HTML-ből, nem a raszteres kép pixelpontos átmásolása. A pontos mozdulat, a valós arcvonások és a nagy felbontású webkép külön szerzői ellenőrzés/finalizálás. Az oktató bal keze elöl tenyérrel lefelé, könyök lefelé, alkar emelkedő, jobb kéz a csípő felé tenyérrel felfelé. A cím és gomb élő szöveg; a gomb az új szerzői döntés szerint Jövök.
+Forrás: a 2026-12-04-i beszélgetésben létrejött tengely_és_tempó_tai_chi_mozdulat.png, 1672×941, gen ID 51b4f68f-153e-497a-9c11-3db9f55720c1. Nem a korábbi kinyújtott karú változat és nem a december 7-i új kapcsolódási portré. Az eredeti képből kivágott, átméretezett 440×342 WebP (minőség 36; Git blob f2e9872351664a292ad2d3ce798e43248615c996, a helyi kivágat hashével egyező) be van ágyazva az 01 HTML-be; nem újragenerálás. A [teljes eredeti PNG](referencia/hero-C-visszahuzas-eredeti.png) és a [külön webes kivágat](referencia/hero-visszahuzas.webp) egyaránt a repóban van. Az eredeti PNG 2 037 043 bájt; Git blob SHA: 0fc8af9428bc93678cd2dd3068a6fc36beb4e54f, az eredeti fájl bájtjaival egyező. A forrás egész kompozíciója a C referencia alapján rekonstruált, a régebbi eredeti HTML-ből, nem a raszteres kép pixelpontos átmásolása. A pontos mozdulat, a valós arcvonások és a nagy felbontású webkép külön szerzői ellenőrzés/finalizálás. Az oktató bal keze elöl tenyérrel lefelé, könyök lefelé, alkar emelkedő, jobb kéz a csípő felé tenyérrel felfelé. A cím és gomb élő szöveg; a gomb az új szerzői döntés szerint Jövök.
 
 ## Megőrzendő vizuális ABC
 
