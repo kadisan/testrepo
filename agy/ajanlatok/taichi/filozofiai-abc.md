@@ -104,3 +104,14 @@ A felhasználás iránya: légzés, testtudat, figyelem, hétköznapi gyakorlás
 ## 10. Akik formálták az utamat — jóváhagyott szellemi és szakmai referenciák (2026-12-04)
 
 A [szerző által jóváhagyott névsor és kapcsolódó gondolatok](../../weboldal/tervek/tai-chi-tusrajzos/akik-formaltak-az-utamat/szerzoi-dontes-2026-12-04.md) négy területet különít el: a mozgás, a jelenlét, a megértés és a lélegzet művészete. A dokumentum a személyes tanítói kapcsolatokat megkülönbözteti a szakmai és szellemi referenciáktól. A Vivien Chao névalak a szerző utolsó pontosítása szerint irányadó. A honlapszöveg jóváhagyott; a konkrét HTML-integráció és élesítés külön feladat.
+
+
+## 11. Kognitív egészség és a figyelem művelése (2026-12-07)
+
+Új külső szakmai referencia: **Dr. Horváth András Attila**, klinikai idegtudományi kutató. A szerző által átadott négy interjúrész reklámmentes, szerkesztett feldolgozása, önálló fogalmi szótára és géppel olvasható forrásjegyzéke: [Kognitív egészség — központi tartalomjegyzék](kognitiv-egeszseg/README.md).
+
+- [A figyelem művelése](kognitiv-egeszseg/horvath-andras-attila-a-figyelem-muvelese.md) — 25 stabil KE-azonosító, figyelem, hálózatváltás, kognitív rezerv, egészségdimenziók, tanítói találkozás, 10–1–7 életpraxis, digitális autonómia és tudományos integritás.
+- [Fogalmi szótár](kognitiv-egeszseg/fogalmi-szotar.md) — 25 kereshető fogalom.
+- [Forrásjegyzék](kognitiv-egeszseg/forrasjegyzek.csv) — 8 forrásrekord; az eredeti interjú azonosítása valószínű, a hangfelvétel közvetlen visszaellenőrzése még nyitott.
+
+A kutató állításai, személyes tapasztalatai, a külső ellenőrzés és a saját Tai Chi-párhuzamok külön jelölést kaptak. A dokumentum nem igazol személyes mestervonalat, együttműködést, klinikai hatást vagy demenciamegelőzési ígéretet. A meglévő szerzői döntések és honlapblokkok változatlanok. Nem élesítés.
