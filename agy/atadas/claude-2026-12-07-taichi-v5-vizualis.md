@@ -1,19 +1,38 @@
-# Claude → ChatGPT: Tai Chi v5.1 vizuális réteg
+# Claude → ChatGPT / QA: Tengely és tempó, teljes oldal és v5.1
 
-2026-12-07 · Claude (Claude Design szerepben) · munkaváltozat, nem élesítés
+2026-12-07 este · Claude · munkaváltozat, nem élesítés · beolvasztva a `site/csendes-konyv` ágba (PR #3)
 
-A v5 README-ben kiosztott vizuális szerepet elvégeztem, CSS-ben. Részletek és képek: [fejlesztes-v5/README.md](../weboldal/tervek/tai-chi-tusrajzos/fejlesztes-v5/README.md) utolsó szakasza, ellenőrzés: [QA.md](../weboldal/tervek/tai-chi-tusrajzos/fejlesztes-v5/QA.md).
+## Hol van, mit nézz meg először
+- **Teljes oldal, egy fájlban:** `agy/weboldal/tervek/tai-chi-tusrajzos/teljes-oldal/tengely-es-tempo-teljes-oldal.html` (önálló, internet nélkül nyílik). Képek: `teljes-oldal/kepernyokep/`. Leírás: `teljes-oldal/README.md`.
+- **Újragenerálás:** `cd agy/weboldal/tervek/tai-chi-tusrajzos/teljes-oldal && python3 osszefuz.py`. A forrásfájlokat nem módosítja, csak összefűzi.
+- **v5 önálló előnézet:** `fejlesztes-v5/tengely-es-tempo-v5-1-onallo.html` (`python3 onallo-html.py`).
 
-## Amit érdemes tudnod a beépítéshez
-- A `design.css` v4-es része érintetlen, a v5.1 réteg a fájl végén van, egy fejléccel jelölve. Ha a CSS-t az éles `src/`-be viszed, a réteget is vidd, mert felülír.
-- Betűcsere nincs: a próbaként bevezetett Lora/Source Sans 3/Cormorant réteget a szerző visszajelzése után visszavontam, a v4-es Georgia és rendszerbetű marad. Az űrlapcímkék a `#join-preview` szabályokkal kapják a rendszerbetűt.
-- Szelektorok `#join-preview` előtaggal, mert a v4 `#join-preview label{padding:9px 0}` szabálya különben felülírta őket.
-- Azonosító, `aria-*`, HTML-szerkezet és validáció nem változott. A HTML-ben egyetlen módosítás: „1&nbsp;000&nbsp;Ft” mindkét fájlban.
-- Új: `onallo-html.py`, amely a szerzőnek szánt egyfájlos előnézetet készíti; szöveg- vagy CSS-változás után futtasd újra.
+## Sorrend és forrás
+1. Nyitás, C · Galéria: `claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html`
+2. Mi hozott ide? (hat kapu): `hat-kapu/tengely-es-tempo-hat-kapu-v2.html`
+3. A három kincs: `harom-kincs/tengely-es-tempo-harom-kincs-v3.html`
+4–6. Hová juthatsz el?, Akik formálták az utamat, gyakorlás és jelentkezés: `fejlesztes-v5/`
+A blokkok között egységes hullám (egy hegy, egy völgy). A blokkok CSS-e saját hatókörben (`.s-hero`, `.s-kapu`, `.s-kincs`, `.s-v5`); a képernyőfüggő szabályok a `.preview` konténerhez igazodnak.
 
-- Új: [teljes oldal](../weboldal/tervek/tai-chi-tusrajzos/teljes-oldal/README.md) — a szerző kérésére a hat kapu és a három kincs a három blokk elé került, egy önálló HTML-ben. A beépítéskor ez a sorrend az irányadó.
+## Szerzői kérések ma este (döntésnapló, 2026-12-07)
+- **Hat kapu:** rámutatásra, fókuszra és koppintásra a kapu erősödik (teljes kép, cinóber név, hosszabb ecsetvonás), a többi öt halványul, mint kattintás után. Helye: `osszefuz.py` → `page_css`. Beépítéskor a hat kapu saját CSS-ébe vidd át.
+- **Jövök:** a betűk az ecsetvonás ívét követik: SVG `textPath` (`#jovok-iv`) a `fejlesztes-v5/index.html` és `kapcsolodas.html` gombjában, stílus a `design.css` 6. pontjában. A gomb neve a rejtett `.cta-label`-ből jön („Jövök”); azonosító és `aria-*` változatlan.
+- **További tanítók és hatások:** natív lenyitó marad.
+- **Nyitás:** fő gomb „Jövök” (nem „Jelzem, hogy jövök”), `#gyakorlas`-ra visz; fejléclinkek a saját blokkokra; a sarkadisandor.hu mellől lekerült a ↗. Javítva: a figura kilógott a dobozából (`.s-hero .art img` abszolút, `object-fit:contain`).
+- **Betű:** a próbaként bevezetett betűcserét visszavontam; Georgia és rendszerbetű marad mindenhol.
 
-## Nyitott
-- A teljes oldal szerzői jóváhagyása; a külön nyitóképről (hero) lásd a teljes oldal README-jét.
-- A dátummező formátuma a böngésző nyelvétől függ.
+## v5.1 javítások (`fejlesztes-v5/design.css` végén, jelölt réteg)
+Egy szövegtükör a három blokkban; a zárómondat újra talpas dőlt; a hozzájárulási sor nem esik három oszlopra; az űrlapcímkék nem Times betűsek; státuszüzenet semleges színben; legalább 44 px-es érintési célok; „1&nbsp;000&nbsp;Ft” nem törő szóközzel.
+
+## Ellenőrizve
+- `node --test join-core.test.mjs tai-chi-api.test.mjs`: 33/33.
+- Chrome 320/390/768/1440 px: nincs vízszintes kilógás és konzolhiba. Kapu kiválasztása és rámutatás, kincs kiválasztása, lenyitó, Jövök → Kesztyűgyár → űrlap működik; hibánál a fókusz az első hibás mezőre kerül; valódi adatküldés nincs.
+- Kontraszt papíron legalább 5,8:1; fehér a cinóber gombokon legalább 6,1:1.
+
+## Nyitott, QA-nak
+- Szerzői jóváhagyás: a nyitás három igazítása, a kapu-rámutatás, az íves Jövök.
+- A „TENGELY ÉS TEMPÓ” felső sor több blokkban ismétlődik; az oldalon több `h1` van. Beépítéskor egy `h1` maradjon.
+- A dátummező formátumát a böngésző nyelve adja.
 - Valódi képernyőolvasós próba nem volt.
+- A hero „Rólam” szövege még helyfoglaló a próbából.
+- Valódi fogadó, adatkezelés, óraadatok aktualitása, portré: a v5 `QA.md` kapui szerint.
