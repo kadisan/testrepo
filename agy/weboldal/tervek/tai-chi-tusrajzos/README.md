@@ -125,3 +125,10 @@ A szerző elfogadta a négy tematikus egységet (mozgás, jelenlét, megértés,
 ### 2026-12-07 · Három összefűzött blokk, bejárható átadás
 
 [Összefűzött HTML-előnézet](osszefuzott-elonezet-2026-12-07.html) · [Szerkezet és átadás](atadas-osszefuzott-szerkezet-2026-12-07.md). A Hová juthatsz el? jóváhagyott D változata után két személyes történet látható, a további névsor egyetlen lenyitható részbe került. Innen a személyes gyakorlás felé vezet az út; az online háttértár és az éles jelentkezés nem része ennek a próbának. Csak előnézet, nincs élesítés.
+
+
+### 2026-12-07 · Szerzői döntés: hullámos átmenetek, Jövök, valós portré
+
+A szerző a kapcsolódási blokk fő gombjának végleges feliratát **Jövök** alakban határozta meg (nem „Jelzem, hogy jövök”, „Tai chi-zni szeretnék” vagy „Gyakorolni szeretnék”). A jóváhagyott D arculatot és a Benedekkel egyeztetett két kiemelt történetet, lenyitható névsort megőrizzük. Minden fő tartalmi blokk közti átmenet azonos, könnyű, vízszintes tusív: pontosan egy hullámhegy és egy hullámvölgy, finom, természetes ecsetszálakkal. A CTA íves cinóber ecsetfolt, látható szálakkal, nem szabályos téglalap. Az [összefűzött v2 krokivázlat](osszefuzott-elonezet-2026-12-07-v2.html) a három záróblokkot mutatja együtt; commit 022e333185fa8e1b01a977a6dffbb395114a381b, visszaolvasással azonos. A v1 változat érintetlen. Az óraadatok aktualitása és az adatfogadás még ellenőrizendő, a v2 nem küld adatot. Nem élesítés.
+
+**Nyitott szerzői teendő:** [ ] Valós alapú, felismerhető oktatói portrégrafika készítése eredeti fénykép alapján. A látogató lássa, nagyjából ki fogja őt személyesen várni. A meglévő tusrajzos stílus megőrzendő; a szerző a konkrét fotót és a kész portré hasonlóságát jóváhagyja. Most nem generálunk új portrét. Az Írásaim és a videótár parkoltatva marad; a következő munkafázis a jelentkezési útvonal és az adatfogadás véglegesítése.
