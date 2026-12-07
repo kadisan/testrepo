@@ -362,3 +362,15 @@ A szerző egyértelmű döntése: a sarkadisandor.hu **négy lábon áll**; ezek
 A szerző a három bemutatott, javított vizuális koncepció közül a **3. (C) változatot** választotta a nyilvános Tengely és tempó Tai Chi-oldal alapjául. Ez a levegős, galériaszerű, visszafogottabb szerkezet: aszimmetrikus nyitás, kevés doboz, vízszintes kalligrafikus motívumsorok, világos papíralap. A választás a vizuális irányra vonatkozik, nem a generált képen látható összes szövegre, állításra, mozdulatra vagy pecsétre. Az eredeti jóváhagyott grafikák és pecsét megőrzendők; a mozdulatsziluettek saját felvételből, oktatói ellenőrzéssel készülnek. A korábbi nyolcblokkos dramaturgia, hat kapu/egy út, szerdai óraadatok, Fák Bölcsessége látható átjárása és a főnix hover/fókusz interakció nem hagyható ki csak azért, mert a vázlaton nem szerepel. A papíralap munkaszíne #F7F3EA, a dekoráció visszafogandó.
 
 **Kötelező helyfenntartás: Tananyagok és videók.** A nyilvános oldal szerkezetében legyen jól látható hozzáférés az ingyenes gyakorlóvideókhoz és tananyagokhoz, valamint elkülöníthető belépési út a későbbi fizetős oktatási videótárhoz és tananyagokhoz. A konkrét elhelyezés, menüfelirat, hozzáférési feltételek és előfizetői technika még tervezési kérdés. Javasolt kapcsolódás: Megtapasztalom/Próbáld ki (ingyenes), illetve Kapcsolódom/Gyakorolj otthon (mélyebb tanulás). Fizetős forrásállomány nem kerül nyilvános repóba vagy public/ mappába. Nem jelenítünk meg működés nélküli lejátszógombot, kitalált kurzust, árat vagy hozzáférést. A mostani döntés a nyilvános látványirányt rögzíti, nem élesítési engedély.
+
+## 2026. december 7. — Tai Chi: a teljes oldal sorrendje
+
+A szerző kérésére a Tengely és tempó oldal a hat kapuval („Mi hozott ide?”, a fejléccel) kezdődik, utána a három kincs, majd a Hová juthatsz el?, az Akik formálták az utamat és a gyakorlás következik. Összefűzött előnézet: `agy/weboldal/tervek/tai-chi-tusrajzos/teljes-oldal/`. A v5 próbájában a betűcserét a szerző visszajelzése után visszavontuk; a jóváhagyott Georgia és rendszerbetű marad.
+
+### 2026. december 7., este — Hat kapu rámutatásra, Jövök az íven
+
+A szerző kérése: a hat kapunál már rámutatásra (egér, fókusz, ujj) erősödjön a kiválasztott kapu, és halványuljon a többi, mint a három kincsnél. A „Jövök” felirat betűi illeszkedjenek az ecsetvonás ívéhez. A „További tanítók és hatások” lenyitható marad. Megvalósítás: `agy/weboldal/tervek/tai-chi-tusrajzos/teljes-oldal/`. Nem élesítés.
+
+### 2026. december 7., este — A nyitás visszakerült
+
+A ChatGPT visszapótolta a C (Galéria) nyitás prototípusát (`claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html`). A teljes oldal ezzel kezdődik; a hero fő gombja a december 7-i döntés szerint „Jövök”. Nem élesítés.

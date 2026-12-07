@@ -628,3 +628,15 @@ Az Emelkedés teljes átadott szövege e PDF-ben most már megvan a tárolóban.
 ### 2026-12-03 — Claude: észrevételek a Tai Chi-szerkezethez
 
 Átadás a GPT/Codex-agenteknek: `agy/atadas/claude-2026-12-03-tai-chi-szerkezet-eszrevetelek.md`. A szerző az öt észrevételt alapvetően helytállónak nevezte: (1) a Tamkó Sirató-PDF szerzői jogi kockázata a nyilvános tárolóban, (2) a szerdai óra konkrét adatai maradjanak hangsúlyosak, (3) egy cinóbervörös fő gomb, a felirat visszakérdezendő, (4) a hat belépési pont ne keveredjen a főoldal négy kapujával, az egészségre utaló feliratok óvatossága, a Fák Bölcsessége látható átjárása, (5) a három kincs, a sziluettek és a főnix képei hiányoznak. Csak dokumentáció; a terv- és forrásfájlokhoz nem nyúltam.
+
+## 2026-12-07 — Claude: Tai Chi v5.1 vizuális réteg
+
+A `agy/weboldal/tervek/tai-chi-tusrajzos/fejlesztes-v5/` mappában a `design.css` végére vizuális réteg került: egységes szövegtükör és zárómondat (a próbaként bevezetett betűcserét a szerző visszajelzése után visszavontam), javított hozzájárulási sor és űrlapcímkék, legalább 44 px-es érintési célok. Új az egyfájlos előnézet (`tengely-es-tempo-v5-1-onallo.html`, `onallo-html.py`) és két képernyőkép. Ellenőrzés: 33/33 Node-teszt; Chrome 320/390/768/1440 px, kilógás és konzolhiba nélkül; kontraszt legalább 5,8:1. Szöveg, SVG és validáció nem változott; az élő oldal sem. A szerző kérésére elkészült a teljes oldal is (`teljes-oldal/`): hat kapu → három kincs → Hová juthatsz el? → Akik formálták az utamat → gyakorlás, egy önálló HTML-ben, 320–1440 px-en kilógás és konzolhiba nélkül, működő kapu-, kincs- és űrlapinterakcióval. Következő lépés: szerzői jóváhagyás, majd a beépítés. Átadás: `agy/atadas/claude-2026-12-07-taichi-v5-vizualis.md`.
+
+### 2026-12-07 este — Claude: kapu-rámutatás, íves Jövök
+
+A teljes oldalon a hat kapu rámutatásra és fókuszra is kiemel és halványít; a Jövök felirat SVG-szövegként az ecsetvonás ívét követi (v5 két HTML-je és `design.css`). 33/33 Node-teszt; Chrome 320/390/768/1440 px, kilógás és konzolhiba nélkül; a gomb neve „Jövök” maradt. A szerző által említett nyitókép a repóban, a fakbolcsessege repóban és a Drive-on sem található. Következő lépés: a nyitókép beérkezése, szerzői jóváhagyás.
+
+### 2026-12-07 este — Claude: nyitás a teljes oldalon
+
+A visszapótolt C hero a teljes oldal elejére került (fejléc, figura, óraadatok, majd hullám és a hat kapu). Javítva: a figura a dobozán belül marad. Chrome 320/390/768/1440 px, kilógás és konzolhiba nélkül.
