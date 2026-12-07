@@ -139,6 +139,17 @@ page_css = """
 .s-v5 .people{padding-top:44px}
 .s-v5.wave-only{background:var(--paper)}
 #kapuk,#kincsek{scroll-margin-top:12px}
+/* Hat kapu: rámutatásra vagy fókuszra a kapu erősödik, a többi halványul
+   (szerzői kérés, 2026-12-07), ugyanúgy, mint kattintás után. */
+.s-kapu .gates:has(.gate:hover) .gate:not(:hover) .art,
+.s-kapu .gates:has(.gate:focus-visible) .gate:not(:focus-visible) .art{opacity:.23;filter:saturate(.6)}
+.s-kapu .gates:has(.gate:hover) .gate:not(:hover) :is(.gate-name,.intent),
+.s-kapu .gates:has(.gate:focus-visible) .gate:not(:focus-visible) :is(.gate-name,.intent){color:#766e63}
+.s-kapu .gates:has(.gate:hover) .gate:not(:hover) .brush,
+.s-kapu .gates:has(.gate:focus-visible) .gate:not(:focus-visible) .brush{opacity:.2;transform:scaleY(.75);width:25%}
+.s-kapu .gates .gate:is(:hover,:focus-visible) .art{opacity:1;filter:none}
+.s-kapu .gates .gate:is(:hover,:focus-visible) .gate-name{color:#A72C18}
+.s-kapu .gates .gate:is(:hover,:focus-visible) .brush{width:63%;opacity:1;transform:scaleY(1.3)}
 """
 
 html = f"""<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tengely és tempó – teljes oldal, előnézet</title><style>

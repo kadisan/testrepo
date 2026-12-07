@@ -21,11 +21,14 @@ A blokkok között ugyanaz a hullámív áll (egy hegy, egy völgy).
 - Szöveg, grafika és interakció változatlan. A forrásfájlokhoz az összefűzés nem nyúl.
 - Kimaradt a két próba munkasávja, a hat kapu „Eredeti kép / Alaphelyzet” gombja és a három kincs saját átmenete a „A következő szakasz felé” felirattal; helyükre az egységes hullám került.
 - A felső ugrómenü öt pontra bővült, a két új pont a meglévő blokkcímek („Mi hozott ide?”, „A három kincs”).
+- **Hat kapu, rámutatás (szerzői kérés, 2026-12-07):** ha a látogató egy kapu fölé viszi az egeret, vagy billentyűzettel ráfókuszál, az a kapu erősödik (teljes kép, cinóber név és ecsetvonás), a többi öt elhalványul, ugyanúgy, mint kattintás után. Érintőképernyőn a koppintás ugyanezt adja. Ez az összefűző `page_css` részében van, a hat kapu forrásfájlja nem változott.
+- **Jövök (szerzői kérés, 2026-12-07):** a felirat betűi az ecsetvonás ívét követik (SVG-szöveg az ív mentén, `fejlesztes-v5/design.css` 6. pont és a két HTML). A gomb akadálymentes neve továbbra is „Jövök”.
+- A „További tanítók és hatások” lenyitható marad (natív lenyitó, billentyűzettel is).
 - Technikai: a blokkok CSS-e saját hatókört kapott, és a „Telefon · 390 px” gomb a hat kapura és a három kincsre is érvényes.
 
 ## Nyitott, szerzői döntés
 
-- **Külön nyitókép (hero):** a repóban nincs olyan tusrajzos nyitás, amely a hat kapu fölött állna. A december 3-i C változat aszimmetrikus nyitása generált látványterv volt, a képe nem került a repóba. A december 2-i pecsétes terv nyitása (`../../tai-chi-pecsetes/`) zöld, azóta elavult színvilágú. Most a hat kapu fejléce (ág, pecsét, „Mi hozott ide?”) nyitja az oldalt.
+- **Külön nyitókép (hero):** 2026-12-07 18:45-kor is ellenőrizve: sem ebben a repóban (minden ág), sem a fakbolcsessege repóban, sem a Drive-on nincs; a szerző szerint a ChatGPT visszatöltötte, de feltöltés nem érkezett. A repóban nincs olyan tusrajzos nyitás, amely a hat kapu fölött állna. A december 3-i C változat aszimmetrikus nyitása generált látványterv volt, a képe nem került a repóba. A december 2-i pecsétes terv nyitása (`../../tai-chi-pecsetes/`) zöld, azóta elavult színvilágú. Most a hat kapu fejléce (ág, pecsét, „Mi hozott ide?”) nyitja az oldalt.
 - A „TENGELY ÉS TEMPÓ” felső sor négy blokkban is megjelenik; egy oldalon belül elég lehet egyszer.
 - Az oldalon három `h1` cím van (hat kapu, három kincs, Hová juthatsz el?); beépítéskor egy maradjon.
 

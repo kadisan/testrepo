@@ -88,3 +88,9 @@
 .preview-index a{display:inline-flex;align-items:center;min-height:44px;padding:0 2px}
 .practice-contact a,.join-consent a{padding-block:13px}
 .practice-contact a:focus-visible,.join-consent a:focus-visible{outline-offset:-8px}
+
+
+/* 6. Jövök: a betűk az ecsetvonás ívét követik (szerzői kérés, 2026-12-07).
+      A látható felirat SVG-szöveg az ív mentén; a gomb neve a rejtett címkéből jön. */
+.brush-cta .cta-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.brush-cta .cta-text{font:italic 33px Georgia,'Times New Roman',serif;fill:#fff;letter-spacing:.06em}

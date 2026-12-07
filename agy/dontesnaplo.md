@@ -366,3 +366,7 @@ A szerző a három bemutatott, javított vizuális koncepció közül a **3. (C)
 ## 2026. december 7. — Tai Chi: a teljes oldal sorrendje
 
 A szerző kérésére a Tengely és tempó oldal a hat kapuval („Mi hozott ide?”, a fejléccel) kezdődik, utána a három kincs, majd a Hová juthatsz el?, az Akik formálták az utamat és a gyakorlás következik. Összefűzött előnézet: `agy/weboldal/tervek/tai-chi-tusrajzos/teljes-oldal/`. A v5 próbájában a betűcserét a szerző visszajelzése után visszavontuk; a jóváhagyott Georgia és rendszerbetű marad.
+
+### 2026. december 7., este — Hat kapu rámutatásra, Jövök az íven
+
+A szerző kérése: a hat kapunál már rámutatásra (egér, fókusz, ujj) erősödjön a kiválasztott kapu, és halványuljon a többi, mint a három kincsnél. A „Jövök” felirat betűi illeszkedjenek az ecsetvonás ívéhez. A „További tanítók és hatások” lenyitható marad. Megvalósítás: `agy/weboldal/tervek/tai-chi-tusrajzos/teljes-oldal/`. Nem élesítés.
