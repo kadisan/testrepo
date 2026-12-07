@@ -121,3 +121,7 @@ Az A választást a szerző visszavonta, majd kifejezetten a D változatot vála
 ### 2026-12-04 · Akik formálták az utamat — jóváhagyott tartalmi koncepció
 
 A szerző elfogadta a négy tematikus egységet (mozgás, jelenlét, megértés, lélegzet), névsort és kapcsolódó rövid gondolatokat. A legutolsó pontosítás: Vivien Chao, hivatalos YouTube-csatornája szakmai referencia, nem személyes mestervonal. [Teljes szerzői döntés és források](akik-formaltak-az-utamat/szerzoi-dontes-2026-12-04.md), commit b291bf046be0f478f4ec427772298ebe08c95761. A D tipográfiai nyelv továbbviendő, arcképcsarnok nélkül. A konkrét HTML-látványterv még nyitott. Nem élesítés.
+
+### 2026-12-07 · Három összefűzött blokk, bejárható átadás
+
+[Összefűzött HTML-előnézet](osszefuzott-elonezet-2026-12-07.html) · [Szerkezet és átadás](atadas-osszefuzott-szerkezet-2026-12-07.md). A Hová juthatsz el? jóváhagyott D változata után két személyes történet látható, a további névsor egyetlen lenyitható részbe került. Innen a személyes gyakorlás felé vezet az út; az online háttértár és az éles jelentkezés nem része ennek a próbának. Csak előnézet, nincs élesítés.
