@@ -640,3 +640,9 @@ A teljes oldalon a hat kapu rámutatásra és fókuszra is kiemel és halványí
 ### 2026-12-07 este — Claude: nyitás a teljes oldalon
 
 A visszapótolt C hero a teljes oldal elejére került (fejléc, figura, óraadatok, majd hullám és a hat kapu). Javítva: a figura a dobozán belül marad. Chrome 320/390/768/1440 px, kilógás és konzolhiba nélkül.
+
+## 2026-12-10 — Átkötések: teljes videóleirat rögzítése
+
+Elkészült a [Bevezetés – Átkötések és ami mögötte van](ajanlatok/taichi/bevezetes-atkotesek-es-ami-mogotte-van-2026-12-10.md) című szerkeszthető Markdown-anyag. A 2026. december 9-i, 17-es felvétel teljes, központozott leirata 15 időkódos részben szerepel; az élőbeszéd szóhasználata megmaradt. Az eredeti Drive-videó és a 2026. december 10-én elkészült, feliratos változat hivatkozása szerepel benne. Az időkódok az eredeti felvételhez tartoznak; a két bizonytalanul hallható szó a leiratban és a végén külön is jelölve. A tudástár hivatkozást kapott az anyagra.
+
+Ellenőrzés: a leirat mind a 15 bekezdése megegyezik a végleges TXT-változattal; a belső hivatkozások létező célra mutatnak. A következő tartalmi lépés a szerzői átolvasás és pontosítás.

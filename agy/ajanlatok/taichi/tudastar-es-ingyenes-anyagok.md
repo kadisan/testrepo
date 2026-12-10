@@ -48,3 +48,7 @@ A későbbi, 2026-12-02 esti szerzői döntés szerint az „Öt perc reggel” 
 ### Megőrzött irodalmi referencia — Tamkó Sirató
 
 A szerző kérésére a [Tamkó Sirató-szócikk](tamko-sirato-kepvers-es-joga.md) a filozófiai szótár része: hat munkafogalom, három rövid, forrással megadott idézet és az ellenőrzött jógaírások térképe. A [kapott kétoldalas PDF](../../forrasok/tamko-sirato/emelkedes-es-joga-irasok-kapott-osszeallitas-2026-12-03.pdf) változatlanul megőrizve. Lehetséges későbbi felhasználás: légzésről szóló esszé, a gyakorlás személyes bemutatása vagy egy ajándékanyag irodalmi nyitánya. A konkrét honlapközlés szövegét és helyét még szerkesztjük.
+
+## 2026-12-10 — Saját videóleirat: átkötések
+
+[Bevezetés – Átkötések és ami mögötte van](bevezetes-atkotesek-es-ami-mogotte-van-2026-12-10.md) — Sarkadi Sándor 2026. december 9-i, 17-es felvételének teljes, időkódos leirata. Szerzői átolvasásra és pontosításra váró tananyag-alap, az eredeti és a feliratos videó hivatkozásával; a két bizonytalanul hallható szó külön jelölve.

@@ -374,3 +374,7 @@ A szerző kérése: a hat kapunál már rámutatásra (egér, fókusz, ujj) erő
 ### 2026. december 7., este — A nyitás visszakerült
 
 A ChatGPT visszapótolta a C (Galéria) nyitás prototípusát (`claude-design-atadas-2026-12-07/referencia/hero-01-eredeti.html`). A teljes oldal ezzel kezdődik; a hero fő gombja a december 7-i döntés szerint „Jövök”. Nem élesítés.
+
+## 2026. december 10. — Átkötések: videóleirat a GitHubon
+
+A szerző kifejezetten kéri az átkötésekről szóló, 2026. december 9-i, 17-es videó leiratának GitHub-rögzítését bevezető anyagként, az „Átkötések és ami mögötte van” témában. Az anyagot elolvassa, majd saját javaslataival és pontosításaival szerkeszti tovább; a leirat későbbi tananyag kiindulópontja. Fájl: [Bevezetés – Átkötések és ami mögötte van](ajanlatok/taichi/bevezetes-atkotesek-es-ami-mogotte-van-2026-12-10.md).
