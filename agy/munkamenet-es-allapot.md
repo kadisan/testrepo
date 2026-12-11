@@ -650,3 +650,7 @@ Ellenőrzés: a leirat mind a 15 bekezdése megegyezik a végleges TXT-változat
 ### 2026-12-11 — Claude: óraidő javítva
 
 A „Szerda 10:00–11:30” mindenhol „10:30-tól, érkezés 10:15-től” lett: hero (`claude-design-atadas-2026-12-07/01-hero-C-visszahuzas.html`), v5 `index.html`, `kapcsolodas.html`, `join-core.mjs` (rögzített idő), `join-ui.mjs` (súgó). Újragenerálva: v5 önálló fájl és a teljes oldal. 33/33 Node-teszt; Chrome 320–1440 px rendben. Nem javítva: a történeti összefűzött előnézetek (v2–v4) és a ChatGPT `04-06-zaroblokkok.html` generált fájlja, ezt újrageneráláskor kell frissíteni.
+
+### 2026-12-11 — Claude: „Rólam” a nyitásban
+
+A hero helyfoglaló „Rólam” szövege helyett a szerző által jóváhagyott öt bekezdés áll a forrásban (`01-hero-C-visszahuzas.html`); a teljes oldalon 16 px-es, olvasható méretben, a lenyitó legalább 44 px-es célterülettel. Chrome 320–1440 px rendben. Nyitott: az élő `tai-chi/index.html` „olyan teret hozok létre” mondatának javítása (szerzői jóváhagyásra vár).

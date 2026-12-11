@@ -382,3 +382,7 @@ A szerző kifejezetten kéri az átkötésekről szóló, 2026. december 9-i, 17
 ## 2026. december 11. — Tai Chi: a nyitás jóváhagyva, óraidő javítva
 
 A szerző jóváhagyta a teljes oldal nyitásának három igazítását: az ecsetvonás ívét követő Jövök feliratot, a figura papírba olvadó szélét és a sarkadisandor.hu melletti nyíl elhagyását. Óraidő: a szerdai óra 10:30-kor kezdődik, érkezés 10:15-től; a „10:00–11:30” hibás volt. Befejezési időpontot a szerző nem adott meg, ezért nincs kiírva.
+
+### 2026. december 11. — Tai Chi: „Rólam” szöveg
+
+A szerző jóváhagyta a nyitás „Rólam” szövegét, enyhén Tai Chi-hangsúlyosabb változatban (hivatalnoki indulás, erdő–futás–Tai Chi, Sápi Ádám és a Tai Chi Flow II. szint, szakdolgozat, 2014/2015, legalább ezer kísért ember, ErdőLét, „figyelmet használj, erő helyett”, nem guru, Kardosi András). Helye: `claude-design-atadas-2026-12-07/01-hero-C-visszahuzas.html`, onnan a teljes oldalra.
