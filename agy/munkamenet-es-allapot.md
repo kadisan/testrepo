@@ -677,3 +677,8 @@ Az utolsó két szerzői javítás beépítve, az oldal újragenerálva, Chrome 
 ### 2026-12-11 18:25 — Claude: lenyíló „Rólam” dizájn
 
 `teljes-oldal/osszefuz.py`: egyedi `summary` jelölő, `::details-content` átmenet (mozgáscsökkentésnél kikapcsolva), `:has(details[open]) .art{align-self:start}`. Chrome 320–1440 px rendben, billentyűzettel nyitható-zárható. Jóváhagyott előnézet: claude.ai artifact „Tengely és tempó – Rólam javaslat”.
+
+
+### 2026-12-11 18:40 — Claude: QA-felkérés ChatGPT-nek
+
+A szerző kérésére minőségbiztosítási brief: `agy/atadas/claude-2026-12-11-qa-felkeres-taichi.md` (alap: `556c1af`). Válasz ugyanabba a fájlba.
