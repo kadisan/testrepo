@@ -666,3 +666,6 @@ A `01-hero-C-visszahuzas.html` „Rólam” része a szerző kérésére csak a 
 ### 2026-12-11 este — Claude: tükörfordítás-csere, „Rólam” simítás
 
 `tai-chi/index.html` és `index.html`: „teret hozok létre” → „mindenki a saját ritmusában gyakorol, és a saját testéhez képest fejlődik”. A közös ág nem éles; élesítéshez külön kiadás kell. A teljes oldal újragenerálva, Chrome 320–1440 px rendben. A tervezeti mappák (`tai-chi-pecsetes`, `iranyok/`) régi szövegei nem változtak.
+### 2026-12-11 este — Claude: „Rólam” = szerzői bekezdés + ténylista
+
+`01-hero-C-visszahuzas.html` és `teljes-oldal/osszefuz.py` (`.bio-facts` stílus). Újragenerálva, Chrome 320–1440 px rendben. Szerzői jóváhagyásra vár.

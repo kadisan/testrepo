@@ -398,3 +398,6 @@ A szerző pontosítása: a Tai Chi-oldalra érkezők nagy része a sarkadisandor
 ### 2026. december 11., este — „saját ritmus” mondat és a „Rólam” simítása
 
 A szerző jóváhagyta a „teret hozok létre” tükörfordítás cseréjét, és kiegészítette: „Mindenki a saját ritmusában gyakorol, és a saját testéhez képest fejlődik.” A mondat a Tai Chi-oldalra, a főoldal Tai Chi-blokkjába és a „Rólam” részbe került. A szerző kérésére a „Rólam” szövegből kikerültek a „nem…, hanem…” szerkezetek; egyszerűbb, gördülékenyebb mondatok.
+### 2026. december 11., este — „Rólam”: a szerző saját bekezdése
+
+A „Rólam” első bekezdése a szerző saját szövege („Sarkadi Sándor vagyok, integrál Tai Chi-oktató, Sápi Ádám tanítványa…”). Alatta rövid ténylista: képesítés, szakdolgozat, alapelvek saját fordításban, reggeli gyakorlás és a zarándokutas fél mondat, Facebook-álnév. Helyes rag: „Tai Chihoz”, „Tai Chiról” (hátsó hangrend).

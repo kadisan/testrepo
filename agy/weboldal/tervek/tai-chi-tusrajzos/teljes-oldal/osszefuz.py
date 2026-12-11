@@ -160,6 +160,9 @@ page_css = """
    óraadatokra; most a doboz határain belül marad, arányosan. */
 .s-hero .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(ellipse 50% 50% at center,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at center,#000 72%,transparent 100%)}
 .s-hero details .bio{max-width:520px;margin:12px 0 0;font-size:16px;line-height:1.62;color:#292824}
+.s-hero details .bio-facts{max-width:520px;margin:18px 0 0;padding:14px 0 0;border-top:1px solid rgba(41,40,36,.18);list-style:none;font-size:14.5px;line-height:1.55;color:#4a4842}
+.s-hero details .bio-facts li{margin:0 0 7px}
+.s-hero details .bio-facts b{font-weight:600;color:#292824}
 .s-hero details summary{cursor:pointer;padding:12px 0}
 .s-hero .hero-brush .cta-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .s-hero .hero-brush .cta-text{font:italic 33px Georgia,'Times New Roman',serif;fill:#fff;letter-spacing:.06em}
