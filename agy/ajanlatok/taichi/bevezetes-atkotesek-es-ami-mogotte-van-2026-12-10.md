@@ -5,6 +5,12 @@
 **Leirat rögzítése:** 2026. december 10.  
 **Állapot:** szerzői átolvasásra és pontosításra váró videóleirat; későbbi tananyag kiindulópontja.
 
+## Szerzői alaptétel – pontosítás, 2026. december 11.
+
+> **A szándék indítja a mozgást, és megjelenik a mozdulatban. A mozdulatot a saját légzésed vezeti.**
+
+Ez a szerző most pontosított megfogalmazása, a további tananyag alapmondata. Az alábbi videóleirat a felvételen elhangzott szöveget őrzi; a 04:51-es részben ezért a korábbi megfogalmazás olvasható.
+
 ## Forrás és olvasási megjegyzések
 
 - [Eredeti felvétel](https://drive.google.com/file/d/1aruhNqXeYUF49Oz1CiGtI1iLglsWzOV8/view)

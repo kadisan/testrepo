@@ -386,3 +386,7 @@ A szerző jóváhagyta a teljes oldal nyitásának három igazítását: az ecse
 ### 2026. december 11. — Tai Chi: „Rólam” szöveg
 
 A szerző jóváhagyta a nyitás „Rólam” szövegét, enyhén Tai Chi-hangsúlyosabb változatban (hivatalnoki indulás, erdő–futás–Tai Chi, Sápi Ádám és a Tai Chi Flow II. szint, szakdolgozat, 2014/2015, legalább ezer kísért ember, ErdőLét, „figyelmet használj, erő helyett”, nem guru, Kardosi András). Helye: `claude-design-atadas-2026-12-07/01-hero-C-visszahuzas.html`, onnan a teljes oldalra.
+
+## 2026. december 11. — Átkötések: szándék és saját légzés
+
+A szerző az alapelveket bemutató mozgássor lehetséges felépítését kéri, és kiemelendő alaptételként pontosítja a szándék és légzés viszonyát: „A szándék indítja a mozgást, és megjelenik a mozdulatban. A mozdulatot a saját légzésed vezeti.” A „levegő viszi tovább” korábbi megfogalmazás helyett a további tananyagban a saját légzés vezető szerepe az irányadó. A felvétel leiratát mint forrást ettől külön kezeljük.

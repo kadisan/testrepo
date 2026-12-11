@@ -654,3 +654,7 @@ A „Szerda 10:00–11:30” mindenhol „10:30-tól, érkezés 10:15-től” le
 ### 2026-12-11 — Claude: „Rólam” a nyitásban
 
 A hero helyfoglaló „Rólam” szövege helyett a szerző által jóváhagyott öt bekezdés áll a forrásban (`01-hero-C-visszahuzas.html`); a teljes oldalon 16 px-es, olvasható méretben, a lenyitó legalább 44 px-es célterülettel. Chrome 320–1440 px rendben. Nyitott: az élő `tai-chi/index.html` „olyan teret hozok létre” mondatának javítása (szerzői jóváhagyásra vár).
+
+## 2026-12-11 — Átkötések: kiemelt szerzői alaptétel
+
+A [Bevezetés – Átkötések és ami mögötte van](ajanlatok/taichi/bevezetes-atkotesek-es-ami-mogotte-van-2026-12-10.md) című anyag elejére bekerült a szerző pontosított alapmondata: „A szándék indítja a mozgást, és megjelenik a mozdulatban. A mozdulatot a saját légzésed vezeti.” A bejegyzés dátuma és a videón elhangzott korábbi mondathoz való viszonya külön jelölve. Ellenőrzés: az új szakasz eltávolítása után a dokumentum teljes szövege megegyezik az előző változattal. Az alapelveket bemutató mozgássor felépítése szerkesztési javaslatként kerül a szerző elé; a konkrét mozdulatok, sorrend és légzésvezetés oktatói pontosításra várnak.
