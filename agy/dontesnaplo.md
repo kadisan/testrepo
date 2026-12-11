@@ -394,3 +394,7 @@ A szerző az alapelveket bemutató mozgássor lehetséges felépítését kéri,
 ### 2026. december 11., délután — „Rólam”: fókusz a Tai Chin
 
 A szerző pontosítása: a Tai Chi-oldalra érkezők nagy része a sarkadisandor.hu-ról jön, és ott már látta, mi mindent csinál. Ezért a „Rólam” csak a Tai Chiről szól (út a Tai Chihez, mester és képesítés, szakdolgozat, mit és hogyan tanít, a három alapelv a szerző fordításában, napi gyakorlás); a zarándoklat csak fél mondatban jelenik meg, annyiban, hogy az alapelveket ott is tanítja. Az erdei vezetés és a kísért emberek száma kikerült. Beépült a szerző aznapi alaptétele: „A szándék indítja a mozgást, és megjelenik a mozdulatban; a mozdulatot a saját légzésed vezeti.”
+
+### 2026. december 11., este — „saját ritmus” mondat és a „Rólam” simítása
+
+A szerző jóváhagyta a „teret hozok létre” tükörfordítás cseréjét, és kiegészítette: „Mindenki a saját ritmusában gyakorol, és a saját testéhez képest fejlődik.” A mondat a Tai Chi-oldalra, a főoldal Tai Chi-blokkjába és a „Rólam” részbe került. A szerző kérésére a „Rólam” szövegből kikerültek a „nem…, hanem…” szerkezetek; egyszerűbb, gördülékenyebb mondatok.
