@@ -669,3 +669,7 @@ A `01-hero-C-visszahuzas.html` „Rólam” része a szerző kérésére csak a 
 ### 2026-12-11 este — Claude: „Rólam” = szerzői bekezdés + ténylista
 
 `01-hero-C-visszahuzas.html` és `teljes-oldal/osszefuz.py` (`.bio-facts` stílus). Újragenerálva, Chrome 320–1440 px rendben. Szerzői jóváhagyásra vár.
+
+### 2026-12-11 18:15 — Claude: „Rólam” véglegesítve, átadás ChatGPT-nek
+
+Az utolsó két szerzői javítás beépítve, az oldal újragenerálva, Chrome 320–1440 px rendben. Következő: a lenyíló „Rólam” megjelenésének finomítása, szerzői jóváhagyással.

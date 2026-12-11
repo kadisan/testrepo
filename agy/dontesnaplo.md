@@ -401,3 +401,7 @@ A szerző jóváhagyta a „teret hozok létre” tükörfordítás cseréjét, 
 ### 2026. december 11., este — „Rólam”: a szerző saját bekezdése
 
 A „Rólam” első bekezdése a szerző saját szövege („Sarkadi Sándor vagyok, integrál Tai Chi-oktató, Sápi Ádám tanítványa…”). Alatta rövid ténylista: képesítés, szakdolgozat, alapelvek saját fordításban, reggeli gyakorlás és a zarándokutas fél mondat, Facebook-álnév. Helyes rag: „Tai Chihoz”, „Tai Chiról” (hátsó hangrend).
+
+### 2026. december 11., 18:11 — „Rólam” véglegesítve
+
+A szerző jóváhagyta a Tai Chi-oldal „Rólam” szövegét. Az „integrál” jelző kimarad (a képesítés: Tai Chi Flow-oktató), a Facebook-sor is kimarad. Átadás a másik agentnek: `agy/atadas/claude-2026-12-11-rolam-jovahagyva.md`.
