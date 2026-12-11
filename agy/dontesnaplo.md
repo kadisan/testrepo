@@ -378,3 +378,7 @@ A ChatGPT visszapótolta a C (Galéria) nyitás prototípusát (`claude-design-a
 ## 2026. december 10. — Átkötések: videóleirat a GitHubon
 
 A szerző kifejezetten kéri az átkötésekről szóló, 2026. december 9-i, 17-es videó leiratának GitHub-rögzítését bevezető anyagként, az „Átkötések és ami mögötte van” témában. Az anyagot elolvassa, majd saját javaslataival és pontosításaival szerkeszti tovább; a leirat későbbi tananyag kiindulópontja. Fájl: [Bevezetés – Átkötések és ami mögötte van](ajanlatok/taichi/bevezetes-atkotesek-es-ami-mogotte-van-2026-12-10.md).
+
+## 2026. december 11. — Tai Chi: a nyitás jóváhagyva, óraidő javítva
+
+A szerző jóváhagyta a teljes oldal nyitásának három igazítását: az ecsetvonás ívét követő Jövök feliratot, a figura papírba olvadó szélét és a sarkadisandor.hu melletti nyíl elhagyását. Óraidő: a szerdai óra 10:30-kor kezdődik, érkezés 10:15-től; a „10:00–11:30” hibás volt. Befejezési időpontot a szerző nem adott meg, ezért nincs kiírva.

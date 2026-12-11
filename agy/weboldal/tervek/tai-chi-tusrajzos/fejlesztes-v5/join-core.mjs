@@ -9,7 +9,7 @@ export function validateJoin(raw,today){
  if((d.message||"").length>1000)errors.message="Az üzenet legfeljebb 1000 karakter.";
  if(d.consent!==true)errors.consent="Jelöld az adatkezelési tájékoztató tudomásulvételét.";
  if(Object.keys(errors).length)return {ok:false,errors};
- return {ok:true,record:{program:"Tai Chi",place:d.place==="kesztyugyar"?"Kesztyűgyár":d.otherPlace,date:d.place==="kesztyugyar"?d.date:null,time:d.place==="kesztyugyar"?"10:00–11:30":null,name:d.name,contact:c,contactType:email?"email":"phone",message:d.message||"",consent:true}};
+ return {ok:true,record:{program:"Tai Chi",place:d.place==="kesztyugyar"?"Kesztyűgyár":d.otherPlace,date:d.place==="kesztyugyar"?d.date:null,time:d.place==="kesztyugyar"?"10:30-tól":null,name:d.name,contact:c,contactType:email?"email":"phone",message:d.message||"",consent:true}};
 }
 export function mockReceive(record,receiver){
  const result=receiver(record);

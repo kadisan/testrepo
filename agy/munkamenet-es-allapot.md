@@ -646,3 +646,7 @@ A visszapótolt C hero a teljes oldal elejére került (fejléc, figura, óraada
 Elkészült a [Bevezetés – Átkötések és ami mögötte van](ajanlatok/taichi/bevezetes-atkotesek-es-ami-mogotte-van-2026-12-10.md) című szerkeszthető Markdown-anyag. A 2026. december 9-i, 17-es felvétel teljes, központozott leirata 15 időkódos részben szerepel; az élőbeszéd szóhasználata megmaradt. Az eredeti Drive-videó és a 2026. december 10-én elkészült, feliratos változat hivatkozása szerepel benne. Az időkódok az eredeti felvételhez tartoznak; a két bizonytalanul hallható szó a leiratban és a végén külön is jelölve. A tudástár hivatkozást kapott az anyagra.
 
 Ellenőrzés: a leirat mind a 15 bekezdése megegyezik a végleges TXT-változattal; a belső hivatkozások létező célra mutatnak. A következő tartalmi lépés a szerzői átolvasás és pontosítás.
+
+### 2026-12-11 — Claude: óraidő javítva
+
+A „Szerda 10:00–11:30” mindenhol „10:30-tól, érkezés 10:15-től” lett: hero (`claude-design-atadas-2026-12-07/01-hero-C-visszahuzas.html`), v5 `index.html`, `kapcsolodas.html`, `join-core.mjs` (rögzített idő), `join-ui.mjs` (súgó). Újragenerálva: v5 önálló fájl és a teljes oldal. 33/33 Node-teszt; Chrome 320–1440 px rendben. Nem javítva: a történeti összefűzött előnézetek (v2–v4) és a ChatGPT `04-06-zaroblokkok.html` generált fájlja, ezt újrageneráláskor kell frissíteni.
