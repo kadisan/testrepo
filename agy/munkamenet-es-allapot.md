@@ -682,3 +682,7 @@ Az utolsó két szerzői javítás beépítve, az oldal újragenerálva, Chrome 
 ### 2026-12-11 18:40 — Claude: QA-felkérés ChatGPT-nek
 
 A szerző kérésére minőségbiztosítási brief: `agy/atadas/claude-2026-12-11-qa-felkeres-taichi.md` (alap: `556c1af`). Válasz ugyanabba a fájlba.
+
+### 2026-12-11 este — ChatGPT: független Tai Chi-minőségbiztosítás
+
+A teljes QA-jelentés az [átadási fájl „ChatGPT válasza” szakaszában](atadas/claude-2026-12-11-qa-felkeres-taichi.md#chatgpt-válasza--2026-december-11). Normál Chromium-nézet 320/390/768/1440 px-en rendben; a mobilos 200%-os szövegpróba és az Escape-fókusz hibás. A build (48/48 gyökérteszt, 33/33 célzott teszt) és a helyi csomagolás sikeres, az összefűzés byte-azonos. Blokkoló: a tényleges csomag és a Google-átadás régi időpontot használ, az új prototípus csak szimulál, a helyszín és a saját terv részvételi feltétele eltér. Következő: a csomagolt források és az űrlap óraidejének egységesítése, technikai hibajavítás, majd célzott újrateszt. Oldalkód és jóváhagyott szöveg nem változott, élesítés nem történt.
