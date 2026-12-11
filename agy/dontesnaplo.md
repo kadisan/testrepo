@@ -390,3 +390,7 @@ A szerző jóváhagyta a nyitás „Rólam” szövegét, enyhén Tai Chi-hangs�
 ## 2026. december 11. — Átkötések: szándék és saját légzés
 
 A szerző az alapelveket bemutató mozgássor lehetséges felépítését kéri, és kiemelendő alaptételként pontosítja a szándék és légzés viszonyát: „A szándék indítja a mozgást, és megjelenik a mozdulatban. A mozdulatot a saját légzésed vezeti.” A „levegő viszi tovább” korábbi megfogalmazás helyett a további tananyagban a saját légzés vezető szerepe az irányadó. A felvétel leiratát mint forrást ettől külön kezeljük.
+
+### 2026. december 11., délután — „Rólam”: fókusz a Tai Chin
+
+A szerző pontosítása: a Tai Chi-oldalra érkezők nagy része a sarkadisandor.hu-ról jön, és ott már látta, mi mindent csinál. Ezért a „Rólam” csak a Tai Chiről szól (út a Tai Chihez, mester és képesítés, szakdolgozat, mit és hogyan tanít, a három alapelv a szerző fordításában, napi gyakorlás); a zarándoklat csak fél mondatban jelenik meg, annyiban, hogy az alapelveket ott is tanítja. Az erdei vezetés és a kísért emberek száma kikerült. Beépült a szerző aznapi alaptétele: „A szándék indítja a mozgást, és megjelenik a mozdulatban; a mozdulatot a saját légzésed vezeti.”

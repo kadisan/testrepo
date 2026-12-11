@@ -658,3 +658,7 @@ A hero helyfoglaló „Rólam” szövege helyett a szerző által jóváhagyott
 ## 2026-12-11 — Átkötések: kiemelt szerzői alaptétel
 
 A [Bevezetés – Átkötések és ami mögötte van](ajanlatok/taichi/bevezetes-atkotesek-es-ami-mogotte-van-2026-12-10.md) című anyag elejére bekerült a szerző pontosított alapmondata: „A szándék indítja a mozgást, és megjelenik a mozdulatban. A mozdulatot a saját légzésed vezeti.” A bejegyzés dátuma és a videón elhangzott korábbi mondathoz való viszonya külön jelölve. Ellenőrzés: az új szakasz eltávolítása után a dokumentum teljes szövege megegyezik az előző változattal. Az alapelveket bemutató mozgássor felépítése szerkesztési javaslatként kerül a szerző elé; a konkrét mozdulatok, sorrend és légzésvezetés oktatói pontosításra várnak.
+
+### 2026-12-11 délután — Claude: „Rólam” Tai Chi-fókusszal
+
+A `01-hero-C-visszahuzas.html` „Rólam” része a szerző kérésére csak a Tai Chit hangsúlyozza; a teljes oldal újragenerálva, Chrome 320–1440 px rendben.
