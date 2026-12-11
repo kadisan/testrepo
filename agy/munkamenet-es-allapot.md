@@ -673,3 +673,7 @@ A `01-hero-C-visszahuzas.html` „Rólam” része a szerző kérésére csak a 
 ### 2026-12-11 18:15 — Claude: „Rólam” véglegesítve, átadás ChatGPT-nek
 
 Az utolsó két szerzői javítás beépítve, az oldal újragenerálva, Chrome 320–1440 px rendben. Következő: a lenyíló „Rólam” megjelenésének finomítása, szerzői jóváhagyással.
+
+### 2026-12-11 18:25 — Claude: lenyíló „Rólam” dizájn
+
+`teljes-oldal/osszefuz.py`: egyedi `summary` jelölő, `::details-content` átmenet (mozgáscsökkentésnél kikapcsolva), `:has(details[open]) .art{align-self:start}`. Chrome 320–1440 px rendben, billentyűzettel nyitható-zárható. Jóváhagyott előnézet: claude.ai artifact „Tengely és tempó – Rólam javaslat”.

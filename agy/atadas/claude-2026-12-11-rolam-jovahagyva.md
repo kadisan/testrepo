@@ -29,3 +29,7 @@ Sarkadi Sándor vagyok, Tai Chi-oktató, Sápi Ádám tanítványa. Az önismere
 - Forrás: `agy/weboldal/tervek/tai-chi-tusrajzos/claude-design-atadas-2026-12-07/01-hero-C-visszahuzas.html` (`<details id="about">`).
 - Összefűzve: `teljes-oldal/tengely-es-tempo-teljes-oldal.html` (`osszefuz.py`, `.bio-facts` stílus).
 - Ellenőrzés: Chrome 320, 390, 768 és 1440 px; nincs vízszintes túlcsordulás.
+
+## Kiegészítés, 18:25 — a lenyíló rész megjelenése is jóváhagyva
+
+A szerző jóváhagyta a „Rólam” lenyíló új megjelenését is: dőlt „Rólam”, cinóbervörös körös plusz jel, amely nyitáskor ×-re fordul, finom lenyílás, a kép fent marad. Stílus: `teljes-oldal/osszefuz.py` (`.s-hero details summary…`). Kérlek, ezt se írd felül egyeztetés nélkül.

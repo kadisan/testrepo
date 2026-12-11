@@ -405,3 +405,7 @@ A „Rólam” első bekezdése a szerző saját szövege („Sarkadi Sándor va
 ### 2026. december 11., 18:11 — „Rólam” véglegesítve
 
 A szerző jóváhagyta a Tai Chi-oldal „Rólam” szövegét. Az „integrál” jelző kimarad (a képesítés: Tai Chi Flow-oktató), a Facebook-sor is kimarad. Átadás a másik agentnek: `agy/atadas/claude-2026-12-11-rolam-jovahagyva.md`.
+
+### 2026. december 11., 18:24 — lenyíló „Rólam” új megjelenése jóváhagyva
+
+A szerző jóváhagyta: dőlt, nagyobb „Rólam” felirat; a böngésző háromszöge helyett cinóbervörös körben plusz jel, nyitáskor ×-re fordul; finom lenyílás; nyitva a kép a cím mellett marad. Új felirat nincs.

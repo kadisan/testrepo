@@ -163,7 +163,18 @@ page_css = """
 .s-hero details .bio-facts{max-width:520px;margin:18px 0 0;padding:14px 0 0;border-top:1px solid rgba(41,40,36,.18);list-style:none;font-size:14.5px;line-height:1.55;color:#4a4842}
 .s-hero details .bio-facts li{margin:0 0 7px}
 .s-hero details .bio-facts b{font-weight:600;color:#292824}
-.s-hero details summary{cursor:pointer;padding:12px 0}
+.s-hero details summary{cursor:pointer;padding:12px 0;list-style:none;display:inline-flex;align-items:center;gap:12px;text-decoration:none;font:italic 20px/1.2 Georgia,'Times New Roman',serif;color:#292824}
+.s-hero details summary::-webkit-details-marker{display:none}
+.s-hero details summary::before{content:"";width:22px;height:22px;flex:none;border:1px solid #b8402e;border-radius:50%;background:linear-gradient(#b8402e,#b8402e) center/10px 1.5px no-repeat,linear-gradient(#b8402e,#b8402e) center/1.5px 10px no-repeat;transition:transform .35s ease,background-color .35s ease}
+.s-hero details[open] summary::before{transform:rotate(45deg)}
+.s-hero details summary:hover::before{background-color:#b8402e14}
+.s-hero details summary span.u{border-bottom:1px solid transparent;transition:border-color .3s}
+.s-hero details summary:hover{color:#000}
+.s-hero{interpolate-size:allow-keywords}
+.s-hero details::details-content{block-size:0;overflow:hidden;opacity:0;transition:block-size .45s ease,opacity .45s ease,content-visibility .45s allow-discrete}
+.s-hero details[open]::details-content{block-size:auto;opacity:1}
+.s-hero .hero:has(details[open]) .art{align-self:start}
+@media (prefers-reduced-motion:reduce){.s-hero details::details-content,.s-hero details summary::before{transition:none}}
 .s-hero .hero-brush .cta-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .s-hero .hero-brush .cta-text{font:italic 33px Georgia,'Times New Roman',serif;fill:#fff;letter-spacing:.06em}
 .s-kapu,.s-kincs{background:#F7F3EA;color:#292824;font-family:Georgia,'Times New Roman',serif}
