@@ -425,3 +425,14 @@ A szerző jóváhagyta: dőlt, nagyobb „Rólam” felirat; a böngésző háro
 - **Később:** a Tai Chi-oldalra kerülnek majd a csoportos hívások és események. Ezek most még nem készülnek el.
 - **Képesítés:** alapvetően „Tai Chi Flow-oktató”. Az Életutak-oldalon maradhat az „integrál szemléletű” jelző: „integrál szemléletű Tai Chi Flow-oktató”.
 - **„Nem…, hanem…”:** egy szövegben legfeljebb kb. 5%-nyi fordulhat elő, ennél több legyen kigyomlálva. A főoldalra is vonatkozik.
+
+### 2026. december 12., délután — óranaptár, ingyenesség, „Rólam” az élő oldalon, köszönőüzenet
+
+- **Dátumfigyelő:** az űrlap nem ajánlhat fel olyan szerdát, amikor nincs óra. A szüneteket a szerző szóban jelzi, az agent beírja a `src/taichi-naptar.js` fájlba (a terv másolata: `fejlesztes-v5/join-core.mjs`, `szunetek()`). Téli szünet: 2026. december 16. – 2027. január 5., a következő óra **január 6.**
+- **JavaScript nélkül** az űrlap nem jelenik meg, csak a telefonszám és az e-mail-cím.
+- **Bevezető:** „Gyere szerdán a Kesztyűgyárba, vagy írd meg, mikor lenne jó neked.”
+- **Ingyenesség:** a Kesztyűgyár (önkormányzati, közösségi fenntartású intézmény) ingyen adja a termet, ezért a szerző nem kér pénzt. Megfogalmazás: „A részvétel ingyenes; önkéntes adománnyal támogathatod a munkámat.” Rövid alak: „Ingyenes, önkéntes adomány”. A piaci árra utaló mondat a felvezetőkből kikerült, csak a „Mennyibe kerül?” válaszban maradt, az egyéni óra mellett.
+- **„Rólam”:** mindenhol a 2026-12-11-én véglegesített szöveg érvényes, az élő Tai Chi-oldalon is.
+- **Ígérvény:** a szerző gondolata: amit tőle kap a résztvevő, az egyharmada annak, amire szüksége van; a többit ő teszi hozzá, és a gyakorlás végzi el.
+- **Köszönőüzenet a jelzés után**, a szerző visszatérő fordulataiból: „Köszönöm, megkaptam a jelzésedet, hamarosan jelentkezem. / Az órán való részvétel legfőbb feltétele, hogy gyere el. Ha velem gyakorolsz, ne felejts levegőt venni. / Egy óvatlan pillanatban remélem, találkozunk. / Sándor”
+- **Új feliratok jóváhagyva:** „Mikor jönnél?”, „Szerdán, a Kesztyűgyárban”, „Más időpont lenne jó”, „Melyik nap és napszak lenne jó?”, „Például kedd este” és a figyelmeztetések.

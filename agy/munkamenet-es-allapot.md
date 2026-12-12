@@ -710,3 +710,13 @@ Nyitott: (1) a főoldal betöltésének első pillanatában a kapuk ikonjai 405 
 ### 2026-12-12 — ChatGPT: második körös Tai Chi-QA
 
 A [részletes QA-válasz](atadas/claude-2026-12-12-qa-masodik-kor.md#chatgpt-válasza--2026-december-12) alapja `31c5519`. A javított mobilos tördelés, Escape-fókusz, címsor és a másik időpont Google-átadása működik. Node 49/49 + 35/35, build és csomag sikeres, generálások változatlanok, Playwright 96/99 (három azonos, már az előző állapoton reprodukált tesztbukás). Kiadás előtt: JS nélküli biztonságos űrlapállapot és a tényleges Kesztyűgyár-alkalmak szerinti dátumválasztás. A tervűrlap továbbra is csak próba. Oldalkód és jóváhagyott szöveg nem változott, élesítés és valódi űrlapbeküldés nem történt.
+
+### 2026-12-12 délután — Claude: második QA utáni javítások
+
+- **Óranaptár:** `src/taichi-naptar.js` (szünetlista, ezt kell frissíteni); `taichi-form.js`: a következő *tényleges* óra az alapértelmezés (most 2027-01-06), szünetnapot nem fogad el, a szünetre figyelmeztet és megmondja a következő órát. A terv `join-core.mjs` `szunetek()` másolata; a `tests/taichi-form.test.js` figyeli az egyezést.
+- **Élő űrlap:** `hidden`, amíg a program nem fut (JS nélkül csak telefon és e-mail); a dátumösszegzés `aria-live`; új bevezető.
+- **Ingyenes, önkéntes adomány:** főoldal, Tai Chi-oldal, terv.
+- **„Rólam”:** az élő Tai Chi-oldalon a jóváhagyott bekezdés és ténylista; az oklevél linkje megmaradt; a Facebook-, ErdőLét- és zarándok-jelvények kikerültek. A „Sarkadi Sándor vagyok.” cím miatt a bekezdés így kezdődik: „Tai Chi-oktató vagyok, Sápi Ádám tanítványa.”
+- **Terv:** „Hol és mikor gyakorolnál?” / „Válassz egyet”; köszönőüzenet a próbaküldés után.
+- **Tesztek:** két elavult böngészőteszt javítva (`gates.spec.js`, `responsive.spec.js`), a szövegfüggő állítások frissítve. Node 51/51, v5 37/37, Playwright 99/99 (a projekt Chromium-útvonala itt a Chrome-ra mutat). Build, `package_site.py` rendben, `landing:render` diff nélkül.
+- **Köszönőüzenet az élő úton:** a Google-űrlap közös a programok között, ezért a Google-oldali visszaigazolás nem lehet Tai Chi-specifikus. A szöveg az új, saját fogadónál vagy egy külön Tai Chi Google-űrlapon jelenhet meg; erről a szerző dönt.
