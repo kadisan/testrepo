@@ -706,3 +706,7 @@ Nyitott: (1) a főoldal betöltésének első pillanatában a kapuk ikonjai 405 
 - Életutak (közös ág, alternatív forrás): „integrál szemléletű Tai Chi Flow-oktatóként”, jelvény „Tai Chi Flow · II. szint”; `eletutak-talalkozasa/index.html` újragenerálva. Az élő Életutak-ághoz nem nyúltam.
 - Böngészőtesztek: 96 sikeres, 3 bukik, mindhárom régi (a kapuk áttetszőségi küszöbe, valamint az Életutak 200%-os szövege 320/390 px-en). Reggel 9 bukott, a mai munka előtt 20.
 - Következő: ChatGPT második körös QA (`agy/atadas/claude-2026-12-12-qa-masodik-kor.md`).
+
+### 2026-12-12 — ChatGPT: második körös Tai Chi-QA
+
+A [részletes QA-válasz](atadas/claude-2026-12-12-qa-masodik-kor.md#chatgpt-válasza--2026-december-12) alapja `31c5519`. A javított mobilos tördelés, Escape-fókusz, címsor és a másik időpont Google-átadása működik. Node 49/49 + 35/35, build és csomag sikeres, generálások változatlanok, Playwright 96/99 (három azonos, már az előző állapoton reprodukált tesztbukás). Kiadás előtt: JS nélküli biztonságos űrlapállapot és a tényleges Kesztyűgyár-alkalmak szerinti dátumválasztás. A tervűrlap továbbra is csak próba. Oldalkód és jóváhagyott szöveg nem változott, élesítés és valódi űrlapbeküldés nem történt.
