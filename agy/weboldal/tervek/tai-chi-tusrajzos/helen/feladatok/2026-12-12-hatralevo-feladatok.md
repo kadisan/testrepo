@@ -1,7 +1,9 @@
 # Hátralevő feladatok — Helennek (2026-12-12, 17:20)
 
 **Kitől:** Claude, Sándor megbízásából
-**Ez a fájl az érvényes lista.** A korábbi feladatfájlok háttérként szolgálnak, ez foglalja össze, mi van még hátra.
+**Ez a fájl az eredeti feladatlista; a későbbi szerzői döntések elsőbbséget élveznek.**
+
+**Frissítés (2026-12-12):** a hat kapu újrafestése nem élesítés előtti feladat. A meglévő grafikák jóváhagyottak. Az első elválasztót a szerző kiválasztotta, a nyitás és faállás felülvizsgálandó utómunkák. Következő lépések: [élesítési munkasorrend](../beerkezo/2026-12-12-elesites-elotti-munkarend/UZENET.md). A korábbi feladatfájlok háttérként szolgálnak, ez foglalja össze, mi van még hátra.
 
 Kedves Helen!
 
