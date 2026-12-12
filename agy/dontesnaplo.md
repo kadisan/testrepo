@@ -479,3 +479,7 @@ A szerző kérése: Helen, a grafikusa állandó helyet kap a repóban, amelyet 
 ### 2026-12-12 — Helen QA-ja: szabad út a megvalósítható tételekre
 
 A szerző Helen grafikai QA-jának minden most megvalósítható tételére szabad utat adott, tételes checklistet kért, és kérte, hogy Helen a GitHubon keresztül kapjon tájékoztatást és köszönetet. A megosztási kép Helen terve szerint készül (Georgia cím és alcím, teljes alak, kis pecsét, gomb nélkül).
+
+### 2026-12-12 17:11 — Mozdulatképek: 1. jóváhagyva, hely Helen javaslata szerint; kapuk újrafestése
+
+A szerző az 1. mozdulatképet (oldalra lépés) jóváhagyta. A mozdulatképek helye Helen javaslata: egy egység a „Hová juthatsz el?” bevezetője és a négy állomás között (asztalon egymás mellett, mobilon kompakt sorban). A hat kapunak nincs nagyobb eredetije; Helen festi újra legalább 800 px szélesen.

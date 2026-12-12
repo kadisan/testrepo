@@ -1,6 +1,6 @@
 # Checklist — Helen grafikai QA-ja (2026-12-12)
 
-**Állapot (2026-12-12 16:40):** a most elvégezhető 6 tétel kész; 4 Helenre, 4 a szerzőre vár. Ellenőrzés: node 51/51, Playwright 102/102, build rendben. Élesítés nem történt.
+**Állapot (2026-12-12 17:15):** a most elvégezhető 6 tétel kész; a szerző 3 döntést hozott (1. rajz jóváhagyva, nincs nagyobb kapueredeti, a mozdulatképek helye Helen javaslata szerint); Helenre vár 5 tétel (a rajzok feltöltése, elválasztók, nyitás, faállás, kapuk újrafestése). Ellenőrzés: node 51/51, Playwright 102/102, build rendben. Élesítés nem történt.
 
 Forrás: [Helen üzenete](beerkezo/2026-12-12-mozdulatkepek-es-qa/UZENET.md). A szerző 2026-12-12 16:03-kor szabad utat adott mindarra, ami most megvalósítható. Jelölés: `[x]` kész · `[ ]` hátravan; a felelős zárójelben.
 
@@ -18,14 +18,14 @@ Forrás: [Helen üzenete](beerkezo/2026-12-12-mozdulatkepek-es-qa/UZENET.md). A 
 - [ ] **Elválasztók**: 2–3 eltérő szürke, szárazecsetes lenyomat a mostani vektorhullámok helyett. Beépítés a rajzok után: Claude.
 - [ ] **2. mozdulatkép, nyitás**: önálló rajz.
 - [ ] **3. mozdulatkép, faállás**: önálló rajz.
-- [ ] **Hat kapu nagyobban** (ha nincs nagyobb eredeti): újrafestés legalább 800 px szélesen, azonos kivágással.
+- [ ] **Hat kapu nagyobban**: nagyobb eredeti nincs, ezért újrafestés legalább 800 px szélesen, azonos kivágással, a jóváhagyott kapuk hűséges másaként.
 
 ## A szerzőre vár
 
-- [ ] **A ZIP-csomag képei a repóba** (Helen beérkező mappájába); utána Claude összeveti az 1. rajzot a videó kulcskockájával.
-- [ ] **Az 1. mozdulatkép (oldalra lépés) jóváhagyása.**
-- [ ] **A hat kapu eredetije**: van-e nagyobb forrás, mint a `hat-kapu/jovahagyott.png` (1536×1024)?
-- [ ] **A mozdulatképek helye**: Helen javaslata (egy egység a „Hová juthatsz el?” bevezetője és a négy állomás között; asztalon egymás mellett, mobilon kompakt sorban).
+- [ ] **Helen rajzainak képfájljai a repóba** — *2026-12-12 17:15: a szerzőnél nincs ilyen ZIP. Helen közvetlenül a beérkező mappájába tölti fel a rajzokat (Helenre vár).*
+- [x] **Az 1. mozdulatkép (oldalra lépés) jóváhagyása.** — *A szerző jóváhagyta (2026-12-12 17:11). Beépítés a képfájl feltöltése után.*
+- [x] **A hat kapu eredetije**: van-e nagyobb forrás, mint a `hat-kapu/jovahagyott.png` (1536×1024)? — *Nincs; a szerző nem tud nagyobb eredetiről. → Helen újrafesti.*
+- [x] **A mozdulatképek helye**: Helen javaslata — *elfogadva (2026-12-12 17:11)* — (egy egység a „Hová juthatsz el?” bevezetője és a négy állomás között; asztalon egymás mellett, mobilon kompakt sorban).
 
 ## Rögzített, védett elemek (nem változnak)
 
