@@ -720,3 +720,12 @@ A [részletes QA-válasz](atadas/claude-2026-12-12-qa-masodik-kor.md#chatgpt-vá
 - **Terv:** „Hol és mikor gyakorolnál?” / „Válassz egyet”; köszönőüzenet a próbaküldés után.
 - **Tesztek:** két elavult böngészőteszt javítva (`gates.spec.js`, `responsive.spec.js`), a szövegfüggő állítások frissítve. Node 51/51, v5 37/37, Playwright 99/99 (a projekt Chromium-útvonala itt a Chrome-ra mutat). Build, `package_site.py` rendben, `landing:render` diff nélkül.
 - **Köszönőüzenet az élő úton:** a Google-űrlap közös a programok között, ezért a Google-oldali visszaigazolás nem lehet Tai Chi-specifikus. A szöveg az új, saját fogadónál vagy egy külön Tai Chi Google-űrlapon jelenhet meg; erről a szerző dönt.
+
+### 2026-12-12 14:00 — Claude: a tusrajzos oldal a /tai-chi/ helyén
+
+**Ezen dolgoztam:** a tusrajzos „Tengely és tempó” (`agy/weboldal/tervek/tai-chi-tusrajzos/`). **Ez megy élesbe:** `tai-chi/index.html`, amelyet az `osszefuz.py` generál, a `package_site.py` csomagjában.
+- Új blokkok a v5-forrásban (`fejlesztes-v5/index.html`, `design.css`): alapelvek, óra menete, gyakori kérdések, „Hozd magaddal”. A belső „ellenőrizendő” megjegyzés kikerült.
+- `osszefuz.py`: az előnézet mellett az éles `tai-chi/index.html` is elkészül. Nincs eszközsáv, a képek külön fájlban vannak (`public/images/tai-chi/tus/`, 14 db), valódi űrlap, lábléc (impresszum, adatvédelem), fej a korábbi oldal meta-adataival. Az előnézeti maradványokra a szkript ellenőrzést futtat.
+- `src/taichi-tus.js`: a „Jövök” és a „Személyre szabott alkalmat keresek” gomb nyitja a jelentkezést; régi horgonyok (`#tanar`, `#kapcsolat`, `#tudnivalok`).
+- Tesztek az új oldalra: `tests/browser/taichi.spec.js` újraírva, valamint `refinement`, `responsive` és `gates` igazítva. Node 51/51, v5 37/37, Playwright 102/102. Build és `package_site.py` rendben; a csomagolt oldal 320–1440 px-en és 200%-os szövegnél is jó, egy `h1`, JS-hiba nincs.
+- Nyitott: az óra hossza („90 perc” a régi oldalon, a Kesztyűgyárnál 10:30–11:30), ezért időtartam nem szerepel; a köszönőüzenet a közös Google-űrlap miatt az élő úton nem jelenik meg.

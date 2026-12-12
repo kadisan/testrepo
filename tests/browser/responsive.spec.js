@@ -19,10 +19,11 @@ for (const path of ['/', '/tai-chi/', '/eletutak-talalkozasa/']) {
         await new Promise(resolve => requestAnimationFrame(resolve));
       });
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
-      const content = path === '/' ? '.ck-list' : path === '/tai-chi/' ? '.quick-facts' : '.et-price-feature';
+      const content = path === '/' ? '.ck-list' : path === '/tai-chi/' ? '.practice-facts' : '.et-price-feature';
       const box = await page.locator(content).boundingBox();
       expect(box.x).toBeGreaterThanOrEqual(0);
       expect(box.x + box.width).toBeLessThanOrEqual(width);
+      if (path === '/tai-chi/') return; // a tusrajzos oldalnak nincs lenyíló menüje
       const menu = page.getByRole('button', {name: 'Menü', exact: true});
       // A menügomb saját navigációját nézzük; az Életutakon a láblécben is van egy közösségi navigáció.
       const controls = await menu.getAttribute('aria-controls');
@@ -40,7 +41,7 @@ for (const path of ['/', '/tai-chi/', '/eletutak-talalkozasa/']) {
     test(`first action fits a short phone: ${path} ${width}x${height}`, async ({page}) => {
       await page.setViewportSize({width, height});
       await openPage(page, path);
-      const button = page.locator(path === '/' ? '.hp-actions .button' : path === '/tai-chi/' ? '.hero-taichi .button' : '.et-hero-actions .et-button');
+      const button = page.locator(path === '/' ? '.hp-actions .button' : path === '/tai-chi/' ? '.s-hero .hero-brush' : '.et-hero-actions .et-button');
       const box = await button.boundingBox();
       expect(box.y).toBeGreaterThanOrEqual(0);
       expect(box.y + box.height).toBeLessThanOrEqual(height);
@@ -48,7 +49,7 @@ for (const path of ['/', '/tai-chi/', '/eletutak-talalkozasa/']) {
         await expect(button).toHaveAttribute('href','tel:+36703161897');
       } else {
         await button.click();
-        await expect(page).toHaveURL(path === '/' ? /#utak$/ : /#kapcsolat$/);
+        await expect(page).toHaveURL(path === '/' ? /#utak$/ : /#gyakorlas$/);
       }
     });
   }

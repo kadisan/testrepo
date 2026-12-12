@@ -47,7 +47,7 @@ test('keyboard users get the same highlight and can enter the chosen path',async
   await gates.first().focus();
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(/\/tai-chi\/$/);
-  await expect(page.locator('h1')).toContainText('TAI CHI');
+  await expect(page.locator('h1')).toContainText('saját ritmusodhoz');
 });
 
 test('reduced motion keeps the highlight without moving the gate',async({page})=>{
@@ -69,6 +69,6 @@ test('a touch user can open a gate with a single tap',async({browser,baseURL})=>
     await expect(gate).not.toHaveCSS('color','rgb(255, 255, 255)');
     await gate.tap();
     await expect(page).toHaveURL(/\/tai-chi\/$/);
-    await expect(page.locator('h1')).toContainText('TAI CHI');
+    await expect(page.locator('h1')).toContainText('saját ritmusodhoz');
   }finally{await context.close();}
 });

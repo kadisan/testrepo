@@ -240,3 +240,125 @@ html = f"""<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name
 assert html.count('id="preview"') == 1
 OUT.write_text(html, encoding="utf-8")
 print(f"{OUT.name}: {OUT.stat().st_size // 1024} KB")
+
+
+# =========================================================================
+# ÉLES OLDAL: a tusrajzos „Tengely és tempó” a weboldal /tai-chi/ oldala
+# (szerzői döntés, 2026-12-12). Ugyanebből az összefűzésből készül:
+#  - nincs előnézeti eszközsáv és blokkugró sáv;
+#  - a beágyazott képek külön fájlba kerülnek (public/images/tai-chi/tus/);
+#  - a próbaűrlap helyén a valódi Google-átadás (src/taichi-form.js),
+#    óranaptárral, „más időpont” választással, JS nélkül csak telefon és e-mail;
+#  - fej: cím, leírás, kanonikus cím és megosztási adatok.
+# A korábbi zöld oldal visszaállítási tartaléka:
+#  agy/weboldal/tervek/tai-chi-zold-tartalek/index.html
+# =========================================================================
+import hashlib
+import base64
+
+REPO = HERE.parents[4]
+SITE_OUT = REPO / "tai-chi" / "index.html"
+IMG_DIR = REPO / "public" / "images" / "tai-chi" / "tus"
+
+HEAD = """<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#F7F3EA" />
+<title>Tai Chi Budapesten — Tengely és tempó · Sarkadi Sándor</title>
+<meta name="description" content="Tai Chi Sarkadi Sándorral: szerdánként 10:30-tól, Kesztyűgyár Közösségi Ház, Budapest VIII. Kezdőknek is. A részvétel ingyenes." />
+<meta property="og:title" content="Tai Chi — tengely és tempó · Sarkadi Sándor" />
+<meta property="og:description" content="Figyelmet használj, erő helyett. Heti Tai Chi Budapesten, kezdőknek is." />
+<meta property="og:type" content="website" />
+<link rel="canonical" href="https://sarkadisandor.hu/tai-chi/" />
+<meta property="og:url" content="https://sarkadisandor.hu/tai-chi/" />
+<meta property="og:image" content="https://sarkadisandor.hu/images/taichi/sarkadi-sandor-tai-chi-kert-szeles.webp" />
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/config.js"></script>"""
+
+FORM = """<div id="join-preview" hidden>
+<p class="draft-note note">Ez még előnézet: a jelentkezés még nem küld adatot. Az órára telefonon vagy e-mailben is jelezhetsz.</p>
+<form id="callback-form" data-program="tai-chi" novalidate hidden>
+<h3>Mikor jönnél?</h3>
+<p class="form-intro">Gyere szerdán a Kesztyűgyárba, vagy írd meg, mikor lenne jó neked.</p>
+<fieldset class="time-choice"><legend>Válassz egyet <span aria-hidden="true">*</span></legend><label><input type="radio" name="time_choice" value="szerda" checked> Szerdán, a Kesztyűgyárban</label><label><input type="radio" name="time_choice" value="masik"> Más időpont lenne jó</label></fieldset>
+<label class="other-time-field" for="class-other-time" hidden>Melyik nap és napszak lenne jó? <span aria-hidden="true">*</span><input id="class-other-time" name="other_time" maxlength="160" placeholder="Például kedd este" aria-describedby="other-time-help"><small class="field-help" id="other-time-help">Megkeresem a megfelelő termet, és értesítelek, hol és hogyan gyakorolhatunk.</small></label>
+<label class="date-field" for="class-date">Melyik szerdán jönnél? <span aria-hidden="true">*</span><input id="class-date" type="date" name="class_date" required aria-describedby="class-date-summary"><small class="date-summary" id="class-date-summary" aria-live="polite">Az óra 10:30-kor kezdődik, érkezés 10:15-től.</small></label>
+<label for="class-name">Neved <span aria-hidden="true">*</span><input id="class-name" name="name" required maxlength="120" autocomplete="name" placeholder="Ahogy szólíthatlak"></label>
+<label for="class-email">E-mail-címed <span aria-hidden="true">*</span><input id="class-email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="pelda@email.hu"></label>
+<label for="class-phone">Telefonszámod <span aria-hidden="true">*</span><input id="class-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel" placeholder="+36 …"></label>
+<p class="field-help">Az elérhetőségeidet az órával kapcsolatos egyeztetéshez kérem.</p>
+<label for="class-note">Van kérdésed? <span class="optional-label">Nem kötelező.</span><textarea id="class-note" name="note" rows="3" maxlength="1000" placeholder="Ha szeretnél, írj pár szót."></textarea></label>
+<label class="consent join-consent"><input type="checkbox" name="consent" required><span>Elolvastam az <a id="privacy-link" href="/eletutak-talalkozasa/adatkezeles/" target="_blank" rel="noopener">adatkezelési tájékoztatót</a>, és hozzájárulok, hogy az órával kapcsolatban e-mailben vagy telefonon keress. <span aria-hidden="true">*</span></span></label>
+<button class="send-preview submit-button" type="submit">Tovább a véglegesítéshez <span aria-hidden="true">↗</span></button>
+<p class="field-help">A közös Google-űrlapon ellenőrizheted az adatokat, majd a Küldés gombbal véglegesíted a jelzésedet. Ez még nem helyfoglalás, és nem jár fizetési kötelezettséggel.</p>
+<p class="form-status" role="status" aria-live="polite"></p>
+</form>
+</div>"""
+
+SITE_CSS = """
+/* Éles űrlap a tusrajzos oldalon (2026-12-12) */
+[hidden]{display:none!important}
+.s-v5 #join-preview .draft-note{margin:0 0 16px}
+.s-v5 #join-preview .form-intro{font:17px/1.6 var(--sans);margin:-8px 0 14px}
+.s-v5 #join-preview .time-choice{margin:0 0 6px}
+.s-v5 #join-preview form>label:not(.consent){display:block;margin:20px 0 0;padding:0;font:600 15px/1.45 var(--sans);color:var(--ink)}
+.s-v5 #join-preview input:is([type=text],[type=email],[type=tel],[type=date],:not([type])),.s-v5 #join-preview textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;min-height:46px;border:1px solid #b9ae9c;border-radius:3px;background:#fffdf8;font:400 16px/1.4 var(--sans);color:var(--ink)}
+.s-v5 #join-preview :is(input,textarea):focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.s-v5 #join-preview .invalid{border-color:var(--red)!important;box-shadow:0 0 0 1px var(--red)}
+.s-v5 #join-preview .field-help,.s-v5 #join-preview .date-summary{display:block;margin:6px 0 0;font:400 14.5px/1.5 var(--sans);color:var(--muted)}
+.s-v5 #join-preview .date-summary{color:var(--ink);font-weight:600}
+.s-v5 #join-preview .optional-label{font-weight:400;color:var(--muted)}
+.s-v5 #join-preview .consent{display:block;position:relative;margin:22px 0 0;padding:2px 0 2px 32px;font:15px/1.55 var(--sans)}
+.s-v5 #join-preview .consent input{position:absolute;left:0;top:4px}
+.s-v5 #join-preview .form-status{margin:14px 0 0;font:15px/1.55 var(--sans)}
+.s-v5 #join-preview .form-status.error{padding:10px 14px;border-left:3px solid var(--red);background:rgba(167,44,24,.06)}
+.s-v5 .site-footer{max-width:845px;margin:0 auto;padding:30px 58px 46px;border-top:1px solid var(--line);font:14.5px/1.6 var(--sans);color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 22px}
+.s-v5 .site-footer a{color:inherit;display:inline-block;padding-block:12px;margin-block:-12px}
+@media (max-width:700px){.s-v5 .site-footer{padding:26px 22px 40px}}
+"""
+
+FOOTER = """<footer class="site-footer"><span>© 2026 Sarkadi Sándor</span><a href="https://sarkadisandor.hu/">sarkadisandor.hu</a><a href="/eletutak-talalkozasa/impresszum/">Impresszum</a><a href="/eletutak-talalkozasa/adatkezeles/">Adatvédelem</a></footer>"""
+
+
+def extract_images(text):
+    IMG_DIR.mkdir(parents=True, exist_ok=True)
+    keep = set()
+    def repl(m):
+        mime, data = m.group(1), m.group(2)
+        ext = {"image/webp": "webp", "image/png": "png", "image/jpeg": "jpg", "image/svg+xml": "svg"}.get(mime)
+        if not ext:
+            return m.group(0)
+        raw = base64.b64decode(data)
+        if len(raw) < 1500:          # apró ikonok maradhatnak beágyazva
+            return m.group(0)
+        name = hashlib.sha1(raw).hexdigest()[:16] + "." + ext
+        path = IMG_DIR / name
+        if not path.exists():
+            path.write_bytes(raw)
+        keep.add(name)
+        return f"/images/tai-chi/tus/{name}"
+    text = re.sub(r"data:(image/[\w+.-]+);base64,([A-Za-z0-9+/=]+)", repl, text)
+    for old in IMG_DIR.iterdir():
+        if old.name not in keep:
+            old.unlink()
+    return text
+
+
+site = html
+site = re.sub(r"<head>.*?<style>", "<head>\n" + HEAD + "\n<style>", site, count=1, flags=re.S)
+site = site.replace("</style></head>", SITE_CSS + "</style></head>", 1)
+site = site.replace("<body>" + toolbar, "<body>", 1)
+site = site.replace('<div class="s-v5">' + nav + "</div>", "", 1)
+site, n = re.subn(r'<div id="join-preview" hidden>.*?</form></div>', lambda m: FORM, site, count=1, flags=re.S)
+assert n == 1, "a próbaűrlap cseréje nem sikerült"
+site, n = re.subn(r'<script type="module">.*?</script>', '<script type="module" src="/src/taichi-tus.js"></script>', site, count=1, flags=re.S)
+assert n == 1, "a próbaszkript cseréje nem sikerült"
+site = site.replace("</main>", FOOTER.join(['<div class="s-v5">', "</div>"]) + "</main>", 1)
+site = extract_images(site)
+_visible = re.sub(r"<(style|script)[^>]*>.*?</\1>", "", site, flags=re.S)
+for leftover in ("TESZTÜZEM", "Beküldés – próba", "join-receipt", "ellenőrizendő", "PRÓBA", "Minta;"):
+    assert leftover not in _visible, f"előnézeti maradvány az éles oldalon: {leftover}"
+SITE_OUT.write_text(site, encoding="utf-8")
+print(f"{SITE_OUT.relative_to(REPO)}: {SITE_OUT.stat().st_size // 1024} KB, képek: {len(list(IMG_DIR.iterdir()))}")

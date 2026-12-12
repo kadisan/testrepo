@@ -436,3 +436,7 @@ A szerző jóváhagyta: dőlt, nagyobb „Rólam” felirat; a böngésző háro
 - **Ígérvény:** a szerző gondolata: amit tőle kap a résztvevő, az egyharmada annak, amire szüksége van; a többit ő teszi hozzá, és a gyakorlás végzi el.
 - **Köszönőüzenet a jelzés után**, a szerző visszatérő fordulataiból: „Köszönöm, megkaptam a jelzésedet, hamarosan jelentkezem. / Az órán való részvétel legfőbb feltétele, hogy gyere el. Ha velem gyakorolsz, ne felejts levegőt venni. / Egy óvatlan pillanatban remélem, találkozunk. / Sándor”
 - **Új feliratok jóváhagyva:** „Mikor jönnél?”, „Szerdán, a Kesztyűgyárban”, „Más időpont lenne jó”, „Melyik nap és napszak lenne jó?”, „Például kedd este” és a figyelmeztetések.
+
+### 2026. december 12., 13:33 — a tusrajzos oldal kerül élesbe a /tai-chi/ címre
+
+A szerző döntése: a `/tai-chi/` oldal a tusrajzos „Tengely és tempó”. A korábbi, zöld Tai Chi-oldal erényei átkerülnek bele: a három alapelv a szerző fordításában („Három régi mondat. Minden órán újra.”, a három kincs után, az ígérvénnyel), az óra menete („Mindig a nyitással kezdünk.”), a gyakori kérdések („Jó, hogy felmerül benned.”), a „Hozd magaddal” és a valódi jelentkezés (Google-átadás, óranaptár, más időpont, JS nélkül csak telefon és e-mail). Elmarad: a „Próbáld ki egyszer” blokk, a képgaléria, a feliratkozós ajándék és a testvéroldalak blokkja. A zöld oldal visszaállítási tartalék. A szerző kérésére forrás- és értelmezési protokoll került az `agy/kozos/egyuttmukodes-a-szerzovel.md` 7. pontjába.

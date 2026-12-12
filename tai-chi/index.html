@@ -1,102 +1,651 @@
-<!doctype html>
-<html lang="hu">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#173e31" />
-  <title>Tai Chi Budapesten — Tengely és tempó · Sarkadi Sándor</title>
-  <meta name="description" content="Tai Chi Sarkadi Sándorral: szerdánként 10:30-tól, Kesztyűgyár Közösségi Ház, Budapest VIII. Kezdőknek is. A részvétel ingyenes." />
-  <meta property="og:title" content="Tai Chi — tengely és tempó · Sarkadi Sándor" />
-  <meta property="og:description" content="Figyelmet használj, erő helyett. Heti Tai Chi Budapesten, kezdőknek is." />
-  <meta property="og:type" content="website" />
-  <link rel="canonical" href="https://sarkadisandor.hu/tai-chi/" />
-  <meta property="og:url" content="https://sarkadisandor.hu/tai-chi/" />
-  <meta property="og:image" content="https://sarkadisandor.hu/images/taichi/sarkadi-sandor-tai-chi-kert-szeles.webp" />
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <script src="/config.js"></script>
-</head>
-<body>
-<a class="skip-link" href="#tartalom">Ugrás a tartalomhoz</a>
-<header class="header">
-  <a class="brand" href="/" aria-label="Sarkadi Sándor, főoldal"><img class="brand-logo" src="/images/logo/fejlec-logo-sotetzold.webp" width="566" height="163" alt="Sarkadi Sándor – utak, csend, jelenlét"></a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menü <span aria-hidden="true">☰</span></button>
-  <nav id="navigation" aria-label="Főmenü"><a href="#ora">Az óra</a><a href="#tanar">Rólam</a><a href="#tudnivalok">Tudnivalók</a><a href="/">Főoldal</a><a class="button button-outline nav-cta" href="#kapcsolat">Jelzem, hogy jövök <span aria-hidden="true">↗</span></a></nav>
+<!doctype html><html lang="hu"><head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#F7F3EA" />
+<title>Tai Chi Budapesten — Tengely és tempó · Sarkadi Sándor</title>
+<meta name="description" content="Tai Chi Sarkadi Sándorral: szerdánként 10:30-tól, Kesztyűgyár Közösségi Ház, Budapest VIII. Kezdőknek is. A részvétel ingyenes." />
+<meta property="og:title" content="Tai Chi — tengely és tempó · Sarkadi Sándor" />
+<meta property="og:description" content="Figyelmet használj, erő helyett. Heti Tai Chi Budapesten, kezdőknek is." />
+<meta property="og:type" content="website" />
+<link rel="canonical" href="https://sarkadisandor.hu/tai-chi/" />
+<meta property="og:url" content="https://sarkadisandor.hu/tai-chi/" />
+<meta property="og:image" content="https://sarkadisandor.hu/images/taichi/sarkadi-sandor-tai-chi-kert-szeles.webp" />
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/config.js"></script>
+<style>
+:root{--paper:#F7F3EA;--ink:#292824;--red:#BA2A16;--muted:#6b6255;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#e8e4db;color:var(--ink);font-family:var(--serif)}
+.toolbar{background:#fff;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;padding:12px 16px;font:13px var(--sans);border-bottom:1px solid #ded9ce}
+.toolbar strong{margin-right:16px;letter-spacing:.07em;font-size:11px}
+.toolbar button{font:inherit;border:1px solid #d5d0c7;border-radius:4px;padding:9px 13px;color:var(--ink);background:white;cursor:pointer}
+.toolbar button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.preview{background:var(--paper);max-width:1440px;margin:0 auto;container-type:inline-size;min-height:100vh;transition:max-width .25s}
+.preview.phone{max-width:390px;margin:16px auto;min-height:0}
+.s-v5 .section{max-width:840px;margin:auto;padding:64px 8% 60px}
+.s-v5 .brand{font:11px/1.5 var(--sans);letter-spacing:.28em;text-align:center;margin:0 0 20px;color:var(--muted)}
+.s-v5 h2.h1{font-size:clamp(39px,5.1cqw,68px);font-weight:400;font-style:italic;line-height:1.08;margin:0 0 22px;letter-spacing:-.025em;text-align:center}
+.s-v5 .lead{font-size:clamp(26px,3cqw,36px);font-style:italic;line-height:1.28;margin:0 auto 0;max-width:690px;text-wrap:balance;text-align:center}
+.s-v5 .intro p:not(.brand),.s-v5 .stage p,.s-v5 .offer li{font-family:var(--sans);font-size:18px;line-height:1.72;margin:0;max-width:65ch;overflow-wrap:break-word}
+.s-v5 .intro p+p{margin-top:13px!important}
+.s-v5 .brush{display:block;color:var(--red);width:100px;height:17px;margin:22px 0 24px}
+.s-v5 .intro>.brush{margin:22px auto 28px}
+.s-v5 .stages{display:grid;gap:35px;margin:46px 0}
+.s-v5 .stage{min-width:0;display:grid;grid-template-columns:45px minmax(0,1fr);gap:20px;align-items:start}
+.s-v5 .num{color:var(--red);font-size:29px;font-style:italic;font-variant-numeric:lining-nums;line-height:1.2;padding-top:1px}
+.s-v5 .stage h3{font-size:30px;font-weight:400;font-style:italic;line-height:1.2;margin:0 0 9px;text-wrap:pretty}
+.s-v5 .closing{font-style:italic;font-size:clamp(26px,3cqw,35px);line-height:1.34;text-align:center;margin:43px auto 34px;max-width:640px;text-wrap:balance}
+.s-v5 .wave{display:block;width:100%;height:34px;margin:30px auto;opacity:.82}
+.s-v5 .offer{margin:38px auto 0}
+.s-v5 .offer h2{font-size:36px;font-weight:400;font-style:italic;margin:0 0 22px}
+.s-v5 .offer ul{list-style:none;padding:0;margin:0}
+.s-v5 .offer li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:11px;align-items:start;margin:0 0 9px}
+.s-v5 .tick{color:var(--red);width:15px;height:13px;margin-top:8px}
+.s-v5 .offer .end{font-size:25px;font-style:italic;line-height:1.42;margin:0;max-width:630px;text-wrap:pretty}
+@container(max-width:750px){.s-v5 .section{padding:42px 6.7% 36px}
+.s-v5 .brand{font-size:10px;letter-spacing:.22em;margin-bottom:16px}
+.s-v5 h2.h1{font-size:39px;margin-bottom:16px}
+.s-v5 .lead{font-size:26px;line-height:1.28}
+.s-v5 .intro p:not(.brand),.s-v5 .stage p,.s-v5 .offer li{font-size:17px;line-height:1.7}
+.s-v5 .stages{margin:36px 0;gap:32px}
+.s-v5 .stage{grid-template-columns:30px minmax(0,1fr);gap:11px}
+.s-v5 .num{font-size:25px}
+.s-v5 .stage h3{font-size:25px;margin-bottom:9px;line-height:1.22}
+.s-v5 .closing{font-size:27px;margin:36px 0 24px}
+.s-v5 .offer h2{font-size:30px;margin-bottom:20px}
+.s-v5 .offer .end{font-size:23px}
+.s-v5 .wave{height:25px;margin:22px 0}
+.s-v5 .offer{margin-top:25px}
+.s-v5 .brush{width:85px;height:15px}
+.s-v5 .intro>.brush{margin:18px auto 24px}
+.s-v5 .offer li{grid-template-columns:14px minmax(0,1fr);gap:8px}
+.s-v5 .tick{width:12px}}
+@media(max-width:500px){.toolbar{gap:6px;padding:9px}
+.toolbar strong{width:100%;text-align:center;margin:0}
+.toolbar button{font-size:12px;padding:8px}
+.preview.phone{margin:0 auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+:root{color-scheme:light;--paper:#f7f3ea;--ink:#292824;--muted:#665d50;--red:#a9281b;--line:#d8cbb8;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#e8e4db;color:var(--ink)}
+.toolbar{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;padding:12px 14px;background:#fff;border-bottom:1px solid var(--line);font:13px var(--sans)}
+.toolbar strong{margin-right:12px;letter-spacing:.1em;font-size:11px}
+.toolbar button{font:inherit;padding:8px 12px;background:white;border:1px solid #bfb4a6;color:var(--ink);border-radius:3px;cursor:pointer}
+.toolbar button[aria-pressed=true]{background:var(--ink);color:#fff}
+.toolbar button:focus-visible,.s-v5 a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.preview{margin:auto;max-width:1440px;width:100%;background:var(--paper);container-type:inline-size}
+.preview.phone{max-width:390px}
+.s-v5 .wrap{max-width:845px;margin:auto;padding:62px 58px 68px}
+.s-v5 .blokk-main{min-width:0}
+.s-v5 p,.s-v5 dd,.s-v5 nav{font:18px/1.72 var(--sans);margin:0}
+.s-v5 a{color:inherit;text-underline-offset:.2em}
+.s-v5 h2.h1,.s-v5 h2,.s-v5 .frame-title,.s-v5 .deck{font-family:var(--serif);font-weight:400;font-style:italic;line-height:1.15}
+.s-v5 .eyebrow{font:700 11px/1.5 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.s-v5 .shell{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0}
+.s-v5 .shell a{display:block;text-decoration:none}
+.s-v5 .shell a:hover .frame-title{text-decoration:underline;text-decoration-color:var(--red)}
+.s-v5 .frame-title{display:block;font-size:27px;margin:6px 0}
+.s-v5 .frame-copy{font-size:15px;line-height:1.55;color:var(--muted)}
+.s-v5 header{margin:48px 0 34px}
+.s-v5 h2.h1{font-size:clamp(38px,5.25cqw,65px);margin:13px 0 12px;text-wrap:balance}
+.s-v5 .deck{font-size:25px;margin:0 0 16px;color:var(--muted)}
+.s-v5 .intro{max-width:62ch}
+.s-v5 .brush{display:block;width:103px;height:15px;margin-top:22px;color:var(--red)}
+.s-v5 .chapters{margin-top:20px;display:grid;grid-template-columns:repeat(4,max-content);gap:7px 20px;font-size:14px}
+.s-v5 .chapters a{color:var(--red)}
+.s-v5 .group{border-top:1px solid var(--line);padding:27px 0 31px;scroll-margin-top:12px}
+.s-v5 .group h2{font-size:34px;margin:0 0 20px}
+.s-v5 .number{font:600 12px/1 var(--sans);letter-spacing:.11em;color:var(--red);margin-right:11px;vertical-align:middle}
+.s-v5 .story{margin:0 0 26px;padding:0 0 0 18px;border-left:2px solid #af675a}
+.s-v5 .story h3{margin:0 0 8px;font:700 17px/1.5 var(--sans)}
+.s-v5 .story h3 small{display:block;color:var(--muted);font:13px/1.5 var(--sans)}
+.s-v5 .story strong{font-weight:650}
+.s-v5 .note{font-size:14px;line-height:1.6;color:var(--muted);margin:9px 0 0}
+.s-v5 .entries{margin:0}
+.s-v5 .entries div{margin:9px 0}
+.s-v5 .entries dt,.s-v5 .entries dd{display:inline;font-family:var(--sans);font-size:16px;line-height:1.65}
+.s-v5 .entries dt{font-weight:650}
+.s-v5 .entries dd{margin:0}
+.s-v5 .entries dd::before{content:" · ";color:var(--red)}
+.s-v5 .frame-end{margin-top:16px}
+.s-v5 .seal{color:var(--red)}
+@container (max-width:740px){.s-v5 .wrap{padding:37px 24px 44px}
+.s-v5 header{margin:34px 0 25px}
+.s-v5 .group{padding:22px 0 23px}
+.s-v5 .group h2{font-size:29px;margin-bottom:16px}
+.s-v5 p,.s-v5 dd,.s-v5 nav{font-size:17px;line-height:1.7}
+.s-v5 .deck{font-size:22px}
+.s-v5 .chapters{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 13px}
+.s-v5 .story{padding-left:12px}
+.s-v5 .frame-copy{font-size:14px}}
+@media(max-width:420px){.toolbar strong{width:100%;text-align:center;margin:0}
+.s-v5 .wrap{padding-inline:19px}}
+.s-v5 .story-topic{margin:0 0 7px!important;color:var(--red)}
+.s-v5 .featured-stories{display:grid;gap:25px;margin:0 0 26px}
+.s-v5 .featured-stories .story{margin:0}
+.s-v5 .fold{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:29px 0 39px}
+.s-v5 .fold summary{display:flex;align-items:center;justify-content:space-between;gap:15px;cursor:pointer;list-style:none;padding:17px 0;min-height:56px;font:650 16px/1.5 var(--sans)}
+.s-v5 .fold summary::-webkit-details-marker{display:none}
+.s-v5 .fold summary:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.s-v5 .fold summary:hover .fold-title{text-decoration:underline;text-underline-offset:.2em}
+.s-v5 .fold .fold-hint{display:block;color:var(--muted);font:13px/1.5 var(--sans);margin-top:3px}
+.s-v5 .fold .fold-icon{color:var(--red);font:24px/1 var(--serif)}
+.s-v5 .fold[open] .icon-plus,.s-v5 .fold:not([open]) .icon-minus{display:none}
+.s-v5 .fold .group{padding-block:22px}
+.s-v5 .fold .group h2{font-size:27px;margin-bottom:12px}
+.s-v5 .fold .group:last-child{padding-bottom:25px}
+@container(max-width:740px){.s-v5 .featured-stories{gap:20px}
+.s-v5 .fold{margin:24px 0 30px}
+.s-v5 .fold .group h2{font-size:24px}}
+.s-v5 .panel-title{font:400 italic clamp(38px,5.25cqw,63px)/1.12 var(--serif);margin:13px 0 12px;color:var(--ink);text-wrap:balance}
+.preview-index{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font:14px/1.5 var(--sans);padding:13px 18px;border-bottom:1px solid var(--line);color:var(--muted)}
+.preview-index a{padding:3px 0}
+.s-v5 .d-section h2.h1{font-style:italic;text-align:center}
+.s-v5 .d-section .intro p:not(.brand){margin-inline:auto}
+.s-v5 .d-section .offer h2{font-style:italic}
+.s-v5 .transition{height:1px;background:var(--line);max-width:729px;margin:0 auto;width:calc(100% - 38px)}
+.s-v5 .people>header{margin-top:0}
+.s-v5 .people .group h2{font-style:italic}
+.s-v5 .practice .deck{margin-bottom:20px}
+.s-v5 .practice-action{margin:23px 0}
+.s-v5 .practice-link{display:inline-block;padding:10px 15px;border:1px solid var(--red);color:var(--red);font-weight:650;text-decoration:none}
+.s-v5 .practice-link:hover{background:#eee3d7}
+.s-v5 .class-info{max-width:65ch;margin-top:27px;padding:18px 0 0;border-top:1px solid var(--line)}
+.s-v5 .class-info h3{margin:0 0 10px;font:400 italic 26px/1.25 var(--serif)}
+.s-v5 .class-info .note{margin-top:10px}
+.s-v5 #szemelyes-alkalom:target{outline:2px solid #a56d5e;outline-offset:7px}
+.preview-note{color:var(--muted);font:13px/1.55 var(--sans);margin-top:29px}
+@container(max-width:740px){.preview-index{font-size:13px}
+.s-v5 .d-section h2.h1{font-size:39px}
+.s-v5 .people .panel-title,.s-v5 .practice .panel-title{font-size:37px}
+.preview-note{margin-top:23px}}
+.s-v5 .transition.wave-transition{background:none;height:auto;max-width:729px;margin:0 auto;width:calc(100% - 48px)}
+.s-v5 .wave-transition svg{display:block;width:100%;height:auto;max-height:58px}
+.s-v5 .practice-eyebrow,.s-v5 .practice .panel-title,.s-v5 .practice-intro,.s-v5 .practice-contact{text-align:center}
+.s-v5 .practice .panel-title{margin:12px auto 23px}
+.s-v5 .practice-intro{max-width:62ch;margin:auto}
+.s-v5 .practice .class-info{margin:34px auto 22px;border:0;padding:0}
+.s-v5 .practice-facts{margin:18px 0;display:grid;gap:12px}
+.s-v5 .practice-facts div{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:baseline}
+.s-v5 .practice-facts dt{font:600 14px/1.5 var(--sans);color:var(--muted)}
+.s-v5 .practice-facts dd{margin:0}
+.s-v5 .practice-actions{display:grid;justify-items:center;gap:15px;margin:26px 0}
+.s-v5 .brush-cta{position:relative;width:min(100%,260px);height:74px;border:0;background:none;cursor:pointer;padding:0;color:white;display:grid;place-items:center}
+.s-v5 .brush-cta svg{position:absolute;inset:0;width:100%;height:100%}
+.s-v5 .brush-cta span{position:relative;font:italic 30px/1 var(--serif);transform:translateY(-1px)}
+.s-v5 .brush-cta:hover svg{filter:brightness(.91)}
+.s-v5 .individual-link{font:16px/1.5 var(--sans);color:var(--ink);border:0;background:none;text-decoration:underline;text-underline-offset:.25em;cursor:pointer;padding:10px}
+.s-v5 .practice-contact{font:15px/1.65 var(--sans)}
+.s-v5 #join-preview{max-width:62ch;margin:22px auto;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.s-v5 #join-preview h3{font:italic 27px/1.2 var(--serif);margin:0 0 20px}
+.s-v5 #join-preview fieldset{margin:0;padding:0;border:0;font:16px/1.6 var(--sans)}
+.s-v5 #join-preview legend{margin-bottom:10px}
+.s-v5 #join-preview label{display:block;padding:9px 0}
+.s-v5 #join-preview input{accent-color:var(--red)}
+@container(max-width:740px){.s-v5 .practice-facts div{grid-template-columns:1fr;gap:1px}
+.s-v5 .practice .class-info{margin-top:27px}
+.s-v5 .brush-cta{width:min(100%,230px);height:68px}
+.s-v5 .practice-contact{font-size:14px}}
+.s-v5 .place-fields{margin:18px 0}
+.s-v5 .place-fields input{display:block;width:100%;max-width:380px;padding:12px;border:1px solid var(--line);border-radius:3px;background:var(--paper);font:16px/1.5 var(--sans);color:var(--ink)}
+[hidden]{display:none!important}
+.s-v5 .place-fields textarea{display:block;width:100%;max-width:380px;padding:12px;border:1px solid var(--line);border-radius:3px;background:var(--paper);font:16px/1.5 var(--sans);color:var(--ink)}
+.s-v5 .place-fields .join-consent{display:flex!important;gap:10px;align-items:flex-start;font-size:14px;line-height:1.55}
+.s-v5 .join-consent input{width:auto;margin-top:5px}
+.s-v5 .send-preview{background:var(--red);color:white;border:0;border-radius:3px;padding:13px 22px;font:600 16px/1.5 var(--sans);cursor:pointer}
+.s-v5 #join-status{white-space:pre-line}
+.s-v5 #join-receipt{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;font:14px/1.6 var(--sans);background:#fffaf0;border:1px solid var(--line);padding:16px}
+.s-v5 .offer .end{font:italic 25px/1.42 var(--serif)}
+@container(max-width:750px){.s-v5 .offer .end{font-size:23px}}
+.s-v5 .section{max-width:845px;padding:64px 58px 60px}
+.s-v5 .d-section .intro{max-width:none}
+.s-v5 .d-section .intro p:not(.brand){margin-inline:0}
+@container(max-width:740px){.s-v5 .section{padding:42px 24px 36px}}
+@media(max-width:420px){.s-v5 .section{padding-inline:19px}}
+.s-v5 #join-preview legend{font:600 15px/1.5 var(--sans);color:var(--muted);margin-bottom:4px}
+.s-v5 #join-preview fieldset label{display:flex;align-items:center;gap:12px;min-height:44px;padding:0;font:17px/1.5 var(--sans)}
+.s-v5 #join-preview input[type=radio],.s-v5 #join-preview input[type=checkbox]{width:20px;height:20px;margin:0;flex:none}
+.s-v5 #join-preview .place-fields>label:not(.join-consent){display:block;padding:0;margin:20px 0 6px;font:600 15px/1.45 var(--sans);color:var(--ink)}
+.s-v5 #join-preview .place-fields>label:first-child{margin-top:0}
+.s-v5 .place-fields input:not([type=checkbox]),.s-v5 .place-fields textarea{max-width:420px;min-height:48px}
+.s-v5 .place-fields input:focus-visible,.s-v5 .place-fields textarea:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-color:var(--red)}
+.s-v5 #join-preview .join-consent{display:block!important;position:relative;margin:22px 0 0;padding:2px 0 2px 32px;font:15px/1.55 var(--sans);max-width:56ch}
+.s-v5 .join-consent input{position:absolute;left:0;top:3px}
+.s-v5 .place-fields .note{margin-top:8px}
+.s-v5 .send-preview{min-height:48px;margin-top:16px}
+.s-v5 #join-status:not(:empty){margin-top:16px;padding-left:12px;border-left:2px solid var(--red);color:var(--ink);font-weight:600}
+.toolbar button{min-height:44px}
+.preview-index a{display:inline-flex;align-items:center;min-height:44px;padding:0 2px}
+.s-v5 .practice-contact a,.s-v5 .join-consent a{padding-block:13px}
+.s-v5 .practice-contact a:focus-visible,.s-v5 .join-consent a:focus-visible{outline-offset:-8px}
+.s-v5 .brush-cta .cta-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.s-v5 .brush-cta .cta-text{font:italic 33px Georgia,'Times New Roman',serif;fill:#fff;letter-spacing:.06em}
+.s-v5 #join-preview .join-thanks{margin:18px 0 0;padding:16px 18px;border-left:3px solid #b8402e;background:rgba(255,255,255,.55);font:italic 18px/1.55 Georgia,serif;color:#292824}
+.s-v5 #join-preview .join-thanks p{margin:0 0 6px}
+.s-v5 #join-preview .join-thanks .sign{margin:10px 0 0;font-style:normal;font-size:15px;letter-spacing:.04em}
+.s-v5 .principles .lead-note{font:17px/1.6 var(--sans);color:var(--muted);margin:-8px 0 8px}
+.s-v5 .principles .stages{margin:30px 0 34px}
+.s-v5 .stage .pinyin{font:italic 15px/1.5 var(--serif);color:var(--red);margin-top:8px;letter-spacing:.02em}
+.s-v5 .ora,.s-v5 .faq{max-width:845px;margin:0 auto;padding:56px 58px 20px}
+.s-v5 .ora .intro,.s-v5 .faq .intro{font:17px/1.65 var(--sans);color:var(--muted);max-width:60ch}
+.s-v5 .ora .stages{margin:34px 0 10px}
+.s-v5 .faq-list{margin:28px 0 0;border-top:1px solid var(--line)}
+.s-v5 .faq-list details{border-bottom:1px solid var(--line)}
+.s-v5 .faq-list summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:48px;padding:12px 0;font:italic 21px/1.35 var(--serif);color:var(--ink)}
+.s-v5 .faq-list summary::-webkit-details-marker{display:none}
+.s-v5 .faq-list summary::after{content:"+";font:300 26px/1 var(--sans);color:var(--red);transition:transform .3s ease}
+.s-v5 .faq-list details[open] summary::after{transform:rotate(45deg)}
+.s-v5 .faq-list details p{font:17px/1.7 var(--sans);margin:0 0 18px;max-width:62ch}
+.s-v5 .faq-list a{color:inherit}
+@media (max-width:700px){.s-v5 .ora,.s-v5 .faq{padding:44px 22px 12px}
+.s-v5 .faq-list summary{font-size:19px}}
+@media (prefers-reduced-motion:reduce){.s-v5 .faq-list summary::after{transition:none}}
+.s-hero *{box-sizing:border-box}
+.s-hero{--paper:#F7F3EA;--ink:#292824;--red:#BA2A16;--muted:#706B61;--line:#dcd6c9}
+.s-hero{scroll-behavior:smooth}
+.s-hero{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,Arial,sans-serif}
+.s-hero button,.s-hero a{font:inherit}
+.s-hero a{color:inherit;text-decoration:none}
+.s-hero a:focus-visible,.s-hero button:focus-visible,.s-hero summary:focus-visible{outline:2px solid var(--red);outline-offset:5px}
+.s-hero button{cursor:pointer}
+.s-hero .tools{background:#fff;border-bottom:1px solid #ddd7cc;color:#3e3a34;padding:12px clamp(16px,4cqw,70px);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px}
+.s-hero .tools strong{font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.s-hero .choices,.s-hero .papers{display:flex;gap:5px;flex-wrap:wrap}
+.s-hero .tools button{background:transparent;color:inherit;border:1px solid #d5d0c8;padding:6px 11px;border-radius:4px;line-height:1.3}
+.s-hero .tools button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.s-hero .tools .papers button{display:flex;align-items:center;gap:6px}
+.s-hero .swatch{width:12px;height:12px;border:1px solid #c8c0b5;border-radius:50%;display:inline-block}
+.s-hero .wrap{max-width:1260px;margin:auto;padding:0 40px}
+.s-hero header{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:27px 0 21px;border-bottom:1px solid var(--line)}
+.s-hero .brand{display:flex;align-items:center;gap:13px;font:21px/1.3 Georgia,'Noto Serif',serif}
+.s-hero .brand img{width:43px;height:43px;object-fit:contain;mix-blend-mode:multiply}
+.s-hero .brand small{display:block;font:10px/1.5 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.s-hero nav{display:flex;gap:27px;font-size:14px;align-items:center}
+.s-hero nav a:hover,.s-hero .quiet:hover{color:var(--red)}
+.s-hero .back{color:var(--muted);font-size:12px}
+.s-hero .hero{display:grid;grid-template-columns:1.13fr .87fr;align-items:center;min-height:575px;position:relative;padding:46px 0 36px;gap:30px}
+.s-hero .copy{position:relative;z-index:1}
+.s-hero .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.17em;color:var(--muted);margin:0 0 20px}
+.s-hero .hero h1{font:normal clamp(40px,5.25cqw,77px)/1.07 Georgia,'Noto Serif',serif;letter-spacing:-.043em;margin:0 0 23px;max-width:750px;text-wrap:balance}
+.s-hero .lead{font-size:18px;max-width:460px;margin:0 0 30px;color:#514e46;line-height:1.7}
+.s-hero .actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.s-hero .primary{display:inline-flex;align-items:center;gap:22px;background:var(--red);color:white;padding:13px 22px;border-radius:2px;font-size:16px;font-weight:600;min-height:48px}
+.s-hero .primary:hover{background:#9e2312}
+.s-hero .quiet{font-size:14px;border-bottom:1px solid #a9a197;padding-bottom:2px}
+.s-hero .art{height:495px;position:relative;display:grid;place-items:center;isolation:isolate}
+.s-hero .art img{height:100%;width:100%;object-fit:contain;position:relative;z-index:1}
+.s-hero .art .disc{position:absolute;width:270px;height:270px;border:1px solid #e3daca;border-radius:100%;z-index:0;top:10%;left:13%;background:#e8dfce44}
+.s-hero .facts{display:grid;grid-template-columns:1fr 1.55fr 1.12fr .75fr;gap:22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0}
+.s-hero .fact{min-width:0}
+.s-hero .fact small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.13em;margin-bottom:5px}
+.s-hero .fact b{font-size:15px;font-weight:600;display:block}
+.s-hero .fact span{font-size:13px;color:var(--muted);display:block}
+.s-hero .peek{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:39px 0 26px}
+.s-hero .peek h2{font:normal 32px Georgia,'Noto Serif',serif;margin:0}
+.s-hero .peek p{color:var(--muted);margin:0;font-size:15px}
+.s-hero .note{font-size:12px;color:var(--muted);margin:0 0 22px}
+.s-hero details{margin-top:24px;font-size:14px;color:var(--muted)}
+.s-hero summary{cursor:pointer;width:max-content;text-decoration:underline;text-underline-offset:4px}
+.s-hero .bio{max-width:440px;margin:8px 0 0}
+.s-hero .b .hero{grid-template-columns:.94fr 1.06fr;gap:70px}
+.s-hero .b .art{grid-column:1;grid-row:1;height:515px}
+.s-hero .b .copy{grid-column:2;grid-row:1}
+.s-hero .b .art .disc{display:none}
+.s-hero .b .hero h1{font-size:clamp(39px,4.7cqw,68px)}
+.s-hero .c .hero{grid-template-columns:1fr .86fr;gap:10px;min-height:575px;padding-top:54px}
+.s-hero .c .copy{align-self:center;padding-left:9%}
+.s-hero .c .hero h1{font-size:clamp(40px,5.7cqw,82px);font-style:italic;max-width:650px}
+.s-hero .c .art{height:510px;align-self:end}
+.s-hero .c .art .disc{background:none;left:20%;width:290px;height:290px;border-color:#e4d9c8}
+.s-hero .c header{justify-content:space-between}
+.s-hero .c .brand{font-size:18px;letter-spacing:.035em}
+.s-hero .c .facts{grid-template-columns:1fr 1.5fr 1.1fr .7fr}
+.s-hero .c .eyebrow{margin-bottom:26px}
+.s-hero .c .lead{max-width:370px}
+.s-hero .c .peek{padding-top:46px}
+@container(max-width:850px){.s-hero .wrap{padding:0 24px}
+.s-hero header{gap:15px;padding:18px 0}
+.s-hero nav{gap:15px;font-size:12px}
+.s-hero .back{display:none}
+.s-hero .hero,.s-hero .b .hero,.s-hero .c .hero{gap:20px;min-height:0;padding:40px 0}
+.s-hero .art,.s-hero .b .art,.s-hero .c .art{height:350px}
+.s-hero .c .copy{padding-left:0}
+.s-hero .facts,.s-hero .c .facts{grid-template-columns:1fr 1fr}
+.s-hero .actions{gap:14px}
+.s-hero .lead{font-size:16px}
+.s-hero .art .disc,.s-hero .c .art .disc{width:190px;height:190px}}
+@container(max-width:570px){.s-hero .wrap{padding:0 22px}
+.s-hero .tools{padding:10px 12px;gap:8px}
+.s-hero .tools strong{width:100%}
+.s-hero .tools button{font-size:11px;padding:6px 8px}
+.s-hero header{display:block}
+.s-hero .brand{font-size:19px}
+.s-hero .brand img{width:37px;height:37px}
+.s-hero nav{margin-top:17px;gap:20px;flex-wrap:wrap;font-size:12px}
+.s-hero nav .back{display:inline;font-size:11px}
+.s-hero .hero,.s-hero .b .hero,.s-hero .c .hero{display:flex;flex-direction:column;align-items:stretch;gap:9px;padding:32px 0 20px}
+.s-hero .hero h1,.s-hero .b .hero h1,.s-hero .c .hero h1{font-size:44px;margin-bottom:16px;max-width:340px}
+.s-hero .c .hero h1{font-size:48px}
+.s-hero .eyebrow,.s-hero .c .eyebrow{font-size:10px;margin-bottom:14px}
+.s-hero .lead{font-size:15px;margin-bottom:21px}
+.s-hero .actions{gap:14px}
+.s-hero .quiet{font-size:12px}
+.s-hero .primary{font-size:14px;padding:12px 16px}
+.s-hero .art,.s-hero .b .art,.s-hero .c .art{height:270px;width:100%;align-self:center;margin-top:12px}
+.s-hero .b .art{order:-1;height:235px;margin:0}
+.s-hero .b .hero{padding-top:20px}
+.s-hero .c .art{height:290px}
+.s-hero .art .disc,.s-hero .c .art .disc{width:150px;height:150px;left:25%}
+.s-hero .facts,.s-hero .c .facts{gap:18px 12px;padding:20px 0;grid-template-columns:1fr 1.3fr}
+.s-hero .fact b{font-size:13px}
+.s-hero .fact span{font-size:12px}
+.s-hero .fact small{font-size:9px}
+.s-hero .peek{display:block;padding:28px 0 20px}
+.s-hero .peek h2{font-size:28px}
+.s-hero .peek p{font-size:13px;margin-top:8px}
+.s-hero details{margin-top:16px}
+.s-hero .note{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.s-hero{scroll-behavior:auto}}
+.s-hero .tools,.s-hero .peek,.s-hero .note{display:none!important}
+.s-hero .hero-art img,.s-hero .visual img,.s-hero .hero img{mix-blend-mode:multiply}
+.s-hero .cta,.s-hero .primary{border-radius:0!important}
+.s-hero{background:#F7F3EA!important}
+.s-hero .art img{mix-blend-mode:multiply}
+.s-hero .art .disc{display:none}
+.s-hero .hero-brush{position:relative;display:grid;place-items:center;width:185px;min-height:62px;padding:0;background:none!important;border:none;color:white;text-decoration:none}
+.s-hero .hero-brush svg{position:absolute;inset:0;width:100%;height:100%}
+.s-hero .hero-brush span{position:relative;font:italic 25px/1 Georgia,serif}
+.s-hero .hero-brush:hover svg{filter:brightness(.91)}
+.s-hero .facts{border-bottom:0}
+.s-hero .hero .lead{font-family:Georgia,serif;font-style:italic}
+.s-kapu *{box-sizing:border-box}
+.s-kapu{margin:0;color:#292824;background:#F7F3EA;font-family:Georgia,'Times New Roman',serif}
+.s-kapu button{font:inherit;color:inherit}
+.s-kapu .blokk-main{max-width:1536px;margin:auto;padding:20px 4.8% 44px;position:relative;overflow:hidden}
+.s-kapu .work{font:12px system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;background:#fff9;padding:12px 4.8%;display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #dcd5c9}
+.s-kapu .work-actions{display:flex;gap:14px}
+.s-kapu .work button{border:0;background:none;text-decoration:underline;cursor:pointer;text-transform:none;letter-spacing:0;font:inherit}
+.s-kapu .heading{position:relative;text-align:center;padding:0 12% 4px;isolation:isolate}
+.s-kapu .branch{position:absolute;z-index:-1;top:-20px;left:-6%;width:29%;pointer-events:none}
+.s-kapu .seal{position:absolute;right:-2%;top:0;width:4.7%;pointer-events:none}
+.s-kapu .brand{font-size:clamp(12px,1.65cqw,24px);letter-spacing:.31em;text-transform:uppercase;margin:0 0 6px}
+.s-kapu .heading h2.h1{font-size:clamp(40px,6.4cqw,86px);font-weight:500;line-height:1.04;font-style:italic;letter-spacing:-.045em;margin:4px 0 3px}
+.s-kapu .heading p:last-child{font-size:clamp(17px,2.4cqw,33px);font-style:italic;margin:6px 0 0}
+.s-kapu .gates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 4.3%;max-width:1320px;margin:0 auto}
+.s-kapu .gate{cursor:pointer;min-width:0;padding:0 4px 6px;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;text-align:center;transition:opacity .28s ease,transform .28s ease}
+.s-kapu .gate .art{display:block;width:100%;height:auto;aspect-ratio:1.58;object-fit:contain;mix-blend-mode:normal}
+.s-kapu .gate-name{font-size:clamp(24px,3.3cqw,49px);font-style:italic;font-weight:600;line-height:1.05;display:block;margin-top:-3px}
+.s-kapu .intent{font-style:italic;font-size:clamp(14px,1.85cqw,27px);line-height:1.2}
+.s-kapu .brush{display:block;width:25%;height:10px;margin:8px 0;background-image:url("/images/tai-chi/tus/c6934501e6c91e12.webp");background-size:100% 100%;mix-blend-mode:normal;transition:width .25s}
+.s-kapu .gates.selected .gate:not([aria-pressed=true]){opacity:.57}
+.s-kapu .gate[aria-pressed=true] .brush{width:53%;height:10px}
+.s-kapu .gate[aria-pressed=true] .gate-name{color:#A72C18}
+.s-kapu .gate:hover,.s-kapu .gate:focus-visible{opacity:1!important;transform:translateY(-2px)}
+.s-kapu .gate:focus-visible,.s-kapu .close:focus-visible{outline:2px solid #BA2A16;outline-offset:4px}
+.s-kapu .hint{text-align:center;font:14px system-ui,sans-serif;color:#716b60;margin:16px 0 0}
+.s-kapu .detail{max-width:1080px;margin:30px auto 0;border-top:1px solid #d7cebe;padding:26px 0 8px;display:grid;grid-template-columns:35% 1fr;gap:30px;align-items:center;position:relative}
+.s-kapu .detail[hidden]{display:none}
+.s-kapu .detail img{width:100%;mix-blend-mode:normal}
+.s-kapu .detail h2{font-size:clamp(31px,4cqw,55px);font-style:italic;font-weight:500;margin:0 0 6px}
+.s-kapu .detail h3{font-size:clamp(19px,2.1cqw,27px);font-weight:400;font-style:italic;margin:0 0 16px}
+.s-kapu .detail p{font-size:clamp(16px,1.55cqw,20px);line-height:1.55;max-width:64ch;margin:0 0 12px}
+.s-kapu .detail .practice{font-style:italic;color:#575146}
+.s-kapu .detail .label{font:11px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#796e5f}
+.s-kapu .close{position:absolute;right:0;top:15px;cursor:pointer;border:none;background:transparent;font:14px system-ui,sans-serif;text-decoration:underline}
+.s-kapu .detail-body{padding-right:10px}
+.s-kapu .accent{color:#BA2A16}
+@container(max-width:700px){.s-kapu .blokk-main{padding:18px 4% 28px}
+.s-kapu .heading{padding:10px 0 14px}
+.s-kapu .branch{opacity:.35;width:28%;left:-8%;top:-19px}
+.s-kapu .seal{width:6%;right:0;top:0}
+.s-kapu .brand{font-size:10px;letter-spacing:.24em}
+.s-kapu .heading h2.h1{font-size:40px}
+.s-kapu .heading p:last-child{font-size:19px}
+.s-kapu .gates{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 8px}
+.s-kapu .gate-name{font-size:clamp(19px,5.4cqw,31px)}
+.s-kapu .intent{font-size:14px;max-width:18ch}
+.s-kapu .brush{height:6px;margin:6px 0}
+.s-kapu .gate[aria-pressed=true] .brush{height:6px}
+.s-kapu .detail{display:block;margin-top:24px;padding-top:36px}
+.s-kapu .detail img{width:44%;max-width:220px;float:right;margin:4px 0 8px 12px}
+.s-kapu .detail h2{font-size:31px}
+.s-kapu .detail h3{font-size:21px}
+.s-kapu .detail p{font-size:17px}
+.s-kapu .detail::after{content:'';display:block;clear:both}
+.s-kapu .work{font-size:10px;letter-spacing:.05em}
+.s-kapu .hint{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.s-kapu *{transition:none!important;scroll-behavior:auto!important}}
+@keyframes arrive{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.s-kapu .detail.arrive .detail-body,.s-kapu .detail.arrive #detail-art{animation:arrive 320ms ease-out both}
+.s-kapu .detail .label:first-child{font-size:12px;letter-spacing:.08em;color:#A72C18;margin-bottom:8px}
+.s-kapu .detail h2{margin-bottom:14px}
+.s-kapu .detail .label:last-child{margin-top:16px}
+@media(prefers-reduced-motion:reduce){.s-kapu .detail.arrive .detail-body,.s-kapu .detail.arrive #detail-art{animation:none}}
+.s-kapu .gates.selected .gate:not([aria-pressed=true]){opacity:1}
+.s-kapu .gate .art{transition:opacity 460ms ease, filter 460ms ease}
+.s-kapu .gates.selected .gate:not([aria-pressed=true]) .art{opacity:.23;filter:saturate(.6)}
+.s-kapu .gates.selected .gate:not([aria-pressed=true]) .gate-name{color:#766e63}
+.s-kapu .gates.selected .gate:not([aria-pressed=true]) .intent{color:#766e63}
+.s-kapu .gate .brush{transition:width 460ms cubic-bezier(.22,.7,.25,1),opacity 460ms ease,transform 460ms ease;transform-origin:center}
+.s-kapu .gates.selected .gate:not([aria-pressed=true]) .brush{opacity:.20;transform:scaleY(.75)}
+.s-kapu .gate[aria-pressed=true] .brush{width:63%;opacity:1;transform:scaleY(1.3)}
+.s-kapu .gate:hover,.s-kapu .gate:focus-visible{transform:none;opacity:1!important}
+.s-kapu .gates.selected .gate:not([aria-pressed=true]):hover .art{opacity:.43}
+.s-kapu .detail{gap:clamp(22px,4cqw,60px);padding-top:36px;margin-top:34px;align-items:start;min-height:300px}
+.s-kapu .detail #detail-art{align-self:center}
+.s-kapu .detail .detail-body{padding-right:clamp(5px,3cqw,40px)}
+.s-kapu .detail .label:first-child{margin:0 0 10px;color:#A72C18;letter-spacing:.13em;font-weight:600}
+.s-kapu .detail h2{margin:0 0 18px;font-size:clamp(32px,4cqw,54px);line-height:1.04}
+.s-kapu .detail .answer-copy{max-width:60ch}
+.s-kapu .detail .answer-copy p{font-size:clamp(17px,1.55cqw,21px);line-height:1.58;margin:0 0 15px}
+.s-kapu .detail .answer-copy .answer-lead{font-size:clamp(20px,1.9cqw,25px);line-height:1.38;font-style:italic;margin-bottom:16px}
+.s-kapu .detail .answer-copy .answer-end{margin-bottom:0}
+@keyframes ink-arrive{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:translateY(0)}}
+.s-kapu .detail.arrive .detail-body{animation:none}
+.s-kapu .detail.arrive #detail-art{animation:ink-arrive 650ms cubic-bezier(.22,.7,.25,1) both}
+.s-kapu .detail.arrive .label:first-child{animation:ink-arrive 520ms cubic-bezier(.22,.7,.25,1) 90ms both}
+.s-kapu .detail.arrive h2{animation:ink-arrive 520ms cubic-bezier(.22,.7,.25,1) 160ms both}
+.s-kapu .detail.arrive .answer-copy p{animation:ink-arrive 600ms cubic-bezier(.22,.7,.25,1) calc(240ms + var(--step)*145ms) both}
+@container(max-width:700px){.s-kapu .detail{min-height:0;padding-top:38px;gap:12px}
+.s-kapu .detail img{float:none;display:block;width:45%;margin:0 auto 12px}
+.s-kapu .detail .detail-body{padding-right:0}
+.s-kapu .detail .answer-copy p{font-size:17px;line-height:1.6}
+.s-kapu .detail .answer-copy .answer-lead{font-size:20px}
+.s-kapu .detail h2{font-size:36px}}
+@media(prefers-reduced-motion:reduce){.s-kapu .detail.arrive #detail-art,.s-kapu .detail.arrive .label:first-child,.s-kapu .detail.arrive h2,.s-kapu .detail.arrive .answer-copy p{animation:none!important}
+.s-kapu .gate .art,.s-kapu .gate .brush{transition:none!important}}
+.s-kincs{--paper:#F7F3EA;--ink:#292824;--red:#BA2A16}
+.s-kincs *{box-sizing:border-box}
+.s-kincs{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.s-kincs .demo{padding:12px 24px;border-bottom:1px solid #e6e1d7;background:#fff;color:#5a574e;font:11px/1.5 system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;display:flex;justify-content:space-between;gap:12px}
+.s-kincs .section{max-width:1450px;margin:auto;padding:62px 5% 28px}
+.s-kincs .brand{font-size:13px;letter-spacing:.29em;text-align:center;margin:0 0 17px}
+.s-kincs h2.h1{text-align:center;font-size:clamp(42px,5.3cqw,78px);font-weight:400;font-style:italic;line-height:1.04;margin:0}
+.s-kincs .intro{font-size:clamp(17px,1.8cqw,23px);text-align:center;line-height:1.5;font-style:italic;margin:16px auto 42px;max-width:780px}
+.s-kincs .treasures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3cqw,48px);align-items:start}
+.s-kincs .treasure{text-align:center;min-width:0;outline:none;padding-bottom:14px}
+.s-kincs .art{width:100%;aspect-ratio:1.47;display:flex;align-items:center;justify-content:center;opacity:.56;transition:opacity .55s ease,filter .55s ease;filter:saturate(.6);isolation:isolate;mix-blend-mode:multiply;position:relative}
+.s-kincs .art::before{content:'';position:absolute;left:50%;top:50%;width:74%;height:74%;transform:translate(-50%,-52%) rotate(-7deg) scaleX(.96);border-radius:50%;border:1.35px solid rgba(91,84,73,.18);box-shadow:0 0 0 8px rgba(247,243,234,.28) inset;pointer-events:none}
+.s-kincs .art::after{content:'';position:absolute;left:50%;top:50%;width:72%;height:72%;transform:translate(-48%,-49%) rotate(8deg) scaleX(1.02);border-radius:50%;border:1px solid rgba(91,84,73,.09);pointer-events:none}
+.s-kincs .art img{width:100%;height:100%;object-fit:contain;display:block;-webkit-mask-image:radial-gradient(ellipse at center,#000 58%,rgba(0,0,0,.95) 74%,transparent 100%);mask-image:radial-gradient(ellipse at center,#000 58%,rgba(0,0,0,.95) 74%,transparent 100%)}
+.s-kincs .han{font-family:'Noto Serif CJK TC','Noto Sans CJK TC',serif;font-size:clamp(37px,4cqw,58px);line-height:1.1;margin:20px auto 0;color:#575249;transition:color .45s}
+.s-kincs h2{font-size:clamp(32px,3.8cqw,51px);font-style:italic;font-weight:400;margin:1px 0 0;line-height:1.15}
+.s-kincs .brush{display:block;width:45%;height:14px;margin:12px auto 15px;color:var(--red);opacity:.43;transform:scaleY(.65);transition:opacity .45s,transform .45s,width .45s}
+.s-kincs .treasure h3{font-weight:400;font-size:clamp(22px,2.1cqw,30px);margin:0 0 8px;line-height:1.25}
+.s-kincs .treasure p{font-size:clamp(16px,1.6cqw,22px);font-style:italic;line-height:1.48;margin:0}
+.s-kincs .treasure:focus-visible{outline:2px solid #BA2A16;outline-offset:8px;border-radius:4px}
+.s-kincs .treasure:focus-visible .art,.s-kincs .treasure.touch-active .art{opacity:1;filter:saturate(1)}
+.s-kincs .treasure:focus-visible .han,.s-kincs .treasure.touch-active .han{color:var(--red)}
+.s-kincs .treasure:focus-visible .brush,.s-kincs .treasure.touch-active .brush{opacity:1;transform:scaleY(1.05);width:64%}
+@media(hover:hover){.s-kincs .treasure:hover .art{opacity:1;filter:saturate(1)}
+.s-kincs .treasure:hover .han{color:var(--red)}
+.s-kincs .treasure:hover .brush{opacity:1;transform:scaleY(1.05);width:64%}}
+.s-kincs .transition{display:block;width:100%;height:clamp(38px,5cqw,70px);margin:35px auto 0;color:#49453D;opacity:.64}
+.s-kincs .next{text-align:center;color:#716b60;font-style:italic;font-size:14px;margin:10px 0 16px}
+.s-kincs .help{font:12px/1.6 system-ui,sans-serif;text-align:center;color:#767166;margin:18px 0 0}
+@container(max-width:600px){.s-kincs .demo{padding:9px 14px;font-size:9px}
+.s-kincs .section{padding:38px 7% 22px}
+.s-kincs .intro{margin-bottom:26px}
+.s-kincs .treasures{grid-template-columns:1fr;gap:34px}
+.s-kincs .art{max-width:380px;margin:auto}
+.s-kincs .treasure{padding-bottom:0}
+.s-kincs .han{margin-top:8px}
+.s-kincs .brush{max-width:150px}
+.s-kincs .treasure.touch-active .brush{max-width:200px}
+.s-kincs .transition{margin-top:28px}
+.s-kincs .help{margin-top:22px}}
+@media(prefers-reduced-motion:reduce){.s-kincs *,.s-kincs *::before,.s-kincs *::after{transition:none!important}}
+.s-kincs .treasure:nth-child(1) .art img{object-position:8% center}
+.s-kincs .treasure:nth-child(3) .art img{object-position:94% center}
+.s-kincs .treasure{cursor:pointer;outline:none}
+.s-kincs .art{aspect-ratio:1;max-width:390px;margin:0 auto;opacity:.5;position:relative;mix-blend-mode:normal;isolation:isolate;filter:saturate(.6)}
+.s-kincs .art::before{width:93%;height:93%;border:1px solid rgba(91,84,73,.23);border-radius:49% 51% 50% 50% / 51% 48% 52% 49%;box-shadow:none;transform:translate(-50%,-50%) rotate(-7deg);z-index:2}
+.s-kincs .art::after{display:none}
+.s-kincs .art img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;mask-image:radial-gradient(circle closest-side,#000 58%,rgba(0,0,0,.96) 74%,rgba(0,0,0,.42) 90%,transparent 100%);-webkit-mask-image:radial-gradient(circle closest-side,#000 58%,rgba(0,0,0,.96) 74%,rgba(0,0,0,.42) 90%,transparent 100%);border-radius:50%}
+.s-kincs .treasure.is-active .art,.s-kincs .treasure:hover .art,.s-kincs .treasure:focus-visible .art{opacity:1;filter:saturate(1)}
+.s-kincs .treasure.is-active .han,.s-kincs .treasure:hover .han,.s-kincs .treasure:focus-visible .han{color:var(--red)}
+.s-kincs .treasure.is-active .brush,.s-kincs .treasure:hover .brush,.s-kincs .treasure:focus-visible .brush{opacity:1;transform:scaleY(1.05);width:64%}
+.s-kincs .treasure:focus-visible{outline:none}
+.s-kincs .treasure:focus-visible .art::before{border-color:var(--red);border-width:2px}
+@media(hover:hover){.s-kincs .treasures:has(.treasure:hover) .treasure.is-active:not(:hover) .art{opacity:.5;filter:saturate(.6)}
+.s-kincs .treasures:has(.treasure:hover) .treasure.is-active:not(:hover) .han{color:#575249}
+.s-kincs .treasures:has(.treasure:hover) .treasure.is-active:not(:hover) .brush{opacity:.43;transform:scaleY(.65);width:45%}}
+@container(max-width:600px){.s-kincs .art{max-width:320px}}
+@media(prefers-reduced-motion:reduce){.s-kincs *,.s-kincs *::before,.s-kincs *::after{transition:none!important}}
+.s-kincs .blokk-main{padding-bottom:12px}
+
+/* teljes oldal */
+.s-hero{background:#F7F3EA}
+/* A hero-próbában a figura kilógott a saját dobozából, és rácsúszott az
+   óraadatokra; most a doboz határain belül marad, arányosan. */
+.s-hero .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(ellipse 50% 50% at center,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at center,#000 72%,transparent 100%)}
+.s-hero details .bio{max-width:520px;margin:12px 0 0;font-size:16px;line-height:1.62;color:#292824}
+.s-hero details .bio-facts{max-width:520px;margin:18px 0 0;padding:14px 0 0;border-top:1px solid rgba(41,40,36,.18);list-style:none;font-size:14.5px;line-height:1.55;color:#4a4842}
+.s-hero details .bio-facts li{margin:0 0 7px}
+.s-hero details .bio-facts b{font-weight:600;color:#292824}
+/* Kis linkek kattintható felülete legalább 44 px, a betűméret és a sorköz
+   változatlan (QA 2026-12-11). */
+.s-hero header a:not(.brand),.s-hero .quiet,.s-v5 .practice a[href^="tel"]{display:inline-block;padding-block:13px;margin-block:-13px;position:relative}
+.s-hero header a:not(.brand)::after,.s-hero .quiet::after,.s-v5 .practice a[href^="tel"]::after{content:"";position:absolute;inset:-2px 0;min-height:44px}
+/* Nagyított szövegnél (pl. 200%) se lógjon ki semmi mobilon (QA 2026-12-11). */
+.preview :is(.hero,.copy,.facts,.fact,.story,.gates,.treasures)>*{min-width:0}
+.preview .copy,.preview .fact,.preview .story{min-width:0}
+.preview :is(h1,h2,h3,.gate-name,.fact b,.fact small,.fact span,.story p,.story small,.eyebrow){overflow-wrap:anywhere}
+.s-hero details summary{cursor:pointer;padding:12px 0;list-style:none;display:inline-flex;align-items:center;gap:12px;text-decoration:none;font:italic 20px/1.2 Georgia,'Times New Roman',serif;color:#292824}
+.s-hero details summary::-webkit-details-marker{display:none}
+.s-hero details summary::before{content:"";width:22px;height:22px;flex:none;border:1px solid #b8402e;border-radius:50%;background:linear-gradient(#b8402e,#b8402e) center/10px 1.5px no-repeat,linear-gradient(#b8402e,#b8402e) center/1.5px 10px no-repeat;transition:transform .35s ease,background-color .35s ease}
+.s-hero details[open] summary::before{transform:rotate(45deg)}
+.s-hero details summary:hover::before{background-color:#b8402e14}
+.s-hero details summary span.u{border-bottom:1px solid transparent;transition:border-color .3s}
+.s-hero details summary:hover{color:#000}
+.s-hero{interpolate-size:allow-keywords}
+.s-hero details::details-content{block-size:0;overflow:hidden;opacity:0;transition:block-size .45s ease,opacity .45s ease,content-visibility .45s allow-discrete}
+.s-hero details[open]::details-content{block-size:auto;opacity:1}
+.s-hero .hero:has(details[open]) .art{align-self:start}
+@media (prefers-reduced-motion:reduce){.s-hero details::details-content,.s-hero details summary::before{transition:none}}
+.s-hero .hero-brush .cta-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.s-hero .hero-brush .cta-text{font:italic 33px Georgia,'Times New Roman',serif;fill:#fff;letter-spacing:.06em}
+.s-kapu,.s-kincs{background:#F7F3EA;color:#292824;font-family:Georgia,'Times New Roman',serif}
+.s-kapu .blokk-main{padding-top:48px}
+.s-v5 .people{padding-top:44px}
+.s-v5.wave-only{background:var(--paper)}
+#nyitas,#kapuk,#kincsek{scroll-margin-top:12px}
+.s-hero .wrap{padding-bottom:8px}
+/* Hat kapu: rámutatásra vagy fókuszra a kapu erősödik, a többi halványul
+   (szerzői kérés, 2026-12-07), ugyanúgy, mint kattintás után. */
+.s-kapu .gates:has(.gate:hover) .gate:not(:hover) .art,
+.s-kapu .gates:has(.gate:focus-visible) .gate:not(:focus-visible) .art{opacity:.23;filter:saturate(.6)}
+.s-kapu .gates:has(.gate:hover) .gate:not(:hover) :is(.gate-name,.intent),
+.s-kapu .gates:has(.gate:focus-visible) .gate:not(:focus-visible) :is(.gate-name,.intent){color:#766e63}
+.s-kapu .gates:has(.gate:hover) .gate:not(:hover) .brush,
+.s-kapu .gates:has(.gate:focus-visible) .gate:not(:focus-visible) .brush{opacity:.2;transform:scaleY(.75);width:25%}
+.s-kapu .gates .gate:is(:hover,:focus-visible) .art{opacity:1;filter:none}
+.s-kapu .gates .gate:is(:hover,:focus-visible) .gate-name{color:#A72C18}
+.s-kapu .gates .gate:is(:hover,:focus-visible) .brush{width:63%;opacity:1;transform:scaleY(1.3)}
+
+
+/* Éles űrlap a tusrajzos oldalon (2026-12-12) */
+[hidden]{display:none!important}
+.s-v5 #join-preview .draft-note{margin:0 0 16px}
+.s-v5 #join-preview .form-intro{font:17px/1.6 var(--sans);margin:-8px 0 14px}
+.s-v5 #join-preview .time-choice{margin:0 0 6px}
+.s-v5 #join-preview form>label:not(.consent){display:block;margin:20px 0 0;padding:0;font:600 15px/1.45 var(--sans);color:var(--ink)}
+.s-v5 #join-preview input:is([type=text],[type=email],[type=tel],[type=date],:not([type])),.s-v5 #join-preview textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;min-height:46px;border:1px solid #b9ae9c;border-radius:3px;background:#fffdf8;font:400 16px/1.4 var(--sans);color:var(--ink)}
+.s-v5 #join-preview :is(input,textarea):focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.s-v5 #join-preview .invalid{border-color:var(--red)!important;box-shadow:0 0 0 1px var(--red)}
+.s-v5 #join-preview .field-help,.s-v5 #join-preview .date-summary{display:block;margin:6px 0 0;font:400 14.5px/1.5 var(--sans);color:var(--muted)}
+.s-v5 #join-preview .date-summary{color:var(--ink);font-weight:600}
+.s-v5 #join-preview .optional-label{font-weight:400;color:var(--muted)}
+.s-v5 #join-preview .consent{display:block;position:relative;margin:22px 0 0;padding:2px 0 2px 32px;font:15px/1.55 var(--sans)}
+.s-v5 #join-preview .consent input{position:absolute;left:0;top:4px}
+.s-v5 #join-preview .form-status{margin:14px 0 0;font:15px/1.55 var(--sans)}
+.s-v5 #join-preview .form-status.error{padding:10px 14px;border-left:3px solid var(--red);background:rgba(167,44,24,.06)}
+.s-v5 .site-footer{max-width:845px;margin:0 auto;padding:30px 58px 46px;border-top:1px solid var(--line);font:14.5px/1.6 var(--sans);color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 22px}
+.s-v5 .site-footer a{color:inherit;display:inline-block;padding-block:12px;margin-block:-12px}
+@media (max-width:700px){.s-v5 .site-footer{padding:26px 22px 40px}}
+</style></head><body><main class="preview" id="preview">
+
+<section class="s-hero" id="nyitas" aria-label="Tengely és tempó"><div class="c"><div class="blokk-main wrap"><header><a class="brand" href="#top"><img src="/images/tai-chi/tus/aca9132e01364269.webp" alt="Tengely és tempó pecsét"><span>Tengely és tempó<small>Tai Chi Flow</small></span></a><nav aria-label="Fő navigáció"><a href="#gyakorlas">Gyakorlás</a><a href="#kapuk">A hat kapu</a><a href="#about" onclick="document.getElementById('about').open=true">Rólam</a><a href="https://sarkadisandor.hu/" class="back">sarkadisandor.hu</a></nav></header><section class="hero" id="top"><div class="copy"><p class="eyebrow">Mozgás · Légzés · Figyelem</p><h1>Találj vissza a saját ritmusodhoz.</h1><p class="lead">Mozgás, légzés, figyelem. A tudatos gyakorlás lehetősége a mindennapokban.</p><div class="actions"><a class="primary hero-brush" href="#gyakorlas"><svg viewBox="0 0 260 74" preserveAspectRatio="none" aria-hidden="true"><path fill="#BA2A16" d="M4 35 Q21 6 65 11 C108 10 154 33 202 20 L255 5 241 17 259 11 247 26 257 23 244 41 Q225 62 191 61 C142 58 89 33 46 46 L7 62 17 49 1 57 9 44 2 45Z"/><g fill="none" stroke="#BA2A16" stroke-width=".85"><path d="M5 31 Q42 0 90 9 T176 24 T255 4"/><path d="M4 63 Q48 41 86 43 T168 61 T247 43"/><path d="M208 20 L259 8 M218 24 L258 15 M210 59 L253 40"/></g><g stroke="#F7F3EA" stroke-width=".55" opacity=".8" fill="none"><path d="M8 52 Q30 37 51 39 M6 57 Q35 42 65 44 M204 23 L253 11 M221 26 L251 18 M204 57 Q232 49 248 40"/></g><path id="hero-jovok-iv" d="M40 36 C85 33 125 44 170 50 S215 47 235 40" fill="none"/><text class="cta-text"><textPath href="#hero-jovok-iv" startOffset="50%" text-anchor="middle">Jövök</textPath></text></svg><span class="cta-label">Jövök</span></a><a class="quiet" href="#kapuk">Ismerd meg a gyakorlást</a></div><details id="about"><summary>Rólam</summary><p class="bio">Sarkadi Sándor vagyok, Tai Chi-oktató, Sápi Ádám tanítványa. Az önismeret vezetett a Tai Chihoz; a zen és a keresztény szemlélődés is formálja a gyakorlásomat. Az óráimon a mozdulat, a légzés és a figyelem összhangján dolgozunk. Abban kísérlek, hogy pontosabban érzékeld a tested, és megtaláld a saját ritmusodat. Amit tanítok, azt magam is gyakorlom.</p><ul class="bio-facts"><li><b>Képesítés:</b> Tai Chi Flow-oktató, II.&nbsp;szint, 200 órás képzés. A vizsgán 20 flow-mozdulat, 20 lépéstechnika és a 48-as hosszú forma.</li><li><b>Szakdolgozat:</b> Tai Chi, mint önismereti út.</li><li><b>Alapelvek, saját fordításban:</b> a fej könnyű és éber, terheletlen; figyelmet használj, erő helyett; megtartott öntudat a mozgásban.</li><li><b>Gyakorlás:</b> minden reggel két óra. Az alapelveket a zarándokutak reggelein is tanítom.</li></ul></details></div><div class="art"><span class="disc" aria-hidden="true"></span><img src="/images/tai-chi/tus/96eadbc97028178f.webp" alt="Sapkás, szemüveges oktató, a Kapd el a madár tollát visszahúzó mozdulatában."></div></section><section id="practice" class="facts" aria-label="Szerdai gyakorlás"><div class="fact"><small>Mikor?</small><b>Szerda 10:30-tól</b><span>Érkezés 10:15-től, hetente</span></div><div class="fact"><small>Hol?</small><b>Kesztyűgyár Közösségi Ház</b><span>Budapest VIII., Mátyás tér 15.</span></div><div class="fact"><small>Hozzájárulás</small><b>Ingyenes</b><span>Önkéntes adománnyal támogathatod a munkámat</span></div><div class="fact"><small>Csatlakozás</small><b>Kezdőknek is</b><span>Bármelyik szerdán</span></div></section></div></div></section>
+<div class="s-v5 wave-only"><div class="transition wave-transition" aria-hidden="true"><svg viewBox="0 0 600 60" preserveAspectRatio="xMidYMid meet"><path d="M3 30 C103 -4 142 -4 216 15 S385 65 455 43 S548 20 597 30 C546 24 506 35 455 46 S291 37 216 18 S103 0 3 30Z" fill="#827B6E" opacity=".66"/><path d="M9 29 C103 -6 145 -1 218 14 S385 62 455 42 S551 19 591 29" fill="none" stroke="#827B6E" stroke-width=".55" opacity=".65"/></svg></div></div>
+<section class="s-kapu" id="kapuk" aria-label="Mi hozott ide?"><div class="blokk-main"><div id="demo"><header class="heading"><img class="branch" alt="" src="/images/tai-chi/tus/ddda27a5cc98db30.webp"><img class="seal" alt="" src="/images/tai-chi/tus/87beb0f4196a35d6.webp"><p class="brand">Tengely és tempó</p><h2 class="h1">Mi hozott ide?</h2><p>Hat kapu. Egy gyakorlási út.</p></header><div class="gates" aria-label="A hat kapu"><button class="gate" type="button" aria-pressed="false" aria-controls="detail" data-index="0"><img class="art" src="/images/tai-chi/tus/bcd6bb4a3d2433de.webp" alt=""><span class="gate-name">Egészség</span><span class="brush" aria-hidden="true"></span><span class="intent">Szeretnék jobban lenni.</span></button><button class="gate" type="button" aria-pressed="false" aria-controls="detail" data-index="1"><img class="art" src="/images/tai-chi/tus/a16d21c87ac0c994.webp" alt=""><span class="gate-name">Energetika</span><span class="brush" aria-hidden="true"></span><span class="intent">Több életerőre vágyom.</span></button><button class="gate" type="button" aria-pressed="false" aria-controls="detail" data-index="2"><img class="art" src="/images/tai-chi/tus/cd2e841c94f1401c.webp" alt=""><span class="gate-name">Mozgás</span><span class="brush" aria-hidden="true"></span><span class="intent">Szabadabban mozognék.</span></button><button class="gate" type="button" aria-pressed="false" aria-controls="detail" data-index="3"><img class="art" src="/images/tai-chi/tus/5a26f17b80900943.webp" alt=""><span class="gate-name">Flow</span><span class="brush" aria-hidden="true"></span><span class="intent">Szeretnék elmerülni a mozgásban.</span></button><button class="gate" type="button" aria-pressed="false" aria-controls="detail" data-index="4"><img class="art" src="/images/tai-chi/tus/408af1f16fcf06f1.webp" alt=""><span class="gate-name">Harcművészet</span><span class="brush" aria-hidden="true"></span><span class="intent">Megismerném a belső erőt.</span></button><button class="gate" type="button" aria-pressed="false" aria-controls="detail" data-index="5"><img class="art" src="/images/tai-chi/tus/eff24341501677fb.webp" alt=""><span class="gate-name">Önismeret</span><span class="brush" aria-hidden="true"></span><span class="intent">Keresem a saját utamat.</span></button></div><p class="hint" id="hint">Válaszd ki azt a kaput, amelyik most megszólít.</p><section id="detail" class="detail" hidden aria-live="polite"><img id="detail-art" alt=""><div class="detail-body"><p class="label">Miért jó neked a Tai Chi?</p><h2 id="detail-title"></h2><div id="detail-copy" class="answer-copy"></div></div><button class="close" type="button">Bezárás ×</button></section></div></div></section>
+<div class="s-v5 wave-only"><div class="transition wave-transition" aria-hidden="true"><svg viewBox="0 0 600 60" preserveAspectRatio="xMidYMid meet"><path d="M3 30 C103 -4 142 -4 216 15 S385 65 455 43 S548 20 597 30 C546 24 506 35 455 46 S291 37 216 18 S103 0 3 30Z" fill="#827B6E" opacity=".66"/><path d="M9 29 C103 -6 145 -1 218 14 S385 62 455 42 S551 19 591 29" fill="none" stroke="#827B6E" stroke-width=".55" opacity=".65"/></svg></div></div>
+<section class="s-kincs" id="kincsek" aria-label="A három kincs"><div class="blokk-main section"><p class="brand">TENGELY ÉS TEMPÓ</p><h2 class="h1">A három kincs</h2><p class="intro">A Tai Chi hagyományában a gyakorlás három egymást tápláló forrásból építkezik.</p><div class="treasures"><article class="treasure" role="button" aria-pressed="false" tabindex="0" aria-label="Jing: Életerő"><div class="art"><img src="/images/tai-chi/tus/4f8c5fe3e602ed61.webp" alt="Öreg, gyökeres fenyő sziklás hegyoldalon." width="1200" height="675"></div><div class="han" lang="zh-Hant">精</div><h2>Jing</h2><svg class="brush" viewBox="0 0 220 21" aria-hidden="true"><path fill="currentColor" d="M3 11 Q16 4 38 6 Q72 0 113 5 Q158 1 199 5 L218 3 202 8 216 9 187 11 205 12 178 14 194 16 145 15 105 18 58 16 27 19 10 16 0 15 7 12Z"/><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6 4 Q62 0 109 3 T213 1" stroke-width=".6"/><path d="M3 19 Q64 14 116 19 T216 13" stroke-width=".65"/><path d="M133 19 Q183 19 218 14 M151 5 L217 5 M12 2 L48 1" stroke-width=".7"/></g><g stroke="#F7F3EA" stroke-width=".65" fill="none" opacity=".8"><path d="M154 8 Q182 6 214 6 M165 11 L211 10 M2 13 L25 11 M178 14 L202 13"/></g></svg><h3>Életerő</h3><p>Gyökerek és belső tartás.</p></article><article class="treasure" role="button" aria-pressed="false" tabindex="0" aria-label="Qi: Áramlás"><div class="art"><img src="/images/tai-chi/tus/07a059ea3ce2d2b1.webp" alt="Kanyargó folyó, csónak és virágzó ág." width="1200" height="800"></div><div class="han" lang="zh-Hant">氣</div><h2>Qi</h2><svg class="brush" viewBox="0 0 220 21" aria-hidden="true"><path fill="currentColor" d="M3 11 Q16 4 38 6 Q72 0 113 5 Q158 1 199 5 L218 3 202 8 216 9 187 11 205 12 178 14 194 16 145 15 105 18 58 16 27 19 10 16 0 15 7 12Z"/><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6 4 Q62 0 109 3 T213 1" stroke-width=".6"/><path d="M3 19 Q64 14 116 19 T216 13" stroke-width=".65"/><path d="M133 19 Q183 19 218 14 M151 5 L217 5 M12 2 L48 1" stroke-width=".7"/></g><g stroke="#F7F3EA" stroke-width=".65" fill="none" opacity=".8"><path d="M154 8 Q182 6 214 6 M165 11 L211 10 M2 13 L25 11 M178 14 L202 13"/></g></svg><h3>Áramlás</h3><p>A mozgás ereje.<br>Mozgás és kapcsolódás.<br>Erőlködés nélküli erő.</p></article><article class="treasure" role="button" aria-pressed="false" tabindex="0" aria-label="Shen: Szellem és figyelem"><div class="art"><img src="/images/tai-chi/tus/38c656952f170bfa.webp" alt="Tusfestett főnix a telihold előtt." width="1200" height="800"></div><div class="han" lang="zh-Hant">神</div><h2>Shen</h2><svg class="brush" viewBox="0 0 220 21" aria-hidden="true"><path fill="currentColor" d="M3 11 Q16 4 38 6 Q72 0 113 5 Q158 1 199 5 L218 3 202 8 216 9 187 11 205 12 178 14 194 16 145 15 105 18 58 16 27 19 10 16 0 15 7 12Z"/><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6 4 Q62 0 109 3 T213 1" stroke-width=".6"/><path d="M3 19 Q64 14 116 19 T216 13" stroke-width=".65"/><path d="M133 19 Q183 19 218 14 M151 5 L217 5 M12 2 L48 1" stroke-width=".7"/></g><g stroke="#F7F3EA" stroke-width=".65" fill="none" opacity=".8"><path d="M154 8 Q182 6 214 6 M165 11 L211 10 M2 13 L25 11 M178 14 L202 13"/></g></svg><h3>Szellem és figyelem</h3><p>Figyelem és tudat.</p></article></div><p class="help">Vidd az egeret a képek fölé, vagy kattints rájuk. Érintőképernyőn koppints.</p></div></section>
+<div class="s-v5 wave-only"><div class="transition wave-transition" aria-hidden="true"><svg viewBox="0 0 600 60" preserveAspectRatio="xMidYMid meet"><path d="M3 30 C103 -4 142 -4 216 15 S385 65 455 43 S548 20 597 30 C546 24 506 35 455 46 S291 37 216 18 S103 0 3 30Z" fill="#827B6E" opacity=".66"/><path d="M9 29 C103 -6 145 -1 218 14 S385 62 455 42 S551 19 591 29" fill="none" stroke="#827B6E" stroke-width=".55" opacity=".65"/></svg></div></div>
+<div class="s-v5"><section class="section d-section" id="hova" aria-labelledby="hova-title"><div class="intro"><p class="brand">TENGELY ÉS TEMPÓ</p><h2 class="h1" id="hova-title">Hová juthatsz el?</h2><div class="lead">Nem biztos, hogy ugyanazért maradsz, amiért megérkeztél.</div><svg aria-hidden="true" class="brush" viewbox="0 0 165 25"><path d="M4 15 C8 11 14 9 23 7 C42 1 61 2 77 5 C99 8 117 8 143 3 L135 6 153 3 143 7 125 10 139 8 117 13 127 12 C105 17 89 15 71 13 C50 10 35 13 21 18 L12 19 15 16 6 19 9 15 2 17Z" fill="currentColor"></path><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M25.1 8.0 Q56.2 -0.8 112.4 3.4 T156.1 0.1" opacity="0.39" stroke-width="0.61"></path><path d="M16.8 8.7 Q45.6 -0.1 91.2 4.1 T126.7 0.8" opacity="0.41" stroke-width="0.46"></path><path d="M6.8 9.3 Q46.0 0.5 92.1 4.7 T127.9 1.4" opacity="0.55" stroke-width="0.33"></path><path d="M2.6 10.0 Q38.8 1.2 77.6 5.4 T107.8 2.1" opacity="0.54" stroke-width="0.53"></path><path d="M14.8 10.7 Q51.9 1.9 103.8 6.1 T144.1 2.8" opacity="0.38" stroke-width="0.39"></path><path d="M21.6 11.3 Q49.0 2.5 97.9 6.8 T136.0 3.4" opacity="0.63" stroke-width="0.51"></path><path d="M26.3 12.0 Q44.4 3.2 88.8 7.4 T123.3 4.1" opacity="0.52" stroke-width="0.55"></path><path d="M16.3 12.7 Q50.4 3.9 100.8 8.1 T140.0 4.8" opacity="0.39" stroke-width="0.37"></path><path d="M13.9 13.4 Q51.6 4.6 103.1 8.8 T143.2 5.5" opacity="0.55" stroke-width="0.48"></path><path d="M18.1 14.0 Q40.7 5.2 81.5 9.4 T113.2 6.1" opacity="0.50" stroke-width="0.31"></path><path d="M22.4 14.7 Q41.0 5.9 82.0 10.1 T114.0 6.8" opacity="0.39" stroke-width="0.29"></path><path d="M3.0 15.4 Q42.6 6.6 85.3 10.8 T118.4 7.5" opacity="0.72" stroke-width="0.47"></path><path d="M10.3 16.0 Q44.5 7.2 89.1 11.4 T123.7 8.1" opacity="0.49" stroke-width="0.36"></path><path d="M21.4 16.7 Q48.1 7.9 96.3 12.1 T133.7 8.8" opacity="0.40" stroke-width="0.35"></path><path d="M21.6 17.4 Q51.3 8.6 102.7 12.8 T142.6 9.5" opacity="0.46" stroke-width="0.58"></path><path d="M15.6 18.1 Q55.6 9.2 111.2 13.5 T154.4 10.2" opacity="0.78" stroke-width="0.48"></path><path d="M6.2 18.7 Q56.7 9.9 113.5 14.1 T157.6 10.8" opacity="0.54" stroke-width="0.26"></path><path d="M2.6 19.4 Q53.4 10.6 106.8 14.8 T148.3 11.5" opacity="0.79" stroke-width="0.52"></path></g><g fill="none" stroke="#F7F3EA" stroke-linecap="round"><path d="M17 15 Q43 6 78 9 T144 5" opacity=".8" stroke-width=".65"></path><path d="M77 12 Q109 15 135 8 M5 16 L24 10 M95 15 Q110 14 124 11" opacity=".72" stroke-width=".8"></path><path d="M29 9 Q45 5 66 7 M118 9 L145 3" opacity=".9" stroke-width=".4"></path></g></svg><p>Lehet, hogy azért kezdesz el gyakorolni, mert szeretnél jobban lenni. Lehet, hogy a mozgás örömét keresed, vagy egyszerűen szeretnél egy kis nyugalmat az életedben.</p><p>A Tai Chi ennél többet is tartogathat számodra.</p></div><div class="stages"><article class="stage"><div class="num">01</div><div class="copy"><h3>Otthonosabban a testedben</h3><p>Megtanulod érzékelni a tested jelzéseit. Felfedezed, hogyan állsz, hogyan mozogsz, és hol tartasz fenn fölösleges feszültséget.</p></div></article><article class="stage"><div class="num">02</div><div class="copy"><h3>Szabadabban a mozgásban</h3><p>A lépések, a fordulatok és a kézmozdulatok lassan összehangolódnak. Megtapasztalhatod, hogy az erőnek nem feltétlenül kell erőlködéssel járnia.</p></div></article><article class="stage"><div class="num">03</div><div class="copy"><h3>Jelen lenni abban, amit teszel</h3><p>A mozgás, a légzés és a figyelem egyre inkább összekapcsolódhat. A gyakorlat mellett azt is tanulod, hogyan legyél jelen benne.</p></div></article><article class="stage"><div class="num">04</div><div class="copy"><h3>A gyakorlástól az életig</h3><p>Amit a mozgásban megtapasztalsz az egyensúlyról, az erőről, az elengedésről és az alkalmazkodásról, azt a hétköznapjaidban is elkezdheted felfedezni.</p></div></article></div><div class="closing">Amit a gyakorlásban megtanulsz, azt magaddal viheted az életbe.</div><svg aria-hidden="true" class="wave" viewbox="0 0 800 36"><path d="M2 19Q90 26 181 15T362 15T542 23T798 12Q670 5 542 26T362 18T181 18T2 19Z" fill="#827b6e" opacity=".56"></path><path d="M12 23Q90 30 183 19T364 19T544 27T788 17" fill="none" opacity=".55" stroke="#827b6e" stroke-width=".5"></path></svg><section class="offer principles" id="alapelvek" aria-labelledby="alapelvek-title"><h2 id="alapelvek-title">Három régi mondat. Minden órán újra.</h2><p class="lead-note">A hagyomány alapelvei, ahogy én tanítom őket.</p><div class="stages"><article class="stage"><div class="num">01</div><div class="copy"><h3>A fej könnyű és éber, terheletlen.</h3><p>A tengely rendezett egyszerűség, merevség nélkül. A test akkor áll a legjobban, amikor magától összeáll.</p><p class="pinyin" lang="zh-Latn">xū líng dǐng jìn</p></div></article><article class="stage"><div class="num">02</div><div class="copy"><h3>Figyelmet használj, erő helyett.</h3><p>A mozdulatot a figyelem vezeti, az izom csak követi. A test annyit dolgozik, amennyi kell: se többet, se kevesebbet.</p><p class="pinyin" lang="zh-Latn">yòng yì bù yòng lì</p></div></article><article class="stage"><div class="num">03</div><div class="copy"><h3>Megtartott öntudat a mozgásban.</h3><p>A külső mozdulat folyik, a belső figyelem nyugodt és jelen van. Nem rohansz, nem teljesítesz: tudod, mit csinálsz.</p><p class="pinyin" lang="zh-Latn">dòng zhōng qiú jìng</p></div></article></div><p class="end">Gyógyulást nem ígérek. Amit tőlem kapsz, az egyharmada annak, amire szükséged van: a többit te teszed hozzá, és a rendszeres gyakorlás végzi el.</p></section></section><div class="transition wave-transition" aria-hidden="true"><svg viewBox="0 0 600 60" preserveAspectRatio="xMidYMid meet"><path d="M3 30 C103 -4 142 -4 216 15 S385 65 455 43 S548 20 597 30 C546 24 506 35 455 46 S291 37 216 18 S103 0 3 30Z" fill="#827B6E" opacity=".66"/><path d="M9 29 C103 -6 145 -1 218 14 S385 62 455 42 S551 19 591 29" fill="none" stroke="#827B6E" stroke-width=".55" opacity=".65"/></svg></div><section class="wrap people" id="formaltak" aria-labelledby="akik-title">
+<header><p class="eyebrow"><span class="seal">中軸節奏</span> &nbsp; Tengely és tempó</p><h2 class="panel-title" id="akik-title">Akik formálták az utamat</h2><p class="deck">Tanítóim, mestereim és szellemi útitársaim</p><p class="intro">Van, akivel évek óta együtt gyakorlok. Van, akivel egy találkozás változtatott meg bennem valamit. Mások egy mozdulattal, egy könyvvel vagy egy kérdéssel alakították, ahogyan ma gyakorlok és tanítok.</p>
+<svg class="brush" viewBox="0 0 106 18" aria-hidden="true"><path fill="currentColor" d="M1 12C24 7 61 5 102 8L96 10C65 8 26 10 2 15Z" opacity=".8"/><path fill="none" stroke="currentColor" stroke-width=".7" d="M8 16c24-7 58-7 97-6"/></svg>
 </header>
-<main id="tartalom">
-<section class="hero hero-taichi" aria-labelledby="hero-title"><div class="hero-content">
-  <p class="eyebrow light">TAI CHI BUDAPESTEN · KEZDŐKNEK IS</p>
-  <h1 id="hero-title">TAI CHI<span>Tengely és tempó</span></h1>
-  <p class="hero-subtitle">Figyelmet használj, erő helyett.<br>Lassú mozdulatok, amelyekben a saját ritmusodat keresheted.</p>
-  <dl class="quick-facts"><div><dt>Mikor?</dt><dd>Szerda 10:30-tól</dd></div><div><dt>Hol?</dt><dd>Kesztyűgyár, Mátyás tér 15.</dd></div><div><dt>Hozzájárulás</dt><dd>Ingyenes, önkéntes adomány</dd></div></dl>
-  <a href="#kapcsolat" class="button button-accent">Jelzem, hogy jövök <span aria-hidden="true">↓</span></a><br><a class="hero-note" href="#ora">Előbb megnézem, milyen egy óra.</a>
-</div></section>
-<section class="offer section" id="ajanlat"><div class="section-heading"><div><p class="eyebrow">AMIT KAPSZ</p><h2>Próbáld ki egyszer.<br>Aztán döntsd el.</h2></div><p>Nem kell elköteleződnöd.<br>Elég, ha egyszer eljössz.</p></div>
-<div class="trial"><div><p class="eyebrow">ELSŐ ALKALOM</p><h3>Gyere el egy szerdai órára</h3><p>Bármelyik szerdán bekapcsolódhatsz. A részvétel ingyenes; önkéntes adománnyal támogathatod a munkámat. Ha utána úgy érzed, ennyi elég volt, az is rendben van: köszönöm, hogy itt voltál, és semmire nem kötelez.</p></div><a class="button" href="#kapcsolat">Jelzem, hogy jövök <span>↗</span></a></div>
-<p class="offer-note">A Kesztyűgyár ingyen adja a termet, ezért a részvétel is ingyenes. Ha szeretnéd, önkéntes adománnyal támogathatod a munkámat. Ha jössz, kérlek, jelezd előre, hogy számíthassak rád, és neked is készüljek.</p></section>
-<section class="taichi-strip section" id="tudnivalok"><div><p class="eyebrow">TUDNIVALÓK</p><h2>Szerdánként,<br>a Kesztyűgyárban.</h2><p>Heti egy csoportos alkalom Budapesten. Kezdőknek is, előzetes tapasztalat nélkül. <strong>Bármelyik szerdán bekapcsolódhatsz.</strong> Az első alkalom előtt írj vagy hívj, hogy tudjak rólad.</p></div><dl class="taichi-facts"><div><dt>Mikor</dt><dd>Szerdánként 10:30-tól, érkezés 10:15-től</dd></div><div><dt>Hol</dt><dd>Kesztyűgyár Közösségi Ház<br>Budapest VIII., Mátyás tér 15.</dd></div><div><dt>Hozzájárulás</dt><dd>Ingyenes, önkéntes adomány</dd></div><div><dt>Hozd magaddal</dt><dd>Kényelmes, réteges ruha, lapos talpú cipő, egy kis víz</dd></div><div><dt>Egyéni óra</dt><dd>Egyeztetés szerint</dd></div></dl><a class="text-link" href="#kapcsolat">Jelzem, hogy jönnék <span>↗</span></a></section>
-<section class="about section" id="tanar"><figure class="portrait"><img src="/images/taichi/sarkadi-sandor-tai-chi-kert-egyseges.webp" alt="Sarkadi Sándor mezítláb, egylábas Tai Chi-mozdulatban, füves kertben" width="1122" height="1402" loading="lazy"></figure><div><p class="eyebrow">A TANÁR</p><h2>Sarkadi Sándor vagyok.</h2><p class="about-lead">Tai Chi-oktató vagyok, <a class="inline-link" href="https://taichiflow.hu/" target="_blank" rel="noopener noreferrer">Sápi Ádám</a> tanítványa. Az önismeret vezetett a Tai Chihoz; a zen és a keresztény szemlélődés is formálja a gyakorlásomat. Az óráimon a mozdulat, a légzés és a figyelem összhangján dolgozunk. Abban kísérlek, hogy pontosabban érzékeld a tested, és megtaláld a saját ritmusodat. Amit tanítok, azt magam is gyakorlom.</p><ul class="bio-facts"><li><b>Képesítés:</b> Tai Chi Flow-oktató, II.&nbsp;szint, 200 órás képzés. A vizsgán 20 flow-mozdulat, 20 lépéstechnika és a 48-as hosszú forma.</li><li><b>Szakdolgozat:</b> Tai Chi, mint önismereti út.</li><li><b>Alapelvek, saját fordításban:</b> a fej könnyű és éber, terheletlen; figyelmet használj, erő helyett; megtartott öntudat a mozgásban.</li><li><b>Gyakorlás:</b> minden reggel két óra. Az alapelveket a zarándokutak reggelein is tanítom.</li></ul><p class="small-note"><a href="/images/taichi/oklevel-tai-chi-flow-oktato-2-szint.webp" target="_blank" rel="noopener">Oklevél: Tai Chi Flow oktató, 2. szint</a></p><a href="/#rolam" class="text-link">Többet rólam <span>↗</span></a></div></section>
-<section class="connect section" id="ismeros"><p class="eyebrow">ISMERŐS?</p><h2>Egész nap ülsz,<br>és a tested szól.</h2><div class="connect-copy"><p class="connect-lead">Hivatalnokként a saját testemen tanultam meg, mennyit árt, ha egész nap csak hordozzuk magunkat. A hozzám visszatérők közül is sokan ezzel küzdenek.</p><p>Lassú, figyelmes mozdulatokat gyakorlunk. A saját tengelyünket és azt a tempót keressük, amelyben ez a tengely megmarad.</p></div></section>
-<section class="intro section" id="ora"><div class="section-heading"><div><p class="eyebrow">AMIT GYAKORLUNK</p><h2>Három régi mondat.<br>Minden órán újra.</h2></div><p>A hagyomány alapelvei,<br>ahogy én tanítom őket.</p></div>
-<div class="doors principles">
-<div class="door"><span class="line-icon" data-icon="sun"></span><span class="door-number">01</span><h3>A fej könnyű és éber, terheletlen.</h3><p>A tengely rendezett egyszerűség, merevség nélkül. A test akkor áll a legjobban, amikor magától összeáll.</p><span class="door-link principle-src">xū líng dǐng jìn</span></div>
-<div class="door"><span class="line-icon" data-icon="leaf"></span><span class="door-number">02</span><h3>Figyelmet használj, erő helyett.</h3><p>A mozdulatot a figyelem vezeti, az izom csak követi. A test annyit dolgozik, amennyi kell: se többet, se kevesebbet.</p><span class="door-link principle-src">yòng yì bù yòng lì</span></div>
-<div class="door"><span class="line-icon" data-icon="path"></span><span class="door-number">03</span><h3>Megtartott öntudat a mozgásban.</h3><p>A külső mozdulat folyik, a belső figyelem nyugodt és jelen van. Nem rohansz, nem teljesítesz: tudod, mit csinálsz.</p><span class="door-link principle-src">dòng zhōng qiú jìng</span></div>
-</div></section>
-<section class="steps section" id="menet"><div class="section-heading"><div><p class="eyebrow">EGY ÓRA MENETE · 90 PERC</p><h2>Mindig a nyitással kezdünk.</h2></div><p>Ugyanaz a kezdet,<br>mindig egy kicsit máshogy.</p></div><ol><li><span>01</span><h3>Nyitás</h3><p>Zárt lábbal állunk, a súly az egyik lábra kerül, a másik kilép csípőszélességű terpeszbe. Belégzésre a karok párhuzamosan emelkednek, kilégzésre süllyednek.</p></li><li><span>02</span><h3>Bemelegítés és alapok</h3><p>Állás, súlyáthelyezés, lépés. Lassan, hogy legyen idő észrevenni, mi történik.</p></li><li><span>03</span><h3>Forma</h3><p>Mozdulatsorok, amelyek egymásba folynak. Új és már ismert formák, a csoport tempójában.</p></li><li><span>04</span><h3>Csendes zárás</h3><p>Állás csendben, néhány lélegzetnyi figyelem, mielőtt visszamész a napodba.</p></li></ol></section>
-<section class="practice-sequence section" id="mozdulatsor" aria-labelledby="sequence-title">
-  <div class="section-heading"><div><p class="eyebrow">GYAKORLÁS KÖZBEN</p><h2 id="sequence-title">Egy mozdulatból<br>a következőbe.</h2></div><p>Hat pillanat a Tai Chi-gyakorlásomból.</p></div>
-  <p class="sequence-help" id="sequence-help"><span class="sequence-mobile-hint">A képsort oldalra lapozhatod. </span>A képeket teljes méretben is megnyithatod.</p>
-  <div class="sequence-window" tabindex="0" role="region" aria-label="Tai Chi-mozdulatsor, hat fotó" aria-describedby="sequence-help">
-  <ol class="sequence-photos">
-    <li><figure><a href="/images/taichi/mozdulatsor/tai-chi-01-teljes.webp" target="_blank" rel="noopener noreferrer" aria-label="1. fotó teljes méretben, új lapon"><img src="/images/taichi/mozdulatsor/tai-chi-01.webp" alt="Sarkadi Sándor enyhe terpeszben, karjait maga elé tartva gyakorol Tai Chit" width="480" height="600" loading="lazy" decoding="async"></a><figcaption><span>01 / 06</span><span>Teljes kép <span aria-hidden="true">↗</span></span></figcaption></figure></li>
-    <li><figure><a href="/images/taichi/mozdulatsor/tai-chi-02-teljes.webp" target="_blank" rel="noopener noreferrer" aria-label="2. fotó teljes méretben, új lapon"><img src="/images/taichi/mozdulatsor/tai-chi-02.webp" alt="Sarkadi Sándor előrenyújtott lábbal, súlyáthelyezés közben" width="480" height="600" loading="lazy" decoding="async"></a><figcaption><span>02 / 06</span><span>Teljes kép <span aria-hidden="true">↗</span></span></figcaption></figure></li>
-    <li><figure><a href="/images/taichi/mozdulatsor/tai-chi-03-teljes.webp" target="_blank" rel="noopener noreferrer" aria-label="3. fotó teljes méretben, új lapon"><img src="/images/taichi/mozdulatsor/tai-chi-03.webp" alt="Sarkadi Sándor mélyebb állásban, két kezét maga előtt tartva" width="480" height="600" loading="lazy" decoding="async"></a><figcaption><span>03 / 06</span><span>Teljes kép <span aria-hidden="true">↗</span></span></figcaption></figure></li>
-    <li><figure><a href="/images/taichi/mozdulatsor/tai-chi-04-teljes.webp" target="_blank" rel="noopener noreferrer" aria-label="4. fotó teljes méretben, új lapon"><img src="/images/taichi/mozdulatsor/tai-chi-04.webp" alt="Sarkadi Sándor előrelépés közben, karjait vállmagasságban tartva" width="480" height="600" loading="lazy" decoding="async"></a><figcaption><span>04 / 06</span><span>Teljes kép <span aria-hidden="true">↗</span></span></figcaption></figure></li>
-    <li><figure><a href="/images/taichi/mozdulatsor/tai-chi-05-teljes.webp" target="_blank" rel="noopener noreferrer" aria-label="5. fotó teljes méretben, új lapon"><img src="/images/taichi/mozdulatsor/tai-chi-05.webp" alt="Sarkadi Sándor széles állásban, mindkét karját előrenyújtva" width="480" height="600" loading="lazy" decoding="async"></a><figcaption><span>05 / 06</span><span>Teljes kép <span aria-hidden="true">↗</span></span></figcaption></figure></li>
-    <li><figure><a href="/images/taichi/mozdulatsor/tai-chi-06-teljes.webp" target="_blank" rel="noopener noreferrer" aria-label="6. fotó teljes méretben, új lapon"><img src="/images/taichi/mozdulatsor/tai-chi-06.webp" alt="Sarkadi Sándor egy lábon állva, felemelt térddel és karokkal" width="480" height="600" loading="lazy" decoding="async"></a><figcaption><span>06 / 06</span><span>Teljes kép <span aria-hidden="true">↗</span></span></figcaption></figure></li>
-  </ol>
-  </div>
-</section>
-<section class="accompany section" id="ut"><div><p class="eyebrow">TANULÁSI ÚT</p><h2>Hol kezdesz,<br>és merre tartasz?</h2><figure class="path-photo"><img src="/images/taichi/sarkadi-sandor-tai-chi-allas.webp" alt="Sarkadi Sándor széles, mély Tai Chi-állásban, kitárt karokkal a kertben" width="1000" height="1250" loading="lazy"></figure></div><div class="accompany-copy"><p>A Tai Chi tanulható. Nem kell hozzá tehetség, csak rendszeresség és türelem.</p><h3>Az első hetekben</h3><p>Alapállás, súlyáthelyezés, a nyitás és a lépés alapjai. Megtanulod észrevenni, hol tartasz fölösleges feszültséget.</p><h3>Az első hónapokban</h3><p>Lépéstechnikák és rövid, folyó mozdulatsorok. A mozdulat egyre kevésbé gondolkodás, egyre inkább figyelem.</p><h3>Hosszabb távon</h3><p>Hosszabb formák, egészen a 48 mozdulatos formáig, amelyet a saját oktatói vizsgámon is bemutattam. Ehhez nincs határidő: mindenki a saját tempójában halad.</p><p class="promise">Gyógyulást nem ígérek. Amit tőlem kapsz, az egyharmada annak, amire szükséged van: a többit te teszed hozzá, és a rendszeres gyakorlás végzi el.</p></div></section>
-<section class="gift section" id="ajandek"><div class="gift-inner"><div><p class="eyebrow">AJÁNDÉK FELIRATKOZÓKNAK</p><h2>Öt perc reggel.</h2><p>A nyitás, ahogy minden órámat kezdem, egy oldalon leírva. Iratkozz fel az írásaimra, és az üdvözlő levélben elküldöm. Kipróbálhatod otthon, még mielőtt eljönnél.</p></div><div class="gift-actions"><a class="button" href="https://belsout.substack.com/subscribe" target="_blank" rel="noopener noreferrer">Feliratkozom <span>↗</span></a><span class="gift-free">Ingyenes. Bármikor leiratkozhatsz.</span></div></div></section>
-<section class="faq section"><div><p class="eyebrow">AMIT TALÁN MÉG MEGKÉRDEZNÉL</p><h2>Jó, hogy<br>felmerül benned.</h2><p>Nem kell kész válaszokkal érkezned.<br>A kérdéseidnek is van helyük.</p><span class="large-leaf" data-icon="leaf" aria-hidden="true"></span></div><div class="faq-list">
-<details><summary>Kell hozzá előzetes tapasztalat?</summary><p>Nem. A Tai Chi lassú, és mindenki a saját tempójában tanul. Az alapokkal kezdünk, és mindenki a saját tempójában halad.</p></details>
-<details><summary>Nem vagyok már fiatal. Nem késő elkezdeni?</summary><p>Nem késő. A Tai Chi lassú, a saját tartományodban mozogsz, és senki nem versenyez senkivel. A csoportban a saját tempód a mérce.</p></details><details open><summary>Bírni fogom?</summary><p>A mozdulatok lassúak, és nem kell hozzá erő. Ha egy mozdulat nem esik jól, ne erőltesd: kisebb ívvel is ugyanaz a gyakorlat. Ha egészségügyi panaszod van, a gyakorlás előtt kérdezd meg az orvosodat, és szólj nekem is, hogy figyelni tudjak rá.</p></details>
-<details><summary>Mennyibe kerül?</summary><p>A Kesztyűgyárban a részvétel ingyenes; önkéntes adománnyal támogathatod a munkámat. Egy órám piaci ára 5–6 000 Ft lenne. Egyéni órát egyeztetés szerint tartok.</p></details><details><summary>Miért kéred, hogy előre jelezzem, ha jövök?</summary><p>Mert minden órára készülök, és jó tudni, hányan leszünk. Elég egy rövid üzenet vagy a visszahíváskérő űrlap.</p></details>
-<details><summary>Spirituális ez?</summary><p>A Tai Chi egy régi kínai mozgásművészet. Én keresztény szemlélődő háttérből tanítom, de semmilyen hitet nem kell vállalnod hozzá. Mozdulatokat, figyelmet és csendet gyakorlunk.</p></details>
-<details><summary>Terápia vagy gyógymód?</summary><p>Nem. Gyakorlás. Nem helyettesíti az orvosi kezelést, és nem ígér gyógyulást.</p></details>
-<details><summary>Erdőben is gyakoroltok?</summary><p>A Fák Bölcsessége havi erdei napjain a Tai Chi is a program része. Erről a <a href="https://fakbolcsessege.com" target="_blank" rel="noopener noreferrer">fakbolcsessege.com</a> oldalon olvashatsz.</p></details>
-</div></section>
-<section class="contact class-contact section" id="kapcsolat" aria-labelledby="class-contact-title">
-  <div class="contact-copy"><p class="eyebrow">EGY SZERDAI ÓRÁRA JÖNNÉK</p><h2 id="class-contact-title">Találkozzunk a Kesztyűgyárban.</h2><p>Gyere szerdán a Kesztyűgyárba, vagy írd meg, mikor lenne jó neked. Add meg az elérhetőségedet, így számíthatok rád, és egyeztethetünk, ha kérdésed van.</p><p>Az órák 10:30-kor kezdődnek, 10:15-től lehet érkezni. Előzetes tapasztalat nélkül is jöhetsz. A részvétel ingyenes, önkéntes adománnyal támogathatod a munkámat.</p>
-    <address class="direct-contact"><span>Közvetlenül is jelezhetsz</span><a href="tel:+36703161897">+36 70 316 1897</a><a href="mailto:melletted@sarkadisandor.hu?subject=Tai%20Chi%20%E2%80%93%20szerdai%20%C3%B3ra">melletted@sarkadisandor.hu</a></address><p class="draft-note">Ez még előnézet. Az űrlap egyelőre nem küld adatot; az órára telefonon vagy e-mailben is jelezhetsz.</p>
-  </div>
-  <form id="callback-form" data-program="tai-chi" novalidate hidden>
-    <fieldset class="time-choice"><legend>Mikor jönnél? <span>*</span></legend><label><input type="radio" name="time_choice" value="szerda" checked> Szerdán, a Kesztyűgyárban</label><label><input type="radio" name="time_choice" value="masik"> Más időpont lenne jó</label></fieldset>
-    <label class="other-time-field" for="class-other-time" hidden>Melyik nap és napszak lenne jó? <span>*</span><input id="class-other-time" name="other_time" maxlength="160" placeholder="Például kedd este" aria-describedby="other-time-help"><small class="field-help" id="other-time-help">Megkeresem a megfelelő termet, és értesítelek, hol és hogyan gyakorolhatunk.</small></label>
-    <label class="date-field" for="class-date">Melyik szerdán jönnél? <span>*</span><input id="class-date" type="date" name="class_date" required aria-describedby="date-help class-date-summary"><small class="field-help" id="date-help">Válassz egy mai vagy későbbi szerdát.</small><small class="date-summary" id="class-date-summary" aria-live="polite">Az óra 10:30-kor kezdődik, érkezés 10:15-től.</small></label>
-    <label for="class-name">Neved <span>*</span><input id="class-name" name="name" required maxlength="120" autocomplete="name" placeholder="Ahogy szólíthatlak"><small class="field-help">A keresztneved is elég.</small></label>
-    <div class="form-row"><label for="class-email">E-mail-címed <span>*</span><input id="class-email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="pelda@email.hu"></label><label for="class-phone">Telefonszámod <span>*</span><input id="class-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel" placeholder="+36 …"></label></div>
-    <p class="field-help">Az elérhetőségeidet az órával kapcsolatos egyeztetéshez kérem.</p>
-    <label for="class-note">Van kérdésed? <span class="optional-label">Nem kötelező.</span><textarea id="class-note" name="note" rows="3" maxlength="1000" placeholder="Ha szeretnél, írj pár szót."></textarea></label>
-    <label class="consent"><input type="checkbox" name="consent" required><span>Elolvastam az <a id="privacy-link" href="/eletutak-talalkozasa/adatkezeles/">adatkezelési tájékoztatót</a>, és hozzájárulok, hogy az órával kapcsolatban e-mailben vagy telefonon keress. <span>*</span></span></label>
-    <button class="button submit-button" type="submit">Tovább a véglegesítéshez <span aria-hidden="true">↗</span></button>
-    <p class="field-help">A közös Google-űrlapon ellenőrizheted az adatokat, majd a Küldés gombbal véglegesíted a jelzésedet. Ez még nem helyfoglalás és nem jár fizetési kötelezettséggel.</p>
-    <p class="trust-line">A jelzés nem hírlevél-feliratkozás.</p><p class="form-status" role="status" aria-live="polite"></p>
-  </form>
-</section>
-<section class="intro section" id="mashol"><div class="section-heading"><div><p class="eyebrow">HA MOST NEM EZ AZ ÚT</p><h2>Máshol is együtt járhatunk.</h2></div><p>Ugyanaz a figyelem,<br>más formában.</p></div>
-<div class="doors doors-3">
-<a class="door" href="/eletutak-talalkozasa/"><span class="line-icon" data-icon="path"></span><h3>Életutak találkozása</h3><p>Ha az életed egy kérdésével szeretnél időt tölteni, kísérve.</p><span class="door-link">Megnézem <span>↗</span></span></a>
-<a class="door" href="https://zarandoklat.com" target="_blank" rel="noopener noreferrer"><span class="line-icon" data-icon="sun"></span><h3>Zarándoklat</h3><p>Ha több napon át mennél gyalog, közösségben.</p><span class="door-link">Útra kelek <span>↗</span></span></a>
-<a class="door" href="https://fakbolcsessege.com" target="_blank" rel="noopener noreferrer"><span class="line-icon" data-icon="tree"></span><h3>A Fák Bölcsessége</h3><p>Havonta egy nap vezetett erdei jelenlét Budapest környékén, Molnár Szilviával.</p><span class="door-link">Körülnézek <span>↗</span></span></a>
-</div></section>
-</main>
-<footer class="footer"><a class="brand" href="/"><img class="brand-logo" src="/images/logo/fejlec-logo-sotetzold.webp" width="566" height="163" alt="Sarkadi Sándor – utak, csend, jelenlét"></a><div class="social"><a href="https://www.facebook.com/kardosiandras" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://belsout.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a><a href="https://www.instagram.com/zarandoklat/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://zarandoklat.com" target="_blank" rel="noopener noreferrer">zarandoklat.com</a></div><p>© <span id="year">2026</span> Sarkadi Sándor</p><div><button data-legal="imprint">Impresszum</button><button data-legal="privacy">Adatvédelem</button></div><p class="illustration-credit">Utak · csend · jelenlét</p></footer>
-<dialog id="legal-dialog"><button class="dialog-close" aria-label="Bezárás">×</button><p class="eyebrow">BEMUTATÓ VÁLTOZAT</p><h2 id="legal-title">Adatvédelem</h2><p id="legal-text"></p><button class="button dialog-done">Értem</button></dialog>
-<script type="module" src="/src/main.js"></script>
-</body>
-</html>
+<div class="featured-stories" aria-label="Két személyes történet"><article class="story"><p class="eyebrow story-topic">A mozgás művészete</p><h3>Sápi Ádám <small>Akitől személyesen tanulok</small></h3><p>Legalább tíz éve gyakorlok Ádámmal. Tőle tanulom a felfüggesztettséget és a mozdulat körkörösségét. Nagy termetű emberként hajlamos vagyok úgy mozogni, mint aki kis helyre szorult. Általa tanultam meg, hogy összehúzódás helyett <strong>merjem kitölteni a rendelkezésemre álló teret</strong>.</p></article><article class="story"><p class="eyebrow story-topic">A jelenlét művészete</p><h3>Niklaus Brantschen <small>Jezsuita és zenmester</small></h3><p>Sokáig feszített a kérdés, hogyan mélyítheti el a zen a keresztény gyakorlatomat. Amikor Niklaus Brantschennel találkoztam, engedett bennem ez a feszültség. <strong>A zenben gyakorolt figyelem élettel töltheti meg a keresztény gyakorlatomat.</strong></p></article></div>
+<details class="fold"><summary><span><span class="fold-title">További tanítók és tanítások</span><span class="fold-hint">Akik hatással voltak rám</span></span><span class="fold-icon" aria-hidden="true"><span class="icon-plus">+</span><span class="icon-minus">−</span></span></summary>
+<section class="group" id="mozgas" aria-labelledby="hm"><h2 id="hm"><span class="number">01</span>A mozgás művészete</h2>
+
+<dl class="entries"><div><dt>David Bao</dt><dd>A mozdulatok pontossága és egymásba fonódása.</dd></div><div><dt>Vivien Chao</dt><dd>A mozgás természetes könnyedsége, folytonossága és eleganciája.</dd></div></dl><p class="note">David Bao és Vivien Chao mozgását videókon követem. Szakmai referenciák számomra.</p></section><section class="group" id="jelenlet" aria-labelledby="hj"><h2 id="hj"><span class="number">02</span>A jelenlét művészete</h2>
+
+<dl class="entries"><div><dt>Szung Szán (Seung Sahn)</dt><dd>A nemtudás szabadsága. A közvetlen tapasztalat elsőbbsége a róla alkotott elképzeléseinkkel szemben. Az iskolájához a benne gyakorló embereken keresztül kapcsolódom.</dd></div><div><dt>Papp Csaba Ádám</dt><dd>A zen élő gyakorlata és a személyes találkozások jelentősége.</dd></div><div><dt>Jálics Ferenc</dt><dd>Az egyszerűség, az érzékelés és a szemlélődő jelenlét.</dd></div><div><dt>Mustó Péter</dt><dd>A belső csend és az életünkben megtestesülő imádság.</dd></div></dl></section><section class="group" id="megertes" aria-labelledby="hme"><h2 id="hme"><span class="number">03</span>A megértés művészete</h2>
+<dl class="entries"><div><dt>Ken Wilber</dt><dd>Az emberi létezés különböző dimenzióinak integrálása.</dd></div><div><dt>Sárvári György</dt><dd>Az intuíció és a bizonytalanságban maradás szabadsága.</dd></div><div><dt>Steven D’Souza és Diana Renner</dt><dd>A nemtudás mint a megismerés lehetősége.</dd></div></dl></section><section class="group" id="lelegzet" aria-labelledby="hl"><h2 id="hl"><span class="number">04</span>A lélegzet művészete</h2>
+<dl class="entries"><div><dt>Konstantin Buteyko</dt><dd>A kevesebb ereje.</dd></div><div><dt>James Nestor</dt><dd>A lélegzet újrafelfedezése.</dd></div><div><dt>Weninger Antal</dt><dd>A jóga és a személyiség kapcsolata.</dd></div><div><dt>Tamkó Sirató Károly</dt><dd>A megélt test költészete.</dd></div></dl></section></details>
+
+</section><div class="transition wave-transition" aria-hidden="true"><svg viewBox="0 0 600 60" preserveAspectRatio="xMidYMid meet"><path d="M3 30 C103 -4 142 -4 216 15 S385 65 455 43 S548 20 597 30 C546 24 506 35 455 46 S291 37 216 18 S103 0 3 30Z" fill="#827B6E" opacity=".66"/><path d="M9 29 C103 -6 145 -1 218 14 S385 62 455 42 S551 19 591 29" fill="none" stroke="#827B6E" stroke-width=".55" opacity=".65"/></svg></div><section class="wrap ora" id="ora" aria-labelledby="ora-title"><p class="eyebrow">Egy óra menete</p><h2 class="panel-title" id="ora-title">Mindig a nyitással kezdünk.</h2><p class="intro">Ugyanaz a kezdet, mindig egy kicsit máshogy.</p><div class="stages"><article class="stage"><div class="num">01</div><div class="copy"><h3>Nyitás</h3><p>Zárt lábbal állunk, a súly az egyik lábra kerül, a másik kilép csípőszélességű terpeszbe. Belégzésre a karok párhuzamosan emelkednek, kilégzésre süllyednek.</p></div></article><article class="stage"><div class="num">02</div><div class="copy"><h3>Bemelegítés és alapok</h3><p>Állás, súlyáthelyezés, lépés. Lassan, hogy legyen idő észrevenni, mi történik.</p></div></article><article class="stage"><div class="num">03</div><div class="copy"><h3>Forma</h3><p>Mozdulatsorok, amelyek egymásba folynak. Új és már ismert formák, a csoport tempójában.</p></div></article><article class="stage"><div class="num">04</div><div class="copy"><h3>Csendes zárás</h3><p>Állás csendben, néhány lélegzetnyi figyelem, mielőtt visszamész a napodba.</p></div></article></div></section><section class="wrap faq" id="kerdesek" aria-labelledby="kerdesek-title"><p class="eyebrow">Amit talán még megkérdeznél</p><h2 class="panel-title" id="kerdesek-title">Jó, hogy felmerül benned.</h2><p class="intro">Nem kell kész válaszokkal érkezned. A kérdéseidnek is van helyük.</p><div class="faq-list"><details><summary>Kell hozzá előzetes tapasztalat?</summary><p>Nem. Az alapokkal kezdünk, és mindenki a saját tempójában halad.</p></details><details><summary>Nem vagyok már fiatal. Nem késő elkezdeni?</summary><p>Nem késő. A Tai Chi lassú, a saját tartományodban mozogsz, és senki nem versenyez senkivel. A csoportban a saját tempód a mérce.</p></details><details><summary>Bírni fogom?</summary><p>A mozdulatok lassúak, és nem kell hozzá erő. Ha egy mozdulat nem esik jól, ne erőltesd: kisebb ívvel is ugyanaz a gyakorlat. Ha egészségügyi panaszod van, a gyakorlás előtt kérdezd meg az orvosodat, és szólj nekem is, hogy figyelni tudjak rá.</p></details><details><summary>Mennyibe kerül?</summary><p>A Kesztyűgyárban a részvétel ingyenes; önkéntes adománnyal támogathatod a munkámat. Egyéni órát egyeztetés szerint tartok.</p></details><details><summary>Miért kéred, hogy előre jelezzem, ha jövök?</summary><p>Mert minden órára készülök, és jó tudni, hányan leszünk. Elég egy rövid üzenet vagy az alábbi jelentkezés.</p></details><details><summary>Spirituális ez?</summary><p>A Tai Chi egy régi kínai mozgásművészet. Én keresztény szemlélődő háttérből tanítom, de semmilyen hitet nem kell vállalnod hozzá. Mozdulatokat, figyelmet és csendet gyakorlunk.</p></details><details><summary>Terápia vagy gyógymód?</summary><p>Nem. Gyakorlás. Nem helyettesíti az orvosi kezelést, és nem ígér gyógyulást.</p></details><details><summary>Erdőben is gyakoroltok?</summary><p>A Fák Bölcsessége havi erdei napjain a Tai Chi is a program része. Erről a <a href="https://fakbolcsessege.com" target="_blank" rel="noopener noreferrer">fakbolcsessege.com</a> oldalon olvashatsz.</p></details></div></section><section class="wrap practice" id="gyakorlas" aria-labelledby="practice-title"><p class="eyebrow practice-eyebrow">A saját utad</p><h2 class="panel-title" id="practice-title">Találkozzunk a gyakorlásban!</h2><p class="practice-intro">Nem kell ismerned a formát. Egy egyszerű mozdulattal kezdünk, és abból indulunk tovább, ahol most tartasz.</p><div class="class-info"><h3>Szerdánként a Kesztyűgyárban</h3><dl class="practice-facts"><div><dt>Mikor</dt><dd>Szerda · 10:30-tól, érkezés 10:15-től</dd></div><div><dt>Hol</dt><dd>Budapest VIII., Mátyás tér 15.</dd></div><div><dt>Hozzájárulás</dt><dd>Ingyenes, önkéntes adomány</dd></div><div><dt>Hozd magaddal</dt><dd>Kényelmes, réteges ruha, lapos talpú cipő, egy kis víz</dd></div></dl><p>Kezdőként is szeretettel várlak.</p></div><div class="practice-actions"><button class="brush-cta" type="button" aria-controls="join-preview" aria-expanded="false" id="join-trigger"><svg viewBox="0 0 260 74" preserveAspectRatio="none" aria-hidden="true"><path fill="#BA2A16" d="M4 35 Q21 6 65 11 C108 10 154 33 202 20 L255 5 241 17 259 11 247 26 257 23 244 41 Q225 62 191 61 C142 58 89 33 46 46 L7 62 17 49 1 57 9 44 2 45Z"/><g fill="none" stroke="#BA2A16" stroke-width=".85"><path d="M5 31 Q42 0 90 9 T176 24 T255 4"/><path d="M4 63 Q48 41 86 43 T168 61 T247 43"/><path d="M208 20 L259 8 M218 24 L258 15 M210 59 L253 40"/></g><g stroke="#F7F3EA" stroke-width=".55" opacity=".8" fill="none"><path d="M8 52 Q30 37 51 39 M6 57 Q35 42 65 44 M204 23 L253 11 M221 26 L251 18 M204 57 Q232 49 248 40"/></g><path id="jovok-iv" d="M40 36 C85 33 125 44 170 50 S215 47 235 40" fill="none"/><text class="cta-text"><textPath href="#jovok-iv" startOffset="50%" text-anchor="middle">Jövök</textPath></text></svg><span class="cta-label">Jövök</span></button><button type="button" class="individual-link" id="individual-trigger">Személyre szabott alkalmat keresek</button></div><div id="join-preview" hidden>
+<p class="draft-note note">Ez még előnézet: a jelentkezés még nem küld adatot. Az órára telefonon vagy e-mailben is jelezhetsz.</p>
+<form id="callback-form" data-program="tai-chi" novalidate hidden>
+<h3>Mikor jönnél?</h3>
+<p class="form-intro">Gyere szerdán a Kesztyűgyárba, vagy írd meg, mikor lenne jó neked.</p>
+<fieldset class="time-choice"><legend>Válassz egyet <span aria-hidden="true">*</span></legend><label><input type="radio" name="time_choice" value="szerda" checked> Szerdán, a Kesztyűgyárban</label><label><input type="radio" name="time_choice" value="masik"> Más időpont lenne jó</label></fieldset>
+<label class="other-time-field" for="class-other-time" hidden>Melyik nap és napszak lenne jó? <span aria-hidden="true">*</span><input id="class-other-time" name="other_time" maxlength="160" placeholder="Például kedd este" aria-describedby="other-time-help"><small class="field-help" id="other-time-help">Megkeresem a megfelelő termet, és értesítelek, hol és hogyan gyakorolhatunk.</small></label>
+<label class="date-field" for="class-date">Melyik szerdán jönnél? <span aria-hidden="true">*</span><input id="class-date" type="date" name="class_date" required aria-describedby="class-date-summary"><small class="date-summary" id="class-date-summary" aria-live="polite">Az óra 10:30-kor kezdődik, érkezés 10:15-től.</small></label>
+<label for="class-name">Neved <span aria-hidden="true">*</span><input id="class-name" name="name" required maxlength="120" autocomplete="name" placeholder="Ahogy szólíthatlak"></label>
+<label for="class-email">E-mail-címed <span aria-hidden="true">*</span><input id="class-email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="pelda@email.hu"></label>
+<label for="class-phone">Telefonszámod <span aria-hidden="true">*</span><input id="class-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel" placeholder="+36 …"></label>
+<p class="field-help">Az elérhetőségeidet az órával kapcsolatos egyeztetéshez kérem.</p>
+<label for="class-note">Van kérdésed? <span class="optional-label">Nem kötelező.</span><textarea id="class-note" name="note" rows="3" maxlength="1000" placeholder="Ha szeretnél, írj pár szót."></textarea></label>
+<label class="consent join-consent"><input type="checkbox" name="consent" required><span>Elolvastam az <a id="privacy-link" href="/eletutak-talalkozasa/adatkezeles/" target="_blank" rel="noopener">adatkezelési tájékoztatót</a>, és hozzájárulok, hogy az órával kapcsolatban e-mailben vagy telefonon keress. <span aria-hidden="true">*</span></span></label>
+<button class="send-preview submit-button" type="submit">Tovább a véglegesítéshez <span aria-hidden="true">↗</span></button>
+<p class="field-help">A közös Google-űrlapon ellenőrizheted az adatokat, majd a Küldés gombbal véglegesíted a jelzésedet. Ez még nem helyfoglalás, és nem jár fizetési kötelezettséggel.</p>
+<p class="form-status" role="status" aria-live="polite"></p>
+</form>
+</div><p class="practice-contact">Ha előbb kérdeznél, <a href="tel:+36703161897">telefonon</a> vagy <a href="mailto:melletted@sarkadisandor.hu">e-mailben</a> is elérsz.</p></section></div>
+<div class="s-v5"><footer class="site-footer"><span>© 2026 Sarkadi Sándor</span><a href="https://sarkadisandor.hu/">sarkadisandor.hu</a><a href="/eletutak-talalkozasa/impresszum/">Impresszum</a><a href="/eletutak-talalkozasa/adatkezeles/">Adatvédelem</a></footer></div></main>
+<script>(()=>{
+const data=[["Egészség", "Szeretnék jobban lenni.", "Ha szeretnél jobban lenni, a Tai Chi lehetőséget ad arra, hogy rendszeresen, a saját tempódban mozogj. A lassú mozdulatokkal gyakoroljuk az egyensúlyt, a testtartást és a súlyáthelyezést. Megtanulhatod észrevenni a fölösleges feszültséget, közben pedig az egyensúlyt és a súlyáthelyezést gyakorlod."], ["Energetika", "Több életerőre vágyom.", "Ha több életerőre vágysz, a Tai Chiban a mozgás, a légzés és a figyelem összehangolásával kezdünk. Megfigyelheted, mikor használsz több erőt a szükségesnél, és milyen érzés könnyedebben mozogni. Így személyes tapasztalatokon keresztül ismerkedhetsz a kínai hagyomány életerővel és életenergiával kapcsolatos fogalmaival, a Jinggel és a Qivel."], ["Mozgás", "Szabadabban mozognék.", "Ha szabadabban szeretnél mozogni, a Tai Chi segít felfedezni a tested mozgáslehetőségeit. A lépésektől a fordulatokon át a kézvezetésig fokozatosan tanuljuk meg összehangolni a test különböző részeit. Mozdulatokat tanulsz, és közben azt is, hogyan mozoghatsz egyre tudatosabban, kevesebb fölösleges erőfeszítéssel."], ["Flow", "Szeretnék elmerülni a mozgásban.", "Ha szeretnél elmerülni a mozgásban, a Tai Chi egyik különleges lehetősége a folytonosság megtapasztalása. Ahogy az egyik mozdulatból megszületik a következő, a figyelmed egyre inkább magára a gyakorlásra irányulhat. Nem kell teljesítened vagy sietned: felfedezheted a mozgás örömét, és azokat a pillanatokat, amikor a cselekvés és a figyelem egybeesik."], ["Harcművészet", "Megismerném a belső erőt.", "Ha a belső erőt keresed, a Tai Chi a harcművészet egy másik arcát mutatja meg. A stabil állás, a súlyáthelyezés, a lágyság és az irányváltás révén megértheted, hogyan használható az erő a puszta izomfeszítés helyett. A gyakorlásban azt is vizsgáljuk, mikor érdemes engedni, és mikor kell határozottan megtartani az irányt."], ["Önismeret", "Keresem a saját utamat.", "Ha önmagadat szeretnéd jobban megismerni, a Tai Chi erre a mozgáson keresztül kínál lehetőséget. Gyakorlás közben észreveheted, mikor sietsz, hol ragaszkodsz a kontrollhoz, és hogyan reagálsz, ha valami nem sikerül. A figyelem és a jelenlét gyakorlása révén ezek a felismerések a mindennapjaidban is támponttá válhatnak."]];const gates=[...document.querySelectorAll('.gate')];const group=document.querySelector('.gates'),detail=document.querySelector('#detail'),hint=document.querySelector('#hint');let current=-1;function select(i){current=i;group.classList.toggle('selected',i>=0);gates.forEach((g,k)=>g.setAttribute('aria-pressed',String(k===i)));detail.hidden=i<0;hint.hidden=i>=0;if(i<0)return;const [name,intent,copy]=data[i];document.querySelector('#detail-art').src=gates[i].querySelector('img').src;document.querySelector('#detail-title').textContent=name;
+const sentences=copy.match(/[^.!?]+[.!?]+(?:[”’])?|[^.!?]+$/g).map(s=>s.trim());
+const copyBox=document.querySelector('#detail-copy');copyBox.replaceChildren();
+sentences.forEach((sentence,n)=>{const p=document.createElement('p');p.className=n===0?'answer-lead':n===sentences.length-1?'answer-end':'answer-middle';p.style.setProperty('--step',n);p.textContent=sentence;copyBox.append(p)});
+detail.classList.remove('arrive'); void detail.offsetWidth;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(detail.getBoundingClientRect().top>innerHeight-150){detail.scrollIntoView({block:'nearest',behavior:reduced?'instant':'smooth'})}
+detail.classList.add('arrive');}
+gates.forEach((g,i)=>{g.addEventListener('click',()=>select(i));g.addEventListener('keydown',e=>{if(['ArrowRight','ArrowLeft','ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();let cols=document.getElementById('preview').clientWidth<=700?2:3;let delta={ArrowRight:1,ArrowLeft:-1,ArrowUp:-cols,ArrowDown:cols}[e.key];gates[(i+delta+6)%6].focus()}})});document.querySelector('.close').onclick=()=>{let old=current;select(-1);if(old>=0)gates[old].focus()};document.addEventListener('keydown',e=>{if(e.key==='Escape'&&current>=0){let old=current;select(-1);gates[old].focus()}});
+})();</script>
+<script>(()=>{
+const cards=Array.from(document.querySelectorAll('.treasure'));
+function select(card){const was=card?.classList.contains('is-active');cards.forEach(c=>{const on=c===card&&!was;c.classList.toggle('is-active',on);c.setAttribute('aria-pressed',String(on));});}
+cards.forEach(card=>{card.addEventListener('click',()=>select(card));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(card);}});});
+document.addEventListener('click',e=>{if(!e.target.closest('.treasure'))select(null);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&e.target.closest&&e.target.closest('.treasure'))select(null);});
+})();</script>
+<script type="module" src="/src/taichi-tus.js"></script>
+</body></html>

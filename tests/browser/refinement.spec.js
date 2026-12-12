@@ -21,9 +21,9 @@ for (const width of [320,390,768,1440]) {
 
 test('Tai Chi shows the practical facts immediately and asks only class-related questions', async ({page}) => {
   await page.setViewportSize({width:390,height:844}); await page.goto('/tai-chi/');
-  await expect(page.locator('.quick-facts')).toBeInViewport();
-  await expect(page.locator('.quick-facts')).toContainText('10:30-tól');
-  await expect(page.locator('.quick-facts')).toContainText('Ingyenes, önkéntes adomány');
+  await expect(page.locator('.s-hero')).toContainText('10:30-tól');
+  await expect(page.locator('.s-hero')).toContainText('Ingyenes');
+  await page.locator('#join-trigger').click();
   await expect(page.locator('form [name=last_20km],form [name=call_window],form [name=silence_view]')).toHaveCount(0);
   await page.locator('[name=class_date]').fill('2026-11-19');
   await page.locator('.submit-button').click();
@@ -42,6 +42,7 @@ test('a class handoff contains the chosen Wednesday and never reports an unconfi
     await route.fulfill({contentType:'text/html; charset=utf-8',body:'<h1>Helyben elfogott Google-átadás</h1>'});
   });
   await page.goto('/tai-chi/');
+  await page.locator('#join-trigger').click();
   await page.locator('[name=class_date]').fill('2026-11-18');
   await page.locator('[name=name]').fill('Próba');
   await page.locator('[name=email]').fill('proba@example.com');
@@ -60,6 +61,7 @@ test('the demo class form sends nothing and explains the unsubmitted state', asy
   const external=[];
   page.on('request', request => {if(request.url().includes('docs.google.com'))external.push(request.url())});
   await page.goto('/tai-chi/');
+  await page.locator('#join-trigger').click();
   await page.locator('[name=name]').fill('Próba');
   await page.locator('[name=email]').fill('proba@example.com');
   await page.locator('[name=phone]').fill('+36300000000');
@@ -79,10 +81,15 @@ for (const path of ['/', '/tai-chi/']) {
       await new Promise(resolve => requestAnimationFrame(resolve));
     });
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
-    await page.getByRole('button',{name:'Menü'}).click();
-    await expect(page.getByRole('navigation')).toBeVisible();
-    await page.keyboard.press('Escape');
-    await expect(page.getByRole('navigation')).toBeHidden();
+    if (path === '/') {
+      await page.getByRole('button',{name:'Menü'}).click();
+      await expect(page.getByRole('navigation')).toBeVisible();
+      await page.keyboard.press('Escape');
+      await expect(page.getByRole('navigation')).toBeHidden();
+    } else {
+      // A tusrajzos oldalnak nincs lenyíló menüje; a jelentkezés a Jövök gombbal nyílik.
+      await page.locator('#join-trigger').click();
+    }
     await page.locator('.submit-button').focus();
     await expect(page.locator('.submit-button')).toBeFocused();
   });
