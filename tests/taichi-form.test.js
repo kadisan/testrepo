@@ -22,7 +22,7 @@ test('the Google handoff carries the selected class and consent without requirin
   const values = {name:'Próba', email:'proba@example.com', phone:'+36300000000', class_date:'2026-11-18', note:'Kezdő vagyok.'};
   const url = new URL(taiChiPrefilledUrl(config, values, '2026-11-12'));
   assert.equal(url.pathname, '/forms/d/e/test/viewform');
-  assert.match(url.searchParams.get('entry.9'), /Tai Chi.*november 18.*10:00–11:30/);
+  assert.match(url.searchParams.get('entry.9'), /Tai Chi.*november 18.*10:30-tól/);
   assert.match(url.searchParams.get('entry.6'), /Kezdő vagyok/);
   assert.match(url.searchParams.get('entry.3'), /Tai Chi-órával kapcsolatos egyeztetést/);
   assert.match(url.searchParams.get('entry.8'), /Tai Chi-órával kapcsolatos egyeztetéshez/);

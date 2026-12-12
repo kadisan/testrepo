@@ -22,7 +22,7 @@ for (const width of [320,390,768,1440]) {
 test('Tai Chi shows the practical facts immediately and asks only class-related questions', async ({page}) => {
   await page.setViewportSize({width:390,height:844}); await page.goto('/tai-chi/');
   await expect(page.locator('.quick-facts')).toBeInViewport();
-  await expect(page.locator('.quick-facts')).toContainText('10:00–11:30');
+  await expect(page.locator('.quick-facts')).toContainText('10:30-tól');
   await expect(page.locator('.quick-facts')).toContainText('1 000 Ft');
   await expect(page.locator('form [name=last_20km],form [name=call_window],form [name=silence_view]')).toHaveCount(0);
   await page.locator('[name=class_date]').fill('2026-11-19');

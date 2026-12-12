@@ -33,7 +33,7 @@ export function taiChiValues(values, today = budapestToday()) {
   }).format(calendarDate(values.class_date));
   return {
     name: values.name.trim(), email: values.email.trim(), phone: values.phone.trim(),
-    program: `Tai Chi — ${date}, szerda 10:00–11:30 — Kesztyűgyár`,
+    program: `Tai Chi — ${date}, szerda 10:30-tól (érkezés 10:15-től) — Kesztyűgyár`,
     what_brought_you: `A ${date} napján tartott Tai Chi-órára szeretnék jönni.${values.note?.trim() ? `\nKérdésem: ${values.note.trim()}` : ''}`,
     call_window: 'Tai Chi-órával kapcsolatos egyeztetést kérek e-mailben vagy telefonon.',
   };
@@ -54,8 +54,8 @@ export function initTaiChiForm(form, config) {
   const showDate = () => {
     const chosen = calendarDate(date.value);
     form.querySelector('#class-date-summary').textContent = chosen
-      ? `${new Intl.DateTimeFormat('hu-HU', {timeZone: 'UTC', month: 'long', day: 'numeric', weekday: 'long'}).format(chosen)} · 10:00–11:30`
-      : 'Az órák szerdán 10:00–11:30 között vannak.';
+      ? `${new Intl.DateTimeFormat('hu-HU', {timeZone: 'UTC', month: 'long', day: 'numeric', weekday: 'long'}).format(chosen)} · 10:30-tól, érkezés 10:15-től`
+      : 'Az órák szerdán 10:30-kor kezdődnek, érkezés 10:15-től.';
   };
   date.addEventListener('input', showDate);
   showDate();
