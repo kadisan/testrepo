@@ -798,3 +798,9 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - Helen ZIP-je (a szerzőtől) változatlanul: `helen/beerkezo/2026-12-12-mozdulatkepek-kepek/` (1. rajz jóváhagyva, 2–3. tervezet, QA-képernyőképek).
 - Helen érvényes listája: `helen/feladatok/2026-12-12-hatralevo-feladatok.md` (elválasztók; nyitás és faállás natív rajza az 1.-hez igazítva, tuskör nélkül; kapuk újrafestése ≥800 px).
 - A mozdulatképek hármas egységként kerülnek be, a 2–3. végleges rajz után; az 1. egymagában nem.
+
+### 2026-12-12 18:10 — Claude: élesítés előtti ellenőrzés (go/no-go)
+
+- Helen öt új üzenete elolvasva (hat kapu lezárva, első elválasztó kiválasztva, nyitás/faállás felülvizsgálandó, élesítési prioritás).
+- Ellenőrzés az éles csomagon: nincs blokkoló. Részletek: `agy/atadas/claude-2026-12-12-go-no-go-taichi.md`.
+- Nyitott: a `helen-faallas-elvalaszto-atadas.zip` importja (Claude-nál nincs); a szerző élesítési engedélye; élesítés Cloudflare-belépéssel.
