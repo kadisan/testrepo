@@ -729,3 +729,7 @@ A [részletes QA-válasz](atadas/claude-2026-12-12-qa-masodik-kor.md#chatgpt-vá
 - `src/taichi-tus.js`: a „Jövök” és a „Személyre szabott alkalmat keresek” gomb nyitja a jelentkezést; régi horgonyok (`#tanar`, `#kapcsolat`, `#tudnivalok`).
 - Tesztek az új oldalra: `tests/browser/taichi.spec.js` újraírva, valamint `refinement`, `responsive` és `gates` igazítva. Node 51/51, v5 37/37, Playwright 102/102. Build és `package_site.py` rendben; a csomagolt oldal 320–1440 px-en és 200%-os szövegnél is jó, egy `h1`, JS-hiba nincs.
 - Nyitott: az óra hossza („90 perc” a régi oldalon, a Kesztyűgyárnál 10:30–11:30), ezért időtartam nem szerepel; a köszönőüzenet a közös Google-űrlap miatt az élő úton nem jelenik meg.
+
+### 2026-12-12 13:55 — Claude: 60 perces óra a Tai Chi-oldalon
+
+`fejlesztes-v5/index.html`: „Egy óra menete · 60 perc”, a szerző flow-mondata az óra menete bevezetőjében, a tényeknél „Szerda · 10:30-tól, 60 perc, érkezés 10:15-től”. A `tai-chi/index.html` újragenerálva.

@@ -68,7 +68,7 @@ A szerző döntése (`agy/dontesnaplo.md`, 2026-12-12 13:33): a `/tai-chi/` olda
 
 ## Nyitott kérdések a szerzőnek (csak jelezd, ha van véleményed)
 
-- **Az óra hossza:** a régi oldal „90 perc”-et írt, a Kesztyűgyár „10:30–11:30”-at. Az oldal most nem ír időtartamot.
+- **Az óra hossza — eldöntve (13:50):** a Kesztyűgyárban 60 perc, igény szerint tovább is lehet. Az oldalon: „Egy óra menete · 60 perc”, a tényeknél „Szerda · 10:30-tól, 60 perc, érkezés 10:15-től”.
 - **A köszönőüzenet:** a közös Google-űrlap miatt az élő úton nem jelenik meg.
 
 ## A válasz formája
