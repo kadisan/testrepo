@@ -304,8 +304,14 @@ def elvalasztok(text):
                 f'<img src="{ELV_URI}" alt="" width="2172" height="158" decoding="async" loading="lazy"></div>')
     text = re.sub(r'<div class="transition wave-transition"[^>]*>\s*<svg.*?</svg>\s*</div>', repl, text, flags=re.S)
     assert n >= 5, n
+    # a „Hová juthatsz el?” zárómondata utáni hullám (más jelöléssel)
+    text, m = re.subn(r'<svg aria-hidden="true" class="wave" viewbox="0 0 800 36">.*?</svg>',
+                      f'<div class="ecset-elvalaszto ecset-hova tukor" aria-hidden="true"><img src="{ELV_URI}" alt="" width="2172" height="158" decoding="async" loading="lazy"></div>',
+                      text, flags=re.S)
+    assert m == 1, m
     text = text.replace("</style>", """
 .s-v5 .ecset-elvalaszto{padding:6px 0}
+.s-v5 .ecset-hova{max-width:729px;margin:26px auto}
 .s-v5 .ecset-elvalaszto img{display:block;width:100%;height:auto;opacity:.78}
 .s-v5 .ecset-elvalaszto.tukor img{transform:scaleX(-1)}
 </style>""", 1)

@@ -812,5 +812,5 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 
 ### 2026-12-12 18:35 — Claude: Helen elválasztója beépítve
 
-- A gépi vektorhullámok (5 db) helyén Helen szárazecsetes vonása (`eredeti-grafika/tengely-es-tempo-elvalaszto-1.png`; web: `public/images/tai-chi/tengely-es-tempo-elvalaszto-1-760/1460.webp`), minden második tükrözve. `osszefuz.py`: `elvalasztok()`.
+- A gépi vektorhullámok (6 db, köztük a „Hová juthatsz el?” utáni) helyén Helen szárazecsetes vonása (`eredeti-grafika/tengely-es-tempo-elvalaszto-1.png`; web: `public/images/tai-chi/tengely-es-tempo-elvalaszto-1-760/1460.webp`), minden második tükrözve. `osszefuz.py`: `elvalasztok()`.
 - Ellenőrzés: node 51/51, Playwright 102/102, build rendben. A szerző vizuális jóváhagyására vár; utána élesítés a go/no-go szerint.
