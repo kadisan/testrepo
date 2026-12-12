@@ -4,6 +4,8 @@
 
 Forrás: [Helen üzenete](beerkezo/2026-12-12-mozdulatkepek-es-qa/UZENET.md). A szerző 2026-12-12 16:03-kor szabad utat adott mindarra, ami most megvalósítható. Jelölés: `[x]` kész · `[ ]` hátravan; a felelős zárójelben.
 
+**Későbbi szerzői döntés (2026-12-12):** [Hat kapu lezárása](beerkezo/2026-12-12-hat-kapu-lezaras/UZENET.md); [aktuális élesítési munkasorrend](beerkezo/2026-12-12-elesites-elotti-munkarend/UZENET.md). A nyitás és faállás felülvizsgálata, valamint a kiválasztott elválasztó beépítése nem automatikus élesítési blokkoló. A fájlimport és a tényleges funkcionális QA még ellenőrizendő.
+
 ## Most elvégezhető (Claude)
 
 - [x] **Megosztási kép Helen terve szerint**: 1200×630, #F7F3EA háttér, balra Georgia „Tengely és tempó” / „Találj vissza a saját ritmusodhoz.”, jobbra a jóváhagyott teljes alak, kis pecsét, gomb nélkül; az og:image beállítás ellenőrzése. (Claude) — *Kész: `public/images/tai-chi/tus/megosztas-tengely-es-tempo.jpg`, forrás `teljes-oldal/megosztasi-kep/`, alt frissítve.*
@@ -18,13 +20,13 @@ Forrás: [Helen üzenete](beerkezo/2026-12-12-mozdulatkepek-es-qa/UZENET.md). A 
 - [ ] **Elválasztók**: 2–3 eltérő szürke, szárazecsetes lenyomat a mostani vektorhullámok helyett. Beépítés a rajzok után: Claude.
 - [ ] **2. mozdulatkép, nyitás**: önálló, natív rajz, az 1.-hez igazítva (tuskör nélkül, azonos papír, alakméret, talajvonal).
 - [ ] **3. mozdulatkép, faállás**: önálló, natív rajz, az 1.-hez igazítva; mérsékelt térdhajlítás, egyenes fej, befelé néző tenyér.
-- [ ] **Hat kapu nagyobban**: nagyobb eredeti nincs, ezért újrafestés legalább 800 px szélesen, azonos kivágással, a jóváhagyott kapuk hűséges másaként.
+- [x] **Hat kapu — művészeti feladat lezárva**: a szerző megerősítette a meglévő képek jóváhagyását. Újrafestés nem szükséges az élesítéshez; opcionális technikai utómunka csak igazolt igény esetén.
 
 ## A szerzőre vár
 
 - [x] **Helen rajzainak képfájljai a repóba** — *17:20: a szerző feltöltötte a ZIP-et; a fájlok változatlanul: `beerkezo/2026-12-12-mozdulatkepek-kepek/`. Az 1. rajz a videó kulcskockájával összevetve: pontos.*
 - [x] **Az 1. mozdulatkép (oldalra lépés) jóváhagyása.** — *A szerző jóváhagyta (2026-12-12 17:11). Beépítés a képfájl feltöltése után.*
-- [x] **A hat kapu eredetije**: van-e nagyobb forrás, mint a `hat-kapu/jovahagyott.png` (1536×1024)? — *Nincs; a szerző nem tud nagyobb eredetiről. → Helen újrafesti.*
+- [x] **A hat kapu eredetije**: van-e nagyobb forrás, mint a `hat-kapu/jovahagyott.png` (1536×1024)? — *Nincs; a szerző nem tud nagyobb eredetiről. → A szerző későbbi döntése szerint nem festjük újra az élesítés előtt.*
 - [x] **A mozdulatképek helye**: Helen javaslata — *elfogadva (2026-12-12 17:11)* — (egy egység a „Hová juthatsz el?” bevezetője és a négy állomás között; asztalon egymás mellett, mobilon kompakt sorban).
 
 ## Rögzített, védett elemek (nem változnak)
@@ -35,4 +37,4 @@ Nyitókép-figura · „Jövök” gomb grafikája · Georgia (egyenes számjegy
 
 - [ ] A három mozdulatkép beépítése a „Hová juthatsz el?” bevezetője és a négy állomás közé; asztalon egymás mellett, mobilon kompakt sorban. Az 1. rajz egymagában nem kerül ki: a hármas egység a 2. és 3. végleges rajzzal együtt kerül be.
 - [ ] Az elválasztók beépítése.
-- [ ] Az újrafestett kapuk cseréje.
+- [x] Hat kapu: a meglévő jóváhagyott grafikák maradnak, nincs csere.
