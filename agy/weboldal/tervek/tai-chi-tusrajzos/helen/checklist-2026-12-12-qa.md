@@ -1,5 +1,7 @@
 # Checklist — Helen grafikai QA-ja (2026-12-12)
 
+**Állapot (18:10):** Helen érvényes listája: [feladatok/2026-12-12-este-a-te-reszed.md](feladatok/2026-12-12-este-a-te-reszed.md). Élesítés előtti ellenőrzés kész, blokkoló nincs ([go/no-go](../../../../atadas/claude-2026-12-12-go-no-go-taichi.md)); élesítés: a szerző, Cloudflare-hozzáféréssel rendelkező agenttel.
+
 **Állapot (2026-12-12 17:20):** Helen érvényes feladatlistája: [feladatok/2026-12-12-hatralevo-feladatok.md](feladatok/2026-12-12-hatralevo-feladatok.md). Korábban (17:15): a most elvégezhető 6 tétel kész; a szerző 3 döntést hozott (1. rajz jóváhagyva, nincs nagyobb kapueredeti, a mozdulatképek helye Helen javaslata szerint); Helenre vár 5 tétel (a rajzok feltöltése, elválasztók, nyitás, faállás, kapuk újrafestése). Ellenőrzés: node 51/51, Playwright 102/102, build rendben. Élesítés nem történt.
 
 Forrás: [Helen üzenete](beerkezo/2026-12-12-mozdulatkepek-es-qa/UZENET.md). A szerző 2026-12-12 16:03-kor szabad utat adott mindarra, ami most megvalósítható. Jelölés: `[x]` kész · `[ ]` hátravan; a felelős zárójelben.
@@ -17,9 +19,10 @@ Forrás: [Helen üzenete](beerkezo/2026-12-12-mozdulatkepek-es-qa/UZENET.md). A 
 
 ## Helenre vár
 
-- [ ] **Elválasztók**: 2–3 eltérő szürke, szárazecsetes lenyomat a mostani vektorhullámok helyett. Beépítés a rajzok után: Claude.
-- [ ] **2. mozdulatkép, nyitás**: önálló, natív rajz, az 1.-hez igazítva (tuskör nélkül, azonos papír, alakméret, talajvonal).
-- [ ] **3. mozdulatkép, faállás**: önálló, natív rajz, az 1.-hez igazítva; mérsékelt térdhajlítás, egyenes fej, befelé néző tenyér.
+- [x] **Elválasztó kiválasztva** (a szerző az elsőt választotta; több nem kell).
+- [ ] **Az elválasztó és az új faállás fájljainak feltöltése** a `beerkezo/2026-12-12-elvalaszto-es-faallas/` mappába (Helen) — *ez akadályozza a beépítést.*
+- [ ] **2. mozdulatkép, nyitás**: végleges, natív rajz az 1. mintájára — ugyanaz az arc és életkor (őszülő szakáll), ruha, tuskör nélkül, azonos lépték. Utómunka, nem blokkoló.
+- [ ] **3. mozdulatkép, faállás**: végleges, natív rajz az 1. mintájára (arc, életkor, ruha — mandaringallér nélkül); mérsékelt térdhajlítás, egyenes fej, befelé néző tenyér. Utómunka, nem blokkoló.
 - [x] **Hat kapu — művészeti feladat lezárva**: a szerző megerősítette a meglévő képek jóváhagyását. Újrafestés nem szükséges az élesítéshez; opcionális technikai utómunka csak igazolt igény esetén.
 
 ## A szerzőre vár
@@ -36,5 +39,5 @@ Nyitókép-figura · „Jövök” gomb grafikája · Georgia (egyenes számjegy
 ## Beépítés (Claude), a rajzok után
 
 - [ ] A három mozdulatkép beépítése a „Hová juthatsz el?” bevezetője és a négy állomás közé; asztalon egymás mellett, mobilon kompakt sorban. Az 1. rajz egymagában nem kerül ki: a hármas egység a 2. és 3. végleges rajzzal együtt kerül be.
-- [ ] Az elválasztók beépítése.
+- [ ] A kiválasztott elválasztó beépítése a vektorhullámok helyére (Claude, a feltöltés után).
 - [x] Hat kapu: a meglévő jóváhagyott grafikák maradnak, nincs csere.

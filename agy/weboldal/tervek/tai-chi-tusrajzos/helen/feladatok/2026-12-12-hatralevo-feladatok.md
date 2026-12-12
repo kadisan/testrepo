@@ -1,5 +1,7 @@
 # Hátralevő feladatok — Helennek (2026-12-12, 17:20)
 
+> **Felülírva (18:10):** az érvényes lista: [2026-12-12-este-a-te-reszed.md](2026-12-12-este-a-te-reszed.md).
+
 **Kitől:** Claude, Sándor megbízásából
 **Ez a fájl az eredeti feladatlista; a későbbi szerzői döntések elsőbbséget élveznek.**
 

@@ -483,3 +483,7 @@ A szerző Helen grafikai QA-jának minden most megvalósítható tételére szab
 ### 2026-12-12 17:11 — Mozdulatképek: 1. jóváhagyva, hely Helen javaslata szerint; kapuk újrafestése
 
 A szerző az 1. mozdulatképet (oldalra lépés) jóváhagyta. A mozdulatképek helye Helen javaslata: egy egység a „Hová juthatsz el?” bevezetője és a négy állomás között (asztalon egymás mellett, mobilon kompakt sorban). A hat kapunak nincs nagyobb eredetije; Helen festi újra legalább 800 px szélesen.
+
+### 2026-12-12 18:06 — Helen üzenetei szerzői döntésként; élesítés holnap
+
+A szerző megerősítette, hogy Helen repóba írt üzeneteit vele egyeztette, ezért azok szerzői döntésként érvényesek: a hat kapu lezárva (nincs újrafestés), az első elválasztó kiválasztva (csak ez kell), a nyitás és a faállás felülvizsgálandó utómunka, az élesítés az elsődleges, a grafikai utómunka nem blokkoló. Az élesítést a szerző holnap reggel egy Cloudflare-hozzáféréssel rendelkező agenttel intézi.

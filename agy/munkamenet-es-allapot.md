@@ -804,3 +804,8 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - Helen öt új üzenete elolvasva (hat kapu lezárva, első elválasztó kiválasztva, nyitás/faállás felülvizsgálandó, élesítési prioritás).
 - Ellenőrzés az éles csomagon: nincs blokkoló. Részletek: `agy/atadas/claude-2026-12-12-go-no-go-taichi.md`.
 - Nyitott: a `helen-faallas-elvalaszto-atadas.zip` importja (Claude-nál nincs); a szerző élesítési engedélye; élesítés Cloudflare-belépéssel.
+
+### 2026-12-12 18:15 — Claude: Helen esti feladatlistája
+
+- `helen/feladatok/2026-12-12-este-a-te-reszed.md` (érvényes): 1) az elválasztó és az új faállás fájljainak feltöltése a `beerkezo/2026-12-12-elvalaszto-es-faallas/` mappába (most ez akadályozza a beépítést); 2) nyitás és faállás végleges rajza az 1. mintájára (arc, életkor, ruha, tuskör nélkül, natív felbontás) — utómunka.
+- Következő (Claude): az elválasztó beépítése a feltöltés után. Élesítés: a szerző holnap reggel, Cloudflare-hozzáféréssel rendelkező agenttel, a `agy/atadas/claude-2026-12-12-go-no-go-taichi.md` szerint.
