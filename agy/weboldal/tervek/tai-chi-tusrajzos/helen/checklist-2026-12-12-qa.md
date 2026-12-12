@@ -1,6 +1,6 @@
 # Checklist — Helen grafikai QA-ja (2026-12-12)
 
-**Állapot (2026-12-12 17:15):** a most elvégezhető 6 tétel kész; a szerző 3 döntést hozott (1. rajz jóváhagyva, nincs nagyobb kapueredeti, a mozdulatképek helye Helen javaslata szerint); Helenre vár 5 tétel (a rajzok feltöltése, elválasztók, nyitás, faállás, kapuk újrafestése). Ellenőrzés: node 51/51, Playwright 102/102, build rendben. Élesítés nem történt.
+**Állapot (2026-12-12 17:20):** Helen érvényes feladatlistája: [feladatok/2026-12-12-hatralevo-feladatok.md](feladatok/2026-12-12-hatralevo-feladatok.md). Korábban (17:15): a most elvégezhető 6 tétel kész; a szerző 3 döntést hozott (1. rajz jóváhagyva, nincs nagyobb kapueredeti, a mozdulatképek helye Helen javaslata szerint); Helenre vár 5 tétel (a rajzok feltöltése, elválasztók, nyitás, faállás, kapuk újrafestése). Ellenőrzés: node 51/51, Playwright 102/102, build rendben. Élesítés nem történt.
 
 Forrás: [Helen üzenete](beerkezo/2026-12-12-mozdulatkepek-es-qa/UZENET.md). A szerző 2026-12-12 16:03-kor szabad utat adott mindarra, ami most megvalósítható. Jelölés: `[x]` kész · `[ ]` hátravan; a felelős zárójelben.
 
@@ -16,13 +16,13 @@ Forrás: [Helen üzenete](beerkezo/2026-12-12-mozdulatkepek-es-qa/UZENET.md). A 
 ## Helenre vár
 
 - [ ] **Elválasztók**: 2–3 eltérő szürke, szárazecsetes lenyomat a mostani vektorhullámok helyett. Beépítés a rajzok után: Claude.
-- [ ] **2. mozdulatkép, nyitás**: önálló rajz.
-- [ ] **3. mozdulatkép, faállás**: önálló rajz.
+- [ ] **2. mozdulatkép, nyitás**: önálló, natív rajz, az 1.-hez igazítva (tuskör nélkül, azonos papír, alakméret, talajvonal).
+- [ ] **3. mozdulatkép, faállás**: önálló, natív rajz, az 1.-hez igazítva; mérsékelt térdhajlítás, egyenes fej, befelé néző tenyér.
 - [ ] **Hat kapu nagyobban**: nagyobb eredeti nincs, ezért újrafestés legalább 800 px szélesen, azonos kivágással, a jóváhagyott kapuk hűséges másaként.
 
 ## A szerzőre vár
 
-- [ ] **Helen rajzainak képfájljai a repóba** — *2026-12-12 17:15: a szerzőnél nincs ilyen ZIP. Helen közvetlenül a beérkező mappájába tölti fel a rajzokat (Helenre vár).*
+- [x] **Helen rajzainak képfájljai a repóba** — *17:20: a szerző feltöltötte a ZIP-et; a fájlok változatlanul: `beerkezo/2026-12-12-mozdulatkepek-kepek/`. Az 1. rajz a videó kulcskockájával összevetve: pontos.*
 - [x] **Az 1. mozdulatkép (oldalra lépés) jóváhagyása.** — *A szerző jóváhagyta (2026-12-12 17:11). Beépítés a képfájl feltöltése után.*
 - [x] **A hat kapu eredetije**: van-e nagyobb forrás, mint a `hat-kapu/jovahagyott.png` (1536×1024)? — *Nincs; a szerző nem tud nagyobb eredetiről. → Helen újrafesti.*
 - [x] **A mozdulatképek helye**: Helen javaslata — *elfogadva (2026-12-12 17:11)* — (egy egység a „Hová juthatsz el?” bevezetője és a négy állomás között; asztalon egymás mellett, mobilon kompakt sorban).
@@ -30,3 +30,9 @@ Forrás: [Helen üzenete](beerkezo/2026-12-12-mozdulatkepek-es-qa/UZENET.md). A 
 ## Rögzített, védett elemek (nem változnak)
 
 Nyitókép-figura · „Jövök” gomb grafikája · Georgia (egyenes számjegyek: Gelasio) · papír #F7F3EA · tus #292824 · vörös #AA1804 (a festett grafikák saját tónusai érintetlenek).
+
+## Beépítés (Claude), a rajzok után
+
+- [ ] A három mozdulatkép beépítése a „Hová juthatsz el?” bevezetője és a négy állomás közé; asztalon egymás mellett, mobilon kompakt sorban. Az 1. rajz egymagában nem kerül ki: a hármas egység a 2. és 3. végleges rajzzal együtt kerül be.
+- [ ] Az elválasztók beépítése.
+- [ ] Az újrafestett kapuk cseréje.

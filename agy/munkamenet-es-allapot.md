@@ -792,3 +792,9 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - Három kincs: Qi erősebb tónus, Shen hold és köd lágyítva (szögletes, kockás ködszél javítva), 800 px, 119/186/196 KB; mobilon tömörebb (1879 → 1417 px).
 - Helen új feladata: `helen/feladatok/2026-12-12-valasz-es-kovetkezo-feladatok.md` (elválasztók elsőként).
 - Ellenőrzés: node 51/51, Playwright 102/102, build rendben. Nem élesítés.
+
+### 2026-12-12 17:20 — Claude: Helen képfájljai a repóban, hátralevő feladatlista
+
+- Helen ZIP-je (a szerzőtől) változatlanul: `helen/beerkezo/2026-12-12-mozdulatkepek-kepek/` (1. rajz jóváhagyva, 2–3. tervezet, QA-képernyőképek).
+- Helen érvényes listája: `helen/feladatok/2026-12-12-hatralevo-feladatok.md` (elválasztók; nyitás és faállás natív rajza az 1.-hez igazítva, tuskör nélkül; kapuk újrafestése ≥800 px).
+- A mozdulatképek hármas egységként kerülnek be, a 2–3. végleges rajz után; az 1. egymagában nem.

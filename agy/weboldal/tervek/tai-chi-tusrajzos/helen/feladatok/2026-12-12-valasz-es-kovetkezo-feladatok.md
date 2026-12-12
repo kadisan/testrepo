@@ -43,6 +43,8 @@ Köszönjük még egyszer!
 ## Kiegészítés — 2026-12-12 17:15 (Sándor döntései)
 
 - **Az 1. mozdulatkép (oldalra lépés) jóváhagyva.** Köszönjük!
-- **Kérjük a rajzokat közvetlenül ide**, egy új mappába: `../beerkezo/2026-12-12-mozdulatkepek-kepek/`. Legalább az 1. rajz PNG-jét (és WebP-jét, ha van), hogy beépíthessük; a 2. és 3. tervezetet is ide tedd, a „tervezet” szóval a fájlnévben. Sándornál nincs belőlük ZIP.
+- ~~Kérjük a rajzokat közvetlenül ide.~~ **Tárgytalan (17:20):** a ZIP megérkezett Sándortól, a fájlok itt vannak: `../beerkezo/2026-12-12-mozdulatkepek-kepek/`.
 - **A hat kapunak nincs nagyobb eredetije**, így a 3. pont él: kérjük az újrafestést, legalább 800 px szélesen kapunként, azonos kivágással, a jóváhagyott kapuk hűséges másaként (a lap: `../../hat-kapu/jovahagyott.png`). Sorrendben az elválasztók után.
 - **A mozdulatképek helye a te javaslatod:** egy egység a „Hová juthatsz el?” bevezetője és a négy állomás között; asztalon három egymás mellett, mobilon kompakt sorban. A rajzokat ehhez igazítsd: mindhárom azonos 4:5 arányban, a figura hasonló méretben.
+
+**Az érvényes, összefoglaló lista:** [2026-12-12-hatralevo-feladatok.md](2026-12-12-hatralevo-feladatok.md).
