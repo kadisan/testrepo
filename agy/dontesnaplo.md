@@ -459,3 +459,7 @@ A szerző jóváhagyta az új tusrajzos figurát: a „Kapd el a madár tollát�
 ### 2026-12-12 — Tai Chi-oldal: egy betű az egész oldalon; hat kapu jóváhagyva
 
 A szerző a hat kaput (grafika, kapumondatok, rámutatásos kiemelés és halványítás) jóváhagyta; a rámutatásos animáció megőrzendő. Kérés: a kinyíló rész betűje legyen összhangban az egész oldallal, olvasható legyen, és ne „AI-szagú” tipikus betű. Döntés: a `/tai-chi/` oldalon mindenhol a már jóváhagyott Georgia (tartalék: Noto Serif), a rendszerbetű (system-ui / Segoe / Roboto) kikerül.
+
+### 2026-12-12 — A három kincs: a hat kapu elve, négy szöveges javítás
+
+A szerző kérése: a kincsek grafikája ne szabályos körben álljon („mintha periszkópon nézném”), hanem a hat kapu elvét kövesse. Megvalósítás: a hat kapu saját, kézzel festett tusívei a kincsképek köré tekerve, lágy és szabálytalan kifutás, a gépi kör és kör alakú vágás megszűnt. Jóváhagyott szövegek: bevezető „A kínai hagyomány három, egymást tápláló kincsről beszél. A Tai Chi gyakorlása mindhármat érinti.”; Qi: „Erőlködés nélküli erő.”; Shen neve „Szellem” („Figyelem és tudat.” marad); súgó: „Mutass rá egy képre, vagy kattints rá.” / érintőképernyőn „Koppints egy képre.”, nagyobb betűvel.

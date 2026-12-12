@@ -755,3 +755,9 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - `teljes-oldal/osszefuz.py`: új `egyseges_betu()` lépés; a generált oldalon nincs rendszerbetű (assert őrzi). Egészség kapu: ismétlődő mondatrész törölve.
 - Ellenőrzés: node 51/51, Playwright 102/102, build rendben; számított betű minden szövegelemen a Georgia-sor (kivéve a pecsét CJK írásjegyeit).
 - Következő: dizájnátnézés, 3 kincs.
+
+### 2026-12-12 16:20 — Claude: három kincs átrajzolva
+
+- Új kincsképek (`harom-kincs/kepkeszites/`: a kapuk tusíveiből, átlátszó alapon; darabonként 100–135 KB). CSS: gépi kör és körvágás ki, fókuszjelzés pótolva, a súgó a készülékhez igazodik. Négy szöveges javítás (lásd döntésnapló).
+- Ellenőrzés: node 51/51, Playwright 102/102, build rendben.
+- Következő: dizájnátnézés, „Hová juthatsz el?”.
