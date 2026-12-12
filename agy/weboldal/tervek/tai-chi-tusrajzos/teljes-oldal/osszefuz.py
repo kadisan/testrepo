@@ -270,7 +270,10 @@ HEAD = """<meta charset="UTF-8" />
 <meta property="og:type" content="website" />
 <link rel="canonical" href="https://sarkadisandor.hu/tai-chi/" />
 <meta property="og:url" content="https://sarkadisandor.hu/tai-chi/" />
-<meta property="og:image" content="https://sarkadisandor.hu/images/taichi/sarkadi-sandor-tai-chi-kert-szeles.webp" />
+<meta property="og:image" content="https://sarkadisandor.hu/images/tai-chi/tus/megosztas-tengely-es-tempo.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Tusrajzos Tai Chi-figura és a felirat: Találj vissza a saját ritmusodhoz." />
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -341,7 +344,7 @@ def extract_images(text):
         return f"/images/tai-chi/tus/{name}"
     text = re.sub(r"data:(image/[\w+.-]+);base64,([A-Za-z0-9+/=]+)", repl, text)
     for old in IMG_DIR.iterdir():
-        if old.name not in keep:
+        if old.name not in keep and not old.name.startswith("megosztas-"):
             old.unlink()
     return text
 

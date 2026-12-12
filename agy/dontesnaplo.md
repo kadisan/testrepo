@@ -444,3 +444,10 @@ A szerző döntése: a `/tai-chi/` oldal a tusrajzos „Tengely és tempó”. A
 ### 2026. december 12., 13:50 — az óra hossza
 
 A Kesztyűgyárban az óra 60 perces, igény szerint tovább is tarthat. A szerző szerint az igazi flow-élményhez legalább 60 percet érdemes ezzel a mozgásformával tölteni. (A régi oldal „90 perc” adata téves volt.)
+
+### 2026. december 12., 14:06 — díjkommunikáció és megosztási kép
+
+- **Nincs piaci óradíj az oldalon.** Az „5–6 000 Ft” viszonyítás kimarad: piackutatás nélkül nem vállalható (lehet, hogy ma már 8 000 Ft), és a szerző nem óradíjas modellben gondolkodik.
+- **Irány: bérlet és előfizetés, értékalapú viszonyítással.** Egy kipróbálható óra (a Kesztyűgyárban ingyenes, önkéntes adománnyal), utána bérlet vagy előfizetés. A díjat nem óraárként, hanem viszonyítva kell megmutatni, például „egy tankolás áráért egy hónapig gyakorolhatsz”, vagy annyiért, amennyit egy szülő havonta a gyereke karateedzéséért fizet. Ez addig nem kerül az oldalra, amíg a bérlet ára és feltételei nincsenek eldöntve.
+- **Teendő:** piackutatás a budapesti Tai Chi- és hasonló mozgásórák óradíjairól és bérleteiről, viszonyításnak az óradíjas modellt is felmérve.
+- **Megosztási kép:** a tusrajzos nyitókép, nem a kerti fotó. Ideiglenes kivágás: `public/images/tai-chi/tus/megosztas-tengely-es-tempo.jpg`; a dizájnmunka során finomodik.

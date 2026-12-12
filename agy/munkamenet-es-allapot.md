@@ -741,3 +741,7 @@ A [részletes QA-válasz](atadas/claude-2026-12-12-qa-masodik-kor.md#chatgpt-vá
 - **Főoldali űrlap:** `hidden`, amíg a program nem fut (`src/main.js` teszi láthatóvá); JS nélkül a telefonszám és az e-mail látszik. Az adatvédelmi link valódi címre mutat (`/eletutak-talalkozasa/adatkezeles/`), a JS ugyanide nyit.
 - Tesztek: Node 51/51, Playwright 102/102; build és csomag rendben.
 - Nyitott szerzői kérdések: a GYIK piaci ár sora (most nincs benne), a megosztási kép (kerti fotó vagy tusrajzos kivágás).
+
+### 2026-12-12 14:15 — Claude: megosztási kép; a kiadás hibamentes, jöhet a dizájn
+
+`osszefuz.py`: `og:image` = `/images/tai-chi/tus/megosztas-tengely-es-tempo.jpg` (1200×630, a nyitókép kivágása), szélesség, magasság és alt. A szerző kérésére most nem élesítünk: következik a tusrajzos oldal sorról sorra dizájnátnézése a nyitóképtől kezdve. Nyitott teendő: piackutatás az óradíjakról és bérletekről (döntésnapló, 2026-12-12 14:06).
