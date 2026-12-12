@@ -290,8 +290,29 @@ def egyseges_szin(text):
         text = text.replace(regi, VOROS_SOTET)
     return text
 
+# Elválasztó (2026-12-12): Helen szárazecsetes vonása (a szerző választása) a
+# gépi vektorhullámok helyett; minden második tükrözve. Forrás: eredeti-grafika/.
+ELV_URI = "data:image/webp;base64," + _b64.b64encode((CTA_DIR / "tengely-es-tempo-elvalaszto-1-760.webp").read_bytes()).decode()
+ELV_SRCSET = "/images/tai-chi/tengely-es-tempo-elvalaszto-1-760.webp 760w, /images/tai-chi/tengely-es-tempo-elvalaszto-1-1460.webp 1460w"
+def elvalasztok(text):
+    n = 0
+    def repl(m):
+        nonlocal n
+        n += 1
+        tukor = " tukor" if n % 2 == 0 else ""
+        return (f'<div class="transition wave-transition ecset-elvalaszto{tukor}" aria-hidden="true">'
+                f'<img src="{ELV_URI}" alt="" width="2172" height="158" decoding="async" loading="lazy"></div>')
+    text = re.sub(r'<div class="transition wave-transition"[^>]*>\s*<svg.*?</svg>\s*</div>', repl, text, flags=re.S)
+    assert n >= 5, n
+    text = text.replace("</style>", """
+.s-v5 .ecset-elvalaszto{padding:6px 0}
+.s-v5 .ecset-elvalaszto img{display:block;width:100%;height:auto;opacity:.78}
+.s-v5 .ecset-elvalaszto.tukor img{transform:scaleX(-1)}
+</style>""", 1)
+    return text
+
 assert html.count('id="preview"') == 1
-html = egyseges_szin(jovok_gomb(egyseges_betu(html)))
+html = elvalasztok(egyseges_szin(jovok_gomb(egyseges_betu(html))))
 OUT.write_text(html, encoding="utf-8")
 print(f"{OUT.name}: {OUT.stat().st_size // 1024} KB")
 
@@ -413,6 +434,7 @@ assert n == 1, "a próbaűrlap cseréje nem sikerült"
 site, n = re.subn(r'<script type="module">.*?</script>', '<script type="module" src="/src/taichi-tus.js"></script>', site, count=1, flags=re.S)
 assert n == 1, "a próbaszkript cseréje nem sikerült"
 site = site.replace("</main>", FOOTER.join(['<div class="s-v5">', "</div>"]) + "</main>", 1)
+site = site.replace(f'src="{ELV_URI}"', f'src="/images/tai-chi/tengely-es-tempo-elvalaszto-1-760.webp" srcset="{ELV_SRCSET}" sizes="(max-width: 780px) 100vw, 730px"')
 site = site.replace(f'src="{CTA_URI}"', f'src="/images/tai-chi/tengely-es-tempo-cta-jovok-720.webp" srcset="{CTA_SRCSET}" sizes="250px"')
 site = extract_images(site)
 _visible = re.sub(r"<(style|script)[^>]*>.*?</\1>", "", site, flags=re.S)

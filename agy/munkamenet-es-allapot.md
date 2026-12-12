@@ -809,3 +809,8 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 
 - `helen/feladatok/2026-12-12-este-a-te-reszed.md` (érvényes): 1) az elválasztó és az új faállás fájljainak feltöltése a `beerkezo/2026-12-12-elvalaszto-es-faallas/` mappába (most ez akadályozza a beépítést); 2) nyitás és faállás végleges rajza az 1. mintájára (arc, életkor, ruha, tuskör nélkül, natív felbontás) — utómunka.
 - Következő (Claude): az elválasztó beépítése a feltöltés után. Élesítés: a szerző holnap reggel, Cloudflare-hozzáféréssel rendelkező agenttel, a `agy/atadas/claude-2026-12-12-go-no-go-taichi.md` szerint.
+
+### 2026-12-12 18:35 — Claude: Helen elválasztója beépítve
+
+- A gépi vektorhullámok (5 db) helyén Helen szárazecsetes vonása (`eredeti-grafika/tengely-es-tempo-elvalaszto-1.png`; web: `public/images/tai-chi/tengely-es-tempo-elvalaszto-1-760/1460.webp`), minden második tükrözve. `osszefuz.py`: `elvalasztok()`.
+- Ellenőrzés: node 51/51, Playwright 102/102, build rendben. A szerző vizuális jóváhagyására vár; utána élesítés a go/no-go szerint.

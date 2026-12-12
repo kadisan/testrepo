@@ -39,5 +39,5 @@ Nyitókép-figura · „Jövök” gomb grafikája · Georgia (egyenes számjegy
 ## Beépítés (Claude), a rajzok után
 
 - [ ] A három mozdulatkép beépítése a „Hová juthatsz el?” bevezetője és a négy állomás közé; asztalon egymás mellett, mobilon kompakt sorban. Az 1. rajz egymagában nem kerül ki: a hármas egység a 2. és 3. végleges rajzzal együtt kerül be.
-- [ ] A kiválasztott elválasztó beépítése a vektorhullámok helyére (Claude, a feltöltés után).
+- [x] A kiválasztott elválasztó beépítése a vektorhullámok helyére (Claude) — *18:35: mind az öt elválasztó cserélve; minden második tükrözve (CSS, visszavonható); 760/1460 px WebP, 18/53 KB.*
 - [x] Hat kapu: a meglévő jóváhagyott grafikák maradnak, nincs csere.
