@@ -239,13 +239,25 @@ html = f"""<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name
 
 # Egységes betű (szerzői kérés, 2026-12-12): az egész oldal a jóváhagyott
 # Georgiát használja, a rendszerbetű (system-ui / Segoe / Roboto) kikerül.
-SERIF_STACK = "Georgia,'Noto Serif','Times New Roman',serif"
+SERIF_STACK = "Szamjegy,Georgia,'Noto Serif','Times New Roman',serif"
+# Egyenes számjegyek (2026-12-12): a Georgia számjegyei „lógók” (old-style), és
+# nincs kapcsolójuk. A tíz számjegyet a Gelasio (OFL, a Georgia méretpárja)
+# egyenes számjegyei adják; a betűk Georgiák maradnak. Forrás: public/fonts/.
+import base64 as _b64f
+_FONTS = HERE.parents[4] / "public" / "fonts"
+def _ff(fajl, stilus):
+    uri = "data:font/woff2;base64," + _b64f.b64encode((_FONTS / fajl).read_bytes()).decode()
+    return ("@font-face{font-family:Szamjegy;src:url(" + uri + ") format('woff2');font-style:" + stilus +
+            ";font-weight:400 700;font-display:swap;unicode-range:U+0030-0039}")
+SZAMJEGY_CSS = _ff("szamjegy-gelasio.woff2", "normal") + _ff("szamjegy-gelasio-dolt.woff2", "italic")
 def egyseges_betu(text):
     text = text.replace("--sans:system-ui,-apple-system,'Segoe UI',sans-serif", "--sans:" + SERIF_STACK)
     text = re.sub(r"--serif:Georgia,'Times New Roman',serif", "--serif:" + SERIF_STACK, text)
     text = re.sub(r"system-ui(,[-\w' ]+)*?,sans-serif", SERIF_STACK, text)
     text = re.sub(r"Georgia,'Noto Serif',serif|Georgia,'Times New Roman',serif|Georgia,serif(?=[;}'\"])", SERIF_STACK, text)
     assert "system-ui" not in text and "Segoe" not in text, "rendszerbetű maradt"
+    if "@font-face{font-family:Szamjegy" not in text:
+        text = text.replace("<style>", "<style>" + SZAMJEGY_CSS, 1)
     return text
 
 # „Jövök” gomb: a szerző jóváhagyott grafikája (2026-12-12), eredeti arányban,
