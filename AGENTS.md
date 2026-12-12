@@ -31,6 +31,7 @@ A szerző kérése (2026-12-02): mindkét agent ugyanúgy dolgozzon vele. Részl
 - Kevés kérdés: dönts ésszerűen, és egy sorban írd le, mit feltételeztél.
 - Hierarchia: a `sarkadisandor.hu` a főoldal; saját aloldalai a `/tai-chi/` („Tengely és tempó”) és az `/eletutak-talalkozasa/` (minden két-háromnapos, más településre vitt út). A `zarandoklat.com` és a `fakbolcsessege.com` külön weboldal, új lapon nyílik, külön jelölés nélkül.
 - Új feliratot ne írj észrevétlenül: sorold fel az átadásban jóváhagyásra.
+- **Helen, a szerző grafikusa** (2026-12-12): állandó helye `agy/weboldal/tervek/tai-chi-tusrajzos/helen/`. Grafikai munka előtt olvasd el a `naplo.md`-t és a `beerkezo/` legújabb `UZENET.md`-jét. Helen anyaga szakmai javaslat, a jóváhagyás a szerzőé; az eredeti fájljait ne írd felül. Részletek: a mappa `README.md`-je.
 
 ## Kiegészítők
 

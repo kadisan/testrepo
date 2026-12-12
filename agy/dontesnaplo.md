@@ -471,3 +471,7 @@ A szerző a három kincs új grafikáját jóváhagyta. Átadta a „Jövök” 
 ### 2026-12-12 — Mozdulatképek és Helen grafikai feladata
 
 A szerző kérése: a legfrissebb videóból (3781, Drive `VID_20261212_150209.mp4`) alternatív tusrajzos mozgásképek készüljenek a „Hová juthatsz el?” blokkhoz. Három mozdulat: oldalra lépés súlyáthelyezéssel, nyitás, faállás. Felhasználásuk (állomásonként vagy a tematikák megkülönböztetésére) a rajzok láttán dől el. A rajzokat és a következő grafikai ellenőrzést Helen, a szerző grafikusa kapja.
+
+### 2026-12-12 — Helen műhelye a repóban
+
+A szerző kérése: Helen, a grafikusa állandó helyet kap a repóban, amelyet bármelyik agent elolvas, és amely most elsősorban Claude tájékoztatására szolgál. A szerző értékelése szerint Helen anyaga szakmailag kiemelkedő. Hely: `agy/weboldal/tervek/tai-chi-tusrajzos/helen/`.

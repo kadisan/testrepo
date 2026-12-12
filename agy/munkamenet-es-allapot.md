@@ -772,10 +772,15 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 ### 2026-12-12 17:10 — Claude: mozdulatreferenciák, Helen feladata, „Hová juthatsz el?” átnézés
 
 - `mozdulat-referenciak/2026-12-12-video-3781/`: kulcskockák (10,25 / 13,75 / 18,5 mp) és fázissorok, README időkódokkal.
-- `helen/feladat-2026-12-12.md`: A) három tusrajz (4:5, ≥1600 px, PNG+WebP, #F7F3EA, #AA1804), B) grafikai ellenőrzés (kapuképek felbontása, kincsívek, vörös, hullámok, megosztási kép, mobil). Továbbküldhető csomag a szerzőnél.
+- `helen/feladatok/2026-12-12-mozdulatkepek-es-ellenorzes.md`: A) három tusrajz (4:5, ≥1600 px, PNG+WebP, #F7F3EA, #AA1804), B) grafikai ellenőrzés (kapuképek felbontása, kincsívek, vörös, hullámok, megosztási kép, mobil). Továbbküldhető csomag a szerzőnél.
 - A „Hová juthatsz el?” szövegjavaslatai a szerző jóváhagyására várnak.
 
 ### 2026-12-12 17:30 — Claude: egyenes számjegyek a Tai Chi-oldalon
 
 - A Georgia számjegyei „lógók” (old-style), és nincs kapcsolójuk; a „10:30”, „60 PERC”, „15.” egyenetlen és apró volt. Megoldás: a tíz számjegyet a Gelasio (OFL, a Georgia méretpárja) egyenes számjegyei adják (`public/fonts/szamjegy-gelasio*.woff2`, 5–5 KB, `unicode-range` csak 0–9, a sorrendben a Georgia előtt), a betűk Georgiák maradnak. `osszefuz.py`: `SZAMJEGY_CSS`, beágyazva.
 - Ellenőrzés: Gelasio-val mint Georgia-helyettesítővel előtte/utána kép; node 51/51, Playwright 102/102, build rendben.
+
+### 2026-12-12 17:45 — Claude: Helen műhelye
+
+- A szerző kérésére állandó hely Helennek: `agy/weboldal/tervek/tai-chi-tusrajzos/helen/` (README agenteknek, `beerkezo/` dátumozott átadásokkal és `UZENET.md`-vel, `feladatok/`, `naplo.md`). A 12-i feladat átkerült a `feladatok/` mappába. `AGENTS.md`: hivatkozás a „Munka a szerzővel” részben.
+- Következő: Helen első anyagát a `beerkezo/` mappába tenni, ha megérkezik.
