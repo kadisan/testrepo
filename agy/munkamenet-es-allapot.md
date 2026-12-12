@@ -768,3 +768,9 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - `osszefuz.py`: `jovok_gomb()` és `egyseges_szin()` lépés.
 - Ellenőrzés: node 51/51, Playwright 102/102, build rendben; a gombok neve „Jövök – jelentkezés”.
 - Következő: dizájnátnézés, „Hová juthatsz el?”.
+
+### 2026-12-12 17:10 — Claude: mozdulatreferenciák, Helen feladata, „Hová juthatsz el?” átnézés
+
+- `mozdulat-referenciak/2026-12-12-video-3781/`: kulcskockák (10,25 / 13,75 / 18,5 mp) és fázissorok, README időkódokkal.
+- `helen/feladat-2026-12-12.md`: A) három tusrajz (4:5, ≥1600 px, PNG+WebP, #F7F3EA, #AA1804), B) grafikai ellenőrzés (kapuképek felbontása, kincsívek, vörös, hullámok, megosztási kép, mobil). Továbbküldhető csomag a szerzőnél.
+- A „Hová juthatsz el?” szövegjavaslatai a szerző jóváhagyására várnak.

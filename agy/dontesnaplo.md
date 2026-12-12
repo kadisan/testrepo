@@ -467,3 +467,7 @@ A szerző kérése: a kincsek grafikája ne szabályos körben álljon („minth
 ### 2026-12-12 — „Jövök” gomb: a szerző grafikája; a Tai Chi-oldal vöröse #AA1804
 
 A szerző a három kincs új grafikáját jóváhagyta. Átadta a „Jövök” gomb végleges grafikáját (PNG és WebP, 2167×726, „mintaértékű”). Szabályok: a WebP kerül a weboldalra, a PNG az eredeti grafikai anyagok közé (`agy/weboldal/tervek/tai-chi-tusrajzos/eredeti-grafika/`); az eredeti képarány változatlan; nincs CSS-árnyék, keret vagy további felirat; akadálymentes megnevezés: „Jövök – jelentkezés”. A szerző kérésére a színkódot a grafika mély vöröséhez igazítottuk: a Tai Chi-oldal vöröse #AA1804 (a korábbi #BA2A16 és rokon árnyalatai helyett), rámutatásra #8C1303.
+
+### 2026-12-12 — Mozdulatképek és Helen grafikai feladata
+
+A szerző kérése: a legfrissebb videóból (3781, Drive `VID_20261212_150209.mp4`) alternatív tusrajzos mozgásképek készüljenek a „Hová juthatsz el?” blokkhoz. Három mozdulat: oldalra lépés súlyáthelyezéssel, nyitás, faállás. Felhasználásuk (állomásonként vagy a tematikák megkülönböztetésére) a rajzok láttán dől el. A rajzokat és a következő grafikai ellenőrzést Helen, a szerző grafikusa kapja.
