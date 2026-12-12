@@ -23,12 +23,12 @@ test('Tai Chi shows the practical facts immediately and asks only class-related 
   await page.setViewportSize({width:390,height:844}); await page.goto('/tai-chi/');
   await expect(page.locator('.quick-facts')).toBeInViewport();
   await expect(page.locator('.quick-facts')).toContainText('10:30-tól');
-  await expect(page.locator('.quick-facts')).toContainText('Adomány alapú');
+  await expect(page.locator('.quick-facts')).toContainText('Ingyenes, önkéntes adomány');
   await expect(page.locator('form [name=last_20km],form [name=call_window],form [name=silence_view]')).toHaveCount(0);
   await page.locator('[name=class_date]').fill('2026-11-19');
   await page.locator('.submit-button').click();
   await expect(page.locator('[name=class_date]')).toHaveAttribute('aria-invalid','true');
-  await expect(page.getByRole('status')).toContainText('szerdán');
+  await expect(page.getByRole('status')).toContainText('szerdát');
 });
 
 test('a class handoff contains the chosen Wednesday and never reports an unconfirmed submission', async ({page}) => {

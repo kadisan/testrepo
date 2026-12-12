@@ -1,6 +1,8 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {budapestToday, nextWednesday, validClassDate, validOtherTime, taiChiPrefilledUrl} from '../src/taichi-form.js';
+import {budapestToday, nextWednesday, validClassDate, validOtherTime, szunetOka, taiChiPrefilledUrl} from '../src/taichi-form.js';
+import {SZUNETEK} from '../src/taichi-naptar.js';
+import {szunetek as tervSzunetek} from '../agy/weboldal/tervek/tai-chi-tusrajzos/fejlesztes-v5/join-core.mjs';
 
 test('class dates use the Budapest calendar and keep Wednesdays across month/year boundaries', () => {
   assert.equal(budapestToday(new Date('2026-11-11T23:30:00Z')), '2026-11-12');
@@ -45,4 +47,19 @@ test('another preferred time goes to the Google handoff without a Wednesday date
   assert.equal(validOtherTime('ab'), false);
   assert.equal(validOtherTime('szombat délelőtt'), true);
   assert.throws(() => taiChiPrefilledUrl(config, {...values, other_time:''}, '2026-11-12'));
+});
+
+test('the break calendar is skipped: no class offered or accepted between Dec 16 and Jan 5', () => {
+  assert.equal(nextWednesday('2026-12-12'), '2027-01-06');
+  assert.equal(validClassDate('2026-12-16', '2026-12-12'), false);
+  assert.equal(validClassDate('2026-12-30', '2026-12-12'), false);
+  assert.equal(validClassDate('2027-01-06', '2026-12-12'), true);
+  assert.equal(szunetOka('2026-12-23'), 'téli szünet');
+  assert.equal(szunetOka('2027-01-06'), '');
+  const sajat = [{tol:'2027-02-10', ig:'2027-02-10', ok:'a terem foglalt'}];
+  assert.equal(nextWednesday('2027-02-08', sajat), '2027-02-17');
+});
+
+test('the live form and the brush-ink plan use the same break list', () => {
+  assert.deepEqual(tervSzunetek(), SZUNETEK);
 });

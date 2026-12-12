@@ -1,7 +1,13 @@
+// A kesztyűgyári szerdai órák szünetei — a src/taichi-naptar.js MÁSOLATA.
+// Ha ott változik, itt is írd át; a tests/taichi-form.test.js figyeli az egyezést.
+export function szunetek(){return [
+ {tol:'2026-12-16',ig:'2027-01-05',ok:'téli szünet'},
+];}
+export function szunetOka(value){return (szunetek().find(sz=>value>=sz.tol&&value<=sz.ig)||{}).ok||"";}
 export function validateJoin(raw,today){
  const d=Object.fromEntries(Object.entries(raw).map(([k,v])=>[k,typeof v==="string"?v.trim():v])),errors={};
- if(!["kesztyugyar","elsewhere"].includes(d.place))errors.place="Válassz helyszínt.";
- if(d.place==="kesztyugyar"){const day=new Date((d.date||"")+"T12:00:00Z");if(!/^\d{4}-\d{2}-\d{2}$/.test(d.date||"")||!Number.isFinite(day.getTime())||day.toISOString().slice(0,10)!==d.date||d.date<today||day.getUTCDay()!==3)errors.date="Mai vagy későbbi szerdát válassz.";}
+ if(!["kesztyugyar","elsewhere"].includes(d.place))errors.place="Válaszd ki, hol és mikor gyakorolnál.";
+ if(d.place==="kesztyugyar"){const day=new Date((d.date||"")+"T12:00:00Z");if(!/^\d{4}-\d{2}-\d{2}$/.test(d.date||"")||!Number.isFinite(day.getTime())||day.toISOString().slice(0,10)!==d.date||d.date<today||day.getUTCDay()!==3)errors.date="Mai vagy későbbi szerdát válassz.";else if(szunetOka(d.date))errors.date="Ezen a szerdán nincs óra ("+szunetOka(d.date)+"). Válassz egy másik szerdát.";}
  if(d.place==="elsewhere"&&(!d.otherPlace||d.otherPlace.length>160))errors.otherPlace="Add meg a kívánt helyszínt.";
  if(d.place==="elsewhere"&&(!d.otherTime||d.otherTime.length<3||d.otherTime.length>160))errors.otherTime="Írd meg, melyik nap és napszak lenne jó.";
  if(!d.name||d.name.length>120||/[\u0000-\u001f\u007f]/.test(d.name))errors.name="Add meg a neved.";

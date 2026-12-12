@@ -1,4 +1,5 @@
 import {isConfigured, validEmail, validPhone, prefilledFormUrl} from './form.js';
+import {SZUNETEK} from './taichi-naptar.js';
 
 export function budapestToday(now = new Date()) {
   const parts = new Intl.DateTimeFormat('en-CA', {
@@ -14,16 +15,29 @@ function calendarDate(value) {
   return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value ? date : null;
 }
 
-export function nextWednesday(today = budapestToday()) {
+// Ha a nap egy szünetbe esik, a szünet okát adja vissza („téli szünet”), különben üres szöveget.
+export function szunetOka(value, szunetek = SZUNETEK) {
+  return szunetek.find(sz => value >= sz.tol && value <= sz.ig)?.ok || '';
+}
+
+// A következő szerda, amelyen tényleg van óra (a szüneteket átugorja).
+export function nextWednesday(today = budapestToday(), szunetek = SZUNETEK) {
   const date = calendarDate(today);
   if (!date) throw new Error('Érvénytelen naptári nap.');
   date.setUTCDate(date.getUTCDate() + (3 - date.getUTCDay() + 7) % 7);
+  for (let guard = 0; guard < 120 && szunetOka(date.toISOString().slice(0, 10), szunetek); guard++) {
+    date.setUTCDate(date.getUTCDate() + 7);
+  }
   return date.toISOString().slice(0, 10);
 }
 
-export function validClassDate(value, today = budapestToday()) {
+export function validClassDate(value, today = budapestToday(), szunetek = SZUNETEK) {
   const date = calendarDate(value);
-  return Boolean(date && value >= today && date.getUTCDay() === 3);
+  return Boolean(date && value >= today && date.getUTCDay() === 3 && !szunetOka(value, szunetek));
+}
+
+function hosszuNap(value) {
+  return new Intl.DateTimeFormat('hu-HU', {timeZone: 'UTC', month: 'long', day: 'numeric', weekday: 'long'}).format(calendarDate(value));
 }
 
 export function validOtherTime(value) {
@@ -43,7 +57,7 @@ export function taiChiValues(values, today = budapestToday()) {
       call_window: 'Tai Chi-órával kapcsolatos egyeztetést kérek e-mailben vagy telefonon.',
     };
   }
-  if (!validClassDate(values.class_date, today)) throw new Error('Válassz egy mai vagy későbbi szerdát.');
+  if (!validClassDate(values.class_date, today)) throw new Error('Válassz egy szerdát, amikor van óra.');
   const date = new Intl.DateTimeFormat('hu-HU', {
     timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric',
   }).format(calendarDate(values.class_date));
@@ -81,6 +95,11 @@ export function initTaiChiForm(form, config) {
   const showDate = () => {
     const chosen = calendarDate(date.value);
     const summary = form.querySelector('#class-date-summary');
+    const ok = chosen ? szunetOka(date.value) : '';
+    if (ok) {
+      summary.textContent = `Ezen a szerdán nincs óra (${ok}). A következő óra: ${hosszuNap(nextWednesday(date.value))}.`;
+      return;
+    }
     if (chosen && chosen.getUTCDay() !== 3) {
       summary.textContent = 'Az órák szerdánként vannak. Ha más nap jó neked, válaszd a „Más időpont lenne jó” lehetőséget.';
       return;
@@ -91,6 +110,8 @@ export function initTaiChiForm(form, config) {
   };
   date.addEventListener('input', showDate);
   showDate();
+  // Az űrlap csak akkor látszik, ha a program betöltődött; addig csak a telefonszám és az e-mail-cím.
+  form.hidden = false;
   form.addEventListener('submit', event => {
     event.preventDefault();
     status.textContent = '';
@@ -110,7 +131,7 @@ export function initTaiChiForm(form, config) {
     if (invalid.length) {
       invalid.forEach(element => { element.classList.add('invalid'); element.setAttribute('aria-invalid', 'true'); });
       status.textContent = invalid.includes(date)
-        ? 'Az órák szerdán vannak. Válassz egy mai vagy későbbi szerdát, vagy jelöld, hogy más időpont lenne jó.'
+        ? `Ezen a napon nincs óra. A következő óra: ${hosszuNap(nextWednesday())}. Válassz egy szerdát, amikor van óra, vagy jelöld, hogy más időpont lenne jó.`
         : invalid.includes(other)
         ? 'Írd meg, melyik nap és napszak lenne jó neked.'
         : 'Kérlek, add meg a jelölt adatokat, és jelezd, hogy kéred az órával kapcsolatos egyeztetést.';

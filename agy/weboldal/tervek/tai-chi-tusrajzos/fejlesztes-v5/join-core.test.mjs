@@ -13,6 +13,8 @@ const cases=[
 ['Hibás elérhetőség',()=>!validateJoin({...good,contact:'abc'},today).ok],
 ['Nem szerda',()=>!validateJoin({...good,date:'2026-12-10'},today).ok],
 ['Múltbeli szerda',()=>!validateJoin({...good,date:'2026-12-02'},today).ok],
+['Szünetbe eső szerda',()=>!validateJoin({...good,date:'2026-12-16'},today).ok],
+['Első szerda a szünet után',()=>validateJoin({...good,date:'2027-01-06'},today).ok],
 ['Más időpont hiányzik',()=>!validateJoin({...other,otherTime:''},today).ok],
 ['Más időpont a rekordban',()=>validateJoin(other,today).record.time==='kedd este'],
 ['Más helyszín hiányzik',()=>!validateJoin({...other,otherPlace:''},today).ok],
