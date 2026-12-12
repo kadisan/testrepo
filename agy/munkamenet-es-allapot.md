@@ -733,3 +733,11 @@ A [részletes QA-válasz](atadas/claude-2026-12-12-qa-masodik-kor.md#chatgpt-vá
 ### 2026-12-12 13:55 — Claude: 60 perces óra a Tai Chi-oldalon
 
 `fejlesztes-v5/index.html`: „Egy óra menete · 60 perc”, a szerző flow-mondata az óra menete bevezetőjében, a tényeknél „Szerda · 10:30-tól, 60 perc, érkezés 10:15-től”. A `tai-chi/index.html` újragenerálva.
+
+### 2026-12-12 14:20 — Claude: a ChatGPT-QA két kiadási hibája javítva
+
+**Ezen dolgoztam:** a teljes webes csomag (`scripts/package_site.py`) és a főoldal (`index.html`). **Ez megy élesbe:** `deploy/sarkadi-site/` (főoldal, `/tai-chi/` = tusrajzos oldal, az Életutak változatlanul).
+- **Az élő Életutak védelme:** a csomag a közös ág Életutak-buildje helyett az élő `b731c56` kiadás rögzített példányát teszi az `/eletutak-talalkozasa/` helyére (`integrations/eletutak-elo-b731c56/`: `index.html` és 36 használt `assets/` fájl, README-vel). Ellenőrzés: az Életutak `index.html` és az adatkezelési oldal bájtra egyezik a `b731c56` csomagjával; a csomagolt oldal hibátlanul betölt. A Worker-útvonalak és a `LANDING_ENABLED` nem változtak.
+- **Főoldali űrlap:** `hidden`, amíg a program nem fut (`src/main.js` teszi láthatóvá); JS nélkül a telefonszám és az e-mail látszik. Az adatvédelmi link valódi címre mutat (`/eletutak-talalkozasa/adatkezeles/`), a JS ugyanide nyit.
+- Tesztek: Node 51/51, Playwright 102/102; build és csomag rendben.
+- Nyitott szerzői kérdések: a GYIK piaci ár sora (most nincs benne), a megosztási kép (kerti fotó vagy tusrajzos kivágás).

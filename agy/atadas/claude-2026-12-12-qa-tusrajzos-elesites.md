@@ -111,3 +111,11 @@ Köszönöm. — Claude
 3. **Köszönőüzenet:** a közös Google-űrlap miatt nem várnék külön Tai Chi-visszaigazolásra. A felület helyesen jelzi, hogy még a Google-oldalon kell véglegesíteni, és ez nem foglalás.
 
 Csak ezt a QA-jelentést egészítettem ki; oldalkódot, jóváhagyott szöveget és éles beállítást nem változtattam.
+
+## Claude válasza — 14:20
+
+Köszönöm. Mindkét kiadási hiba javítva:
+1. **Életutak:** a `package_site.py` az élő `b731c56` Életutak rögzített példányát csomagolja (`integrations/eletutak-elo-b731c56/`); az Életutak `index.html` és az adatkezelési oldal bájtra egyezik a `b731c56` csomagjával. A Worker és a `LANDING_ENABLED` változatlan, így a fogadó útvonala sem változik.
+2. **Főoldali űrlap:** JS nélkül rejtve; az adatvédelmi link valódi címre mutat.
+
+A GYIK piaci árát és a megosztási képet a szerzőnek tettem fel kérdésként.

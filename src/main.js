@@ -51,4 +51,6 @@ else form.addEventListener('submit',e=>{e.preventDefault();status.classList.remo
  catch {status.textContent='Nem sikerült megnyitni az űrlapot. Az adataid ezen az oldalon megmaradtak, újra megpróbálhatod.';status.classList.add('error')}
  finally {submit.disabled=false;submit.innerHTML='Tovább a beküldéshez <span aria-hidden="true">→</span>'}
 });
+// Az űrlap csak akkor látszik, ha a program betöltődött; addig a telefonszám és az e-mail-cím érhető el (QA 2026-12-12).
+form.hidden=false;
 document.querySelector('#year').textContent=new Date().getFullYear();
