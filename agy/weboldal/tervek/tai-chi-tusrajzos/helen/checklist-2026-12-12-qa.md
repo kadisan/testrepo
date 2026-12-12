@@ -6,7 +6,7 @@
 
 Forrás: [Helen üzenete](beerkezo/2026-12-12-mozdulatkepek-es-qa/UZENET.md). A szerző 2026-12-12 16:03-kor szabad utat adott mindarra, ami most megvalósítható. Jelölés: `[x]` kész · `[ ]` hátravan; a felelős zárójelben.
 
-**Későbbi szerzői döntés (2026-12-12):** [Hat kapu lezárása](beerkezo/2026-12-12-hat-kapu-lezaras/UZENET.md); [aktuális élesítési munkasorrend](beerkezo/2026-12-12-elesites-elotti-munkarend/UZENET.md). A nyitás és faállás felülvizsgálata, valamint a kiválasztott elválasztó beépítése nem automatikus élesítési blokkoló. A fájlimport és a tényleges funkcionális QA még ellenőrizendő.
+**Későbbi szerzői döntés (2026-12-12):** [Hat kapu lezárása](beerkezo/2026-12-12-hat-kapu-lezaras/UZENET.md); [aktuális élesítési munkasorrend](beerkezo/2026-12-12-elesites-elotti-munkarend/UZENET.md). A nyitás és faállás felülvizsgálata, valamint a kiválasztott elválasztó beépítése nem automatikus élesítési blokkoló. A két hiányzó PNG importja megtörtént; a funkcionális QA korábban elkészült, a beépítés után az új buildet ellenőrizni kell.
 
 ## Most elvégezhető (Claude)
 
@@ -20,7 +20,7 @@ Forrás: [Helen üzenete](beerkezo/2026-12-12-mozdulatkepek-es-qa/UZENET.md). A 
 ## Helenre vár
 
 - [x] **Elválasztó kiválasztva** (a szerző az elsőt választotta; több nem kell).
-- [ ] **Az elválasztó és az új faállás fájljainak feltöltése** a `beerkezo/2026-12-12-elvalaszto-es-faallas/` mappába (Helen) — *ez akadályozza a beépítést.*
+- [x] **Az elválasztó és az új faállás eredeti PNG-fájljainak feltöltése** — [átadás](beerkezo/2026-12-12-elvalaszto-es-faallas/UZENET.md). A két eredeti Git blob SHA ellenőrizve. Claude beépítheti az elválasztót; a faállás tervezet.
 - [ ] **2. mozdulatkép, nyitás**: végleges, natív rajz az 1. mintájára — ugyanaz az arc és életkor (őszülő szakáll), ruha, tuskör nélkül, azonos lépték. Utómunka, nem blokkoló.
 - [ ] **3. mozdulatkép, faállás**: végleges, natív rajz az 1. mintájára (arc, életkor, ruha — mandaringallér nélkül); mérsékelt térdhajlítás, egyenes fej, befelé néző tenyér. Utómunka, nem blokkoló.
 - [x] **Hat kapu — művészeti feladat lezárva**: a szerző megerősítette a meglévő képek jóváhagyását. Újrafestés nem szükséges az élesítéshez; opcionális technikai utómunka csak igazolt igény esetén.
