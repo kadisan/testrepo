@@ -94,7 +94,7 @@ export function renderConversionLanding() {
 
   <section class="et-section et-guide" id="kiserod" aria-labelledby="et-guide-title"><div class="et-shell et-guide-grid">
     <figure class="et-portrait">${photo('sarkadi-sandor-fatronk-portre.webp', 'Sarkadi Sándor portréja fekete polárfelsőben, fatörzs előtt', 1122, 1402, 'loading="lazy"')}<figcaption>SARKADI SÁNDOR <span>Találkozunk az ösvényen.</span></figcaption></figure>
-    <div class="et-guide-copy et-scene-heading"><p class="et-kicker">AKI AZ ÚTON KÍSÉR</p><h2 id="et-guide-title">Sarkadi Sándor vagyok.</h2><p class="et-large">2014-ben résztvevőként indultam.<br> 2015 óta másokat is kísérek.</p><p>Zarándokkísérőként, Integral Tai Chi Flow-oktatóként és minősített erdei jelenlét-vezetőként dolgozom.</p><p>A személyes hátterem keresztény gyökerű. Ezeken a hétvégéken nincs külön vallásos programelem; felekezettől függetlenül várlak.</p>${call('Beszélgetnék Sándorral', 'et-button-outline')}</div>
+    <div class="et-guide-copy et-scene-heading"><p class="et-kicker">AKI AZ ÚTON KÍSÉR</p><h2 id="et-guide-title">Sarkadi Sándor vagyok.</h2><p class="et-large">2014-ben résztvevőként indultam.<br> 2015 óta másokat is kísérek.</p><p>Zarándokkísérőként, integrál szemléletű Tai Chi Flow-oktatóként és minősített erdei jelenlét-vezetőként dolgozom.</p><p>A személyes hátterem keresztény gyökerű. Ezeken a hétvégéken nincs külön vallásos programelem; felekezettől függetlenül várlak.</p>${call('Beszélgetnék Sándorral', 'et-button-outline')}</div>
   </div></section>
 
   <section class="et-section et-prices" id="reszvetel" aria-labelledby="et-prices-title"><div class="et-shell">
