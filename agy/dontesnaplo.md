@@ -455,3 +455,7 @@ A Kesztyűgyárban az óra 60 perces, igény szerint tovább is tarthat. A szerz
 ### 2026. december 12., 14:59 — új nyitóképfigura; a nyitókép kész
 
 A szerző jóváhagyta az új tusrajzos figurát: a „Kapd el a madár tollát” visszahúzó szakasza, a súly a hátsó lábon, a hátsó kéz köldökmagasságban. A szerző két videója alapján készült (2026-12-12). A képalkotó kitalált írásjegyes pecsétje helyén a valódi 中軸節奏 pecsét van, a papír színe a lap színéhez igazítva. A nyitókép ezzel kész. Későbbi feladat: a „Jövök” vörös tusvonása.
+
+### 2026-12-12 — Tai Chi-oldal: egy betű az egész oldalon; hat kapu jóváhagyva
+
+A szerző a hat kaput (grafika, kapumondatok, rámutatásos kiemelés és halványítás) jóváhagyta; a rámutatásos animáció megőrzendő. Kérés: a kinyíló rész betűje legyen összhangban az egész oldallal, olvasható legyen, és ne „AI-szagú” tipikus betű. Döntés: a `/tai-chi/` oldalon mindenhol a már jóváhagyott Georgia (tartalék: Noto Serif), a rendszerbetű (system-ui / Segoe / Roboto) kikerül.

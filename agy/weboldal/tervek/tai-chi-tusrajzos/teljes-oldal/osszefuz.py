@@ -237,7 +237,19 @@ html = f"""<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name
 </script>
 </body></html>"""
 
+# Egységes betű (szerzői kérés, 2026-12-12): az egész oldal a jóváhagyott
+# Georgiát használja, a rendszerbetű (system-ui / Segoe / Roboto) kikerül.
+SERIF_STACK = "Georgia,'Noto Serif','Times New Roman',serif"
+def egyseges_betu(text):
+    text = text.replace("--sans:system-ui,-apple-system,'Segoe UI',sans-serif", "--sans:" + SERIF_STACK)
+    text = re.sub(r"--serif:Georgia,'Times New Roman',serif", "--serif:" + SERIF_STACK, text)
+    text = re.sub(r"system-ui(,[-\w' ]+)*?,sans-serif", SERIF_STACK, text)
+    text = re.sub(r"Georgia,'Noto Serif',serif|Georgia,'Times New Roman',serif|Georgia,serif(?=[;}'\"])", SERIF_STACK, text)
+    assert "system-ui" not in text and "Segoe" not in text, "rendszerbetű maradt"
+    return text
+
 assert html.count('id="preview"') == 1
+html = egyseges_betu(html)
 OUT.write_text(html, encoding="utf-8")
 print(f"{OUT.name}: {OUT.stat().st_size // 1024} KB")
 
@@ -363,5 +375,6 @@ site = extract_images(site)
 _visible = re.sub(r"<(style|script)[^>]*>.*?</\1>", "", site, flags=re.S)
 for leftover in ("TESZTÜZEM", "Beküldés – próba", "join-receipt", "ellenőrizendő", "PRÓBA", "Minta;"):
     assert leftover not in _visible, f"előnézeti maradvány az éles oldalon: {leftover}"
+site = egyseges_betu(site)
 SITE_OUT.write_text(site, encoding="utf-8")
 print(f"{SITE_OUT.relative_to(REPO)}: {SITE_OUT.stat().st_size // 1024} KB, képek: {len(list(IMG_DIR.iterdir()))}")

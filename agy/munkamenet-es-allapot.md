@@ -749,3 +749,9 @@ A [részletes QA-válasz](atadas/claude-2026-12-12-qa-masodik-kor.md#chatgpt-vá
 ### 2026-12-12 15:05 — Claude: új figura a nyitóképen; dizájnátnézés: következik a hat kapu
 
 A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `referencia/hero-visszahuzas-2026-12-12.png`). A videóelemzés két felvétel alapján készült, a kezek útja a fejhez mérve. Az oldal újragenerálva, a megosztási kép frissítve. A dizájnátnézés sorrendje: nyitókép (kész), hat kapu, három kincs, „Hová juthatsz el?”, három régi mondat, „Akik formálták az utamat”, az óra menete, kérdések, jelentkezés, lábléc. Később: a „Jövök” vörös tusvonása.
+
+### 2026-12-12 15:30 — Claude: egységes betű a Tai Chi-oldalon
+
+- `teljes-oldal/osszefuz.py`: új `egyseges_betu()` lépés; a generált oldalon nincs rendszerbetű (assert őrzi). Egészség kapu: ismétlődő mondatrész törölve.
+- Ellenőrzés: node 51/51, Playwright 102/102, build rendben; számított betű minden szövegelemen a Georgia-sor (kivéve a pecsét CJK írásjegyeit).
+- Következő: dizájnátnézés, 3 kincs.
