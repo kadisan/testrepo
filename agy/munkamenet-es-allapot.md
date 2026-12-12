@@ -745,3 +745,7 @@ A [részletes QA-válasz](atadas/claude-2026-12-12-qa-masodik-kor.md#chatgpt-vá
 ### 2026-12-12 14:15 — Claude: megosztási kép; a kiadás hibamentes, jöhet a dizájn
 
 `osszefuz.py`: `og:image` = `/images/tai-chi/tus/megosztas-tengely-es-tempo.jpg` (1200×630, a nyitókép kivágása), szélesség, magasság és alt. A szerző kérésére most nem élesítünk: következik a tusrajzos oldal sorról sorra dizájnátnézése a nyitóképtől kezdve. Nyitott teendő: piackutatás az óradíjakról és bérletekről (döntésnapló, 2026-12-12 14:06).
+
+### 2026-12-12 15:05 — Claude: új figura a nyitóképen; dizájnátnézés: következik a hat kapu
+
+A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `referencia/hero-visszahuzas-2026-12-12.png`). A videóelemzés két felvétel alapján készült, a kezek útja a fejhez mérve. Az oldal újragenerálva, a megosztási kép frissítve. A dizájnátnézés sorrendje: nyitókép (kész), hat kapu, három kincs, „Hová juthatsz el?”, három régi mondat, „Akik formálták az utamat”, az óra menete, kérdések, jelentkezés, lábléc. Később: a „Jövök” vörös tusvonása.

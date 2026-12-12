@@ -451,3 +451,7 @@ A Kesztyűgyárban az óra 60 perces, igény szerint tovább is tarthat. A szerz
 - **Irány: bérlet és előfizetés, értékalapú viszonyítással.** Egy kipróbálható óra (a Kesztyűgyárban ingyenes, önkéntes adománnyal), utána bérlet vagy előfizetés. A díjat nem óraárként, hanem viszonyítva kell megmutatni, például „egy tankolás áráért egy hónapig gyakorolhatsz”, vagy annyiért, amennyit egy szülő havonta a gyereke karateedzéséért fizet. Ez addig nem kerül az oldalra, amíg a bérlet ára és feltételei nincsenek eldöntve.
 - **Teendő:** piackutatás a budapesti Tai Chi- és hasonló mozgásórák óradíjairól és bérleteiről, viszonyításnak az óradíjas modellt is felmérve.
 - **Megosztási kép:** a tusrajzos nyitókép, nem a kerti fotó. Ideiglenes kivágás: `public/images/tai-chi/tus/megosztas-tengely-es-tempo.jpg`; a dizájnmunka során finomodik.
+
+### 2026. december 12., 14:59 — új nyitóképfigura; a nyitókép kész
+
+A szerző jóváhagyta az új tusrajzos figurát: a „Kapd el a madár tollát” visszahúzó szakasza, a súly a hátsó lábon, a hátsó kéz köldökmagasságban. A szerző két videója alapján készült (2026-12-12). A képalkotó kitalált írásjegyes pecsétje helyén a valódi 中軸節奏 pecsét van, a papír színe a lap színéhez igazítva. A nyitókép ezzel kész. Későbbi feladat: a „Jövök” vörös tusvonása.
