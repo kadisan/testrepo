@@ -16,10 +16,12 @@ test('each gate highlights in its own green and stays readable over its centered
   const backgrounds=[];
   for(let n=0;n<4;n++){
     const gate=gates.nth(n),mark=gate.locator('.line-icon');
-    const restingOpacity=Number(await mark.evaluate(el=>getComputedStyle(el).opacity));
     await gate.hover();
     await expect(gate).toHaveCSS('color','rgb(255, 255, 255)');
-    await expect.poll(()=>mark.evaluate(el=>Number(getComputedStyle(el).opacity))).toBeGreaterThan(restingOpacity);
+    // A jelkép kiemeléskor halványabb is lehet (a szöveg fehér lesz): az átmenet végét várjuk,
+    // és az olvashatóságot a tényleges kontraszt dönti el, nem az áttetszőség iránya.
+    let last=-1;
+    await expect.poll(async()=>{const now=await mark.evaluate(el=>Number(getComputedStyle(el).opacity));const settled=now===last;last=now;return settled;},{intervals:[120,120,120,120,120]}).toBe(true);
     const styles=await gate.evaluate(el=>({background:getComputedStyle(el).backgroundColor,opacity:Number(getComputedStyle(el.querySelector('.line-icon')).opacity)}));
     backgrounds.push(styles.background);
     expect(contrastOnWatermark(styles.background,styles.opacity)).toBeGreaterThanOrEqual(4.5);

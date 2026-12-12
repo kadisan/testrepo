@@ -24,10 +24,13 @@ for (const path of ['/', '/tai-chi/', '/eletutak-talalkozasa/']) {
       expect(box.x).toBeGreaterThanOrEqual(0);
       expect(box.x + box.width).toBeLessThanOrEqual(width);
       const menu = page.getByRole('button', {name: 'Menü', exact: true});
+      // A menügomb saját navigációját nézzük; az Életutakon a láblécben is van egy közösségi navigáció.
+      const controls = await menu.getAttribute('aria-controls');
+      const nav = controls ? page.locator(`#${controls}`) : page.getByRole('navigation').first();
       await menu.click();
-      await expect(page.getByRole('navigation')).toBeVisible();
+      await expect(nav).toBeVisible();
       await page.keyboard.press('Escape');
-      await expect(page.getByRole('navigation')).toBeHidden();
+      await expect(nav).toBeHidden();
     });
   }
 }
