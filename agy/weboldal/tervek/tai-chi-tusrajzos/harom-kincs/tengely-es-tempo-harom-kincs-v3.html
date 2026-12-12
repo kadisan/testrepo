@@ -23,5 +23,5 @@ const cards=Array.from(document.querySelectorAll('.treasure'));
 function select(card){const was=card?.classList.contains('is-active');cards.forEach(c=>{const on=c===card&&!was;c.classList.toggle('is-active',on);c.setAttribute('aria-pressed',String(on));});}
 cards.forEach(card=>{card.addEventListener('click',()=>select(card));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(card);}});});
 document.addEventListener('click',e=>{if(!e.target.closest('.treasure'))select(null);});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){select(null);document.activeElement?.blur();}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&e.target.closest&&e.target.closest('.treasure'))select(null);});
 </script></body></html>

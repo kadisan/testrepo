@@ -150,6 +150,16 @@ nav = nav.replace('aria-label="Ugrás a három blokk egyikére">',
                   'aria-label="Ugrás az oldal egyik blokkjára"><a href="#kapuk">Mi hozott ide?</a><a href="#kincsek">A három kincs</a>')
 wave = re.search(r'<div class="transition wave-transition".*?</div>', inner, flags=re.S).group(0)
 
+# Egy oldal, egy főcím (QA 2026-12-11, szerzői jóváhagyással): a nyitás h1-e
+# marad; a többi blokk címe h2, a megjelenés változatlan (h2.h1).
+def demote_h1(body, css):
+    body = re.sub(r"<h1(?=[\s>])", '<h2 class="h1"', body).replace("</h1>", "</h2>")
+    css = re.sub(r"(?<![\w.#-])h1\b", "h2.h1", css)
+    return body, css
+kapu_body, kapu_css = demote_h1(kapu_body, kapu_css)
+kincs_body, kincs_css = demote_h1(kincs_body, kincs_css)
+inner, v5_css = demote_h1(inner, v5_css)
+
 core = read("fejlesztes-v5/join-core.mjs").replace("export function", "function")
 ui = re.sub(r"^\s*import .*?;\s*$", "", read("fejlesztes-v5/join-ui.mjs"), count=1, flags=re.M)
 
@@ -163,6 +173,14 @@ page_css = """
 .s-hero details .bio-facts{max-width:520px;margin:18px 0 0;padding:14px 0 0;border-top:1px solid rgba(41,40,36,.18);list-style:none;font-size:14.5px;line-height:1.55;color:#4a4842}
 .s-hero details .bio-facts li{margin:0 0 7px}
 .s-hero details .bio-facts b{font-weight:600;color:#292824}
+/* Kis linkek kattintható felülete legalább 44 px, a betűméret és a sorköz
+   változatlan (QA 2026-12-11). */
+.s-hero header a:not(.brand),.s-hero .quiet,.s-v5 .practice a[href^="tel"]{display:inline-block;padding-block:13px;margin-block:-13px;position:relative}
+.s-hero header a:not(.brand)::after,.s-hero .quiet::after,.s-v5 .practice a[href^="tel"]::after{content:"";position:absolute;inset:-2px 0;min-height:44px}
+/* Nagyított szövegnél (pl. 200%) se lógjon ki semmi mobilon (QA 2026-12-11). */
+.preview :is(.hero,.copy,.facts,.fact,.story,.gates,.treasures)>*{min-width:0}
+.preview .copy,.preview .fact,.preview .story{min-width:0}
+.preview :is(h1,h2,h3,.gate-name,.fact b,.fact small,.fact span,.story p,.story small,.eyebrow){overflow-wrap:anywhere}
 .s-hero details summary{cursor:pointer;padding:12px 0;list-style:none;display:inline-flex;align-items:center;gap:12px;text-decoration:none;font:italic 20px/1.2 Georgia,'Times New Roman',serif;color:#292824}
 .s-hero details summary::-webkit-details-marker{display:none}
 .s-hero details summary::before{content:"";width:22px;height:22px;flex:none;border:1px solid #b8402e;border-radius:50%;background:linear-gradient(#b8402e,#b8402e) center/10px 1.5px no-repeat,linear-gradient(#b8402e,#b8402e) center/1.5px 10px no-repeat;transition:transform .35s ease,background-color .35s ease}
