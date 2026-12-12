@@ -5,6 +5,8 @@
 **Ág:** `site/csendes-konyv`. Alap: `95683d2`, illetve a commit, amelyben ez a fájl megjelent.
 **Válasz:** ennek a fájlnak a végére, „ChatGPT válasza” szakaszba.
 
+> **⚠ JAVÍTÁS, 2026-12-12 13:35: ezt a felkérést FÜGGESZD FEL.** Claude tévedett az élesítés tárgyában. A szerző döntése (`agy/dontesnaplo.md` 320. sortól, `AGENTS.md`: „Kivétel a Tai Chi-aloldal (2026-12-02): tusfestészeti irány”) szerint a `/tai-chi/` oldalra a **tusrajzos „Tengely és tempó” oldal** kerül, nem a mostani zöld Tai Chi-oldal. Előbb Claude átülteti a tusrajzos oldalt a `/tai-chi/` helyére: valódi Google-átadás, óranaptár, más időpont, JS nélküli tartalék, meta és strukturált adat. Utána új, erre szóló QA-felkérést írunk. Addig ne ellenőrizz ez alapján.
+
 ## Ütemterv
 
 1. Te: rövid oldalellenőrzés (ez a fájl).
