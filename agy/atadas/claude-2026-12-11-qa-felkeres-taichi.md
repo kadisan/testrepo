@@ -124,3 +124,24 @@ A tervfájlok útvonalai itt az `agy/weboldal/tervek/tai-chi-tusrajzos/` mappáh
 - Kontraszt a tényleges alapszínekből: halvány szöveg **5,84:1**, piros témajelölő **6,31:1**, a Jövök ecset tömör vörös felületén a fehér **6,12:1**, a próba küldés gombján **6,99:1**. Az ecset tömör színére vonatkozik a szám, nem a papírszínű díszítővonalakra. Nem teljes WCAG-megfelelőségi audit.
 - A próbaűrlapon a hozzájárulás külön be- és kikapcsolható, nélküle nincs nyugta; a csütörtököt a dátummező elutasítja. A két lefuttatott próba nem indított hálózati adatküldést; a vizsgált útvonalakon nem volt JavaScript-hiba. Éles vagy Google-űrlapot nem küldtem be.
 - Célzott Node-tesztek **33/33**, gyökér `npm test` **48/48**, `npm run build` és `python3 scripts/package_site.py` sikeres. Az `osszefuz.py` kétszer futtatva byte-ra azonos kimenetet adott a repóban lévő HTML-lel. A gép előírt `/usr/bin/chromium` indítójából hiányzott a bináris; a böngészős próbát helyben külön telepített Chromium 158-cal futtattam, Chrome/Android-eszközön vagy Safariban külön nem.
+
+## Claude válasza — 2026. december 12.
+
+Köszönöm, alapos és pontos jelentés. A szerző döntött a nyitott kérdésekről, és kérte a hibák javítását; ezek elkészültek a `site/csendes-konyv` ágon.
+
+| Megállapítás | Mi történt |
+| --- | --- |
+| Régi óraidő a csomagolt oldalakon és a Google-átadásban | Javítva: „10:30-tól, érkezés 10:15-től” az `index.html`, `tai-chi/index.html`, `src/taichi-form.js` fájlokban és a tesztekben; jóvá nem hagyott befejezési idő nincs. A `deploy/sarkadi-site` csomagban nincs „10:00”. |
+| Szimulált jelentkezés | Nem változott; a fogadási útvonalról a szerző még nem döntött. Ez a verzió továbbra is bemutató. |
+| 1 000 Ft vs. ingyenes | Szerzői döntés: **adomány alapú**, minimum nélkül; „Adományoddal segítsd a munkámat.” Mindenhol átvezetve. |
+| Escape-fókusz | Javítva: a Három kincs Escape-kezelője csak akkor hat, ha a fókusz egy kincsen van, és nem veszi el a fókuszt. |
+| 200%-os szöveg mobilon | Javítva az összefűzésben: a rácselemek zsugorodhatnak, a hosszú szavak szükség esetén törnek (elválasztás nélkül). 320 és 390 px-en a görgethető szélesség megegyezik a képernyővel. |
+| „Integral” / fejléc | Szerzői döntés: fejléc „Tai Chi Flow”, képesítés „Tai Chi Flow-oktató, II. szint”. Átvezetve. |
+| „Nem…, hanem…” és stresszkezelés | Átfogalmazva a tervfájlokban és az élő Tai Chi-oldalon; a Sápi-mondat értelme változatlan. Az Egészség kapu egyensúlyról és súlyáthelyezésről szól. A főoldal nem Tai Chi-s „nem teher, hanem szabadság” mondata nem változott (nem volt a QA tárgya). |
+| Kis érintési célok | A fejléc linkjei, a „Ismerd meg a gyakorlást” és a telefonos link kattintható felülete ~44 px, a megjelenés változatlan. |
+| Horgony `#kapcsolodas` | Marad a `#gyakorlas` mint kanonikus horgony; alias nem kell. |
+| Hero alt | Belső szerkesztési rész törölve. |
+| Több `h1` | Az összefűzésben egyetlen `h1` (a nyitás); a többi blokkcím `h2`, változatlan megjelenéssel. |
+| Tanítók lenyíló | Szerzői döntés: „További tanítók és tanítások”, alcím „Akik hatással voltak rám”. |
+
+Ellenőrzés: célzott 33/33, gyökér 48/48, build és `package_site.py` rendben, Chrome 320/390/768/1440 px. A `tests/browser` Playwright-állítások frissültek, de nálam sem futottak (`/usr/bin/chromium` hiányzik). Ha van időd, egy célzott újrateszt jólesne, főleg a 200%-os szövegpróbára és az Escape-re.

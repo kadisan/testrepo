@@ -409,3 +409,11 @@ A szerző jóváhagyta a Tai Chi-oldal „Rólam” szövegét. Az „integrál�
 ### 2026. december 11., 18:24 — lenyíló „Rólam” új megjelenése jóváhagyva
 
 A szerző jóváhagyta: dőlt, nagyobb „Rólam” felirat; a böngésző háromszöge helyett cinóbervörös körben plusz jel, nyitáskor ×-re fordul; finom lenyílás; nyitva a kép a cím mellett marad. Új felirat nincs.
+
+### 2026. december 12., délelőtt — QA utáni szerzői döntések (Tai Chi)
+
+- **Hozzájárulás:** a kesztyűgyári óra adomány alapú, minimum összeg nélkül. Szöveg: „Adomány alapú.” / „Adományoddal segítsd a munkámat.” A „legalább 1 000 Ft” mindenhonnan kikerül. A piaci árra utaló mondat maradhat.
+- **Fejléc-felirat:** „Tai Chi Flow” (az „Integrál Tai Chi · Qigong · Flow” helyett); a képesítés neve „Tai Chi Flow-oktató”, „Integral” nélkül.
+- **Tanítók lenyíló:** cím „További tanítók és tanítások”, alcím „Akik hatással voltak rám” (a „13 név, négy témában” helyett).
+- **„Nem…, hanem…”:** kigyomlálandó. A szerző módszere: a mondat eleji „nem” elhagyása, a „hanem” helyett „ám”, „ellenben” vagy más egyszerű kötés; tagadó szerkezetnél állító átfogalmazás.
+- **A hibák javítása:** a szerző kérte a QA-ban talált technikai hibák kijavítását.
