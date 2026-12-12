@@ -40,6 +40,8 @@
   text-decoration:none;
   transition:background-color 240ms ease,color 240ms ease,border-color 240ms ease,box-shadow 240ms ease,transform 240ms ease;
 }
+/* A középre tett jelkép ne lógjon ki a kapuból betöltés közben sem (QA 2026-12-12). */
+.path-gates .door {overflow:hidden}
 .path-gates .door>:not(.line-icon):not(.door-number) {position:relative;z-index:1}
 .path-gates .door :is(h3,p,.door-number,.door-link) {color:inherit}
 .path-gates .door .door-number {z-index:1;top:22px;right:23px}

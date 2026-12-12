@@ -25,7 +25,7 @@ const icons = {
   sun:'<circle cx="22" cy="21" r="10"/><path d="M22 3v4m0 28v5M4 21h4m28 0h4M9 8l3 3m20 21 3 3M9 35l3-3M32 11l3-3M16 39h12"/>',
   tree:'<path d="M22 39V19m0 11-8-7m8 1 7-6M10 29C1 25 6 17 11 16c-2-10 10-15 15-8 9-3 16 6 12 12 7 9-5 17-12 12M16 40h12"/>'
 };
-document.querySelectorAll('[data-icon]').forEach(el=>{el.innerHTML=`<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[el.dataset.icon]}</svg>`});
+document.querySelectorAll('[data-icon]').forEach(el=>{el.innerHTML=`<svg viewBox="0 0 44 44" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[el.dataset.icon]}</svg>`});
 document.querySelectorAll('span').forEach(el=>{if(el.textContent.trim()==='↗' && !el.children.length){el.setAttribute('aria-hidden','true');el.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:22px;height:22px;display:block"><path d="M5 19 19 5M5 5h14v14"/></svg>'}});
 const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('nav');
 function closeMenu(){toggle.setAttribute('aria-expanded','false');nav.classList.remove('is-open')}
