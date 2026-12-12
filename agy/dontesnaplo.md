@@ -417,3 +417,11 @@ A szerző jóváhagyta: dőlt, nagyobb „Rólam” felirat; a böngésző háro
 - **Tanítók lenyíló:** cím „További tanítók és tanítások”, alcím „Akik hatással voltak rám” (a „13 név, négy témában” helyett).
 - **„Nem…, hanem…”:** kigyomlálandó. A szerző módszere: a mondat eleji „nem” elhagyása, a „hanem” helyett „ám”, „ellenben” vagy más egyszerű kötés; tagadó szerkezetnél állító átfogalmazás.
 - **A hibák javítása:** a szerző kérte a QA-ban talált technikai hibák kijavítását.
+
+### 2026. december 12., dél — Tai Chi-jelentkezés és további szerzői döntések
+
+- **Más időpont is választható.** A Tai Chi-űrlapon a szerdai kesztyűgyári óra mellett a látogató jelezheti, melyik nap és napszak lenne jó neki. A szerző megkeresi a megfelelő termet, és értesíti, hol és hogyan gyakorolhatnak.
+- **Jelentkezés:** egyelőre a Google-űrlap marad. Később jöhet saját foglaló, Calendly vagy más eszköz (a Fák Bölcsességénél Cal.com már van). Erről külön döntés születik.
+- **Később:** a Tai Chi-oldalra kerülnek majd a csoportos hívások és események. Ezek most még nem készülnek el.
+- **Képesítés:** alapvetően „Tai Chi Flow-oktató”. Az Életutak-oldalon maradhat az „integrál szemléletű” jelző: „integrál szemléletű Tai Chi Flow-oktató”.
+- **„Nem…, hanem…”:** egy szövegben legfeljebb kb. 5%-nyi fordulhat elő, ennél több legyen kigyomlálva. A főoldalra is vonatkozik.

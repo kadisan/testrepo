@@ -697,3 +697,12 @@ Rendben: Node 48/48 és 33/33; build, `package_site.py`, `osszefuz.py` byte-azon
 Javítva: `tests/browser/refinement.spec.js` egy kimaradt „1 000 Ft” állítása.
 Böngészőtesztek (`/usr/bin/chromium` helyett Chrome): 90 sikeres, 9 bukik; mind a 9 már a mai módosítások előtt (`5da54f8`) is bukott, ott 20 bukott. A Tai Chi-tesztek most mind átmennek.
 Nyitott: (1) a főoldal betöltésének első pillanatában a kapuk ikonjai 405 px-ig kilógnak (390 px-es nézet) — emiatt buknak a főoldali szélességtesztek; (2) a Tai Chi-űrlap nem szerdai dátumnál is „· 10:30-tól” összegzést mutat, csak beküldéskor utasít el — új figyelmeztető felirat kell, szerzői jóváhagyással; (3) az élő Életutak-landingben „Integral Tai Chi Flow-oktató” áll — az élő Életutakhoz nem nyúlunk; (4) a főoldal „nem teher, hanem szabadság” mondata — szerzői döntés; (5) a jelentkezés fogadási útvonala.
+
+### 2026-12-12 dél — Claude: másik időpont, főoldali javítások, Életutak-jelző
+
+- Élő Tai Chi-űrlap (`tai-chi/index.html`, `src/taichi-form.js`, `src/site-refinement.css`): „Mikor jönnél?” választás („Szerdán, a Kesztyűgyárban” / „Más időpont lenne jó”). A másik időpont szabad szöveg (3–160 karakter), a Google-átadás programmezőjébe kerül; nem szerdai dátumnál figyelmeztet. Egységteszt bővítve (49/49).
+- Tervűrlap (`fejlesztes-v5`): „Kesztyűgyár, szerdán” / „Máshol vagy más időpontban”, kötelező „Melyik nap és napszak lenne jó?” mező; join-core 35/35.
+- Főoldal: a kapuk jelképei betöltéskor sem lógnak ki (`.path-gates .door{overflow:hidden}`, az ikon-SVG kap méretet); „nem teher, hanem szabadság” → „felszabadító”; tükörfordítás: „te tartod a többieket” → „te vállalsz felelősséget másokért”.
+- Életutak (közös ág, alternatív forrás): „integrál szemléletű Tai Chi Flow-oktatóként”, jelvény „Tai Chi Flow · II. szint”; `eletutak-talalkozasa/index.html` újragenerálva. Az élő Életutak-ághoz nem nyúltam.
+- Böngészőtesztek: 96 sikeres, 3 bukik, mindhárom régi (a kapuk áttetszőségi küszöbe, valamint az Életutak 200%-os szövege 320/390 px-en). Reggel 9 bukott, a mai munka előtt 20.
+- Következő: ChatGPT második körös QA (`agy/atadas/claude-2026-12-12-qa-masodik-kor.md`).
