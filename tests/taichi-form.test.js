@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {budapestToday, nextWednesday, validClassDate, taiChiPrefilledUrl} from '../src/taichi-form.js';
+import {budapestToday, nextWednesday, validClassDate, validOtherTime, taiChiPrefilledUrl} from '../src/taichi-form.js';
 
 test('class dates use the Budapest calendar and keep Wednesdays across month/year boundaries', () => {
   assert.equal(budapestToday(new Date('2026-11-11T23:30:00Z')), '2026-11-12');
@@ -30,4 +30,19 @@ test('the Google handoff carries the selected class and consent without requirin
   assert.equal(url.searchParams.has('entry.7'), false);
   assert.throws(() => taiChiPrefilledUrl(config, {...values, class_date:'2026-11-19'}, '2026-11-12'));
   assert.throws(() => taiChiPrefilledUrl({...config, formEnabled:false}, values, '2026-11-12'));
+});
+
+test('another preferred time goes to the Google handoff without a Wednesday date', () => {
+  const config = {
+    formEnabled: true, privacyUrl: '/eletutak-talalkozasa/adatkezeles/',
+    formAction: 'https://docs.google.com/forms/d/e/test/formResponse',
+    entries: {name:'entry.1', email:'emailAddress', phone:'entry.2', call_window:'entry.3', last_20km:'entry.4', been_with_us:'entry.5', what_brought_you:'entry.6', silence_view:'entry.7', consent:'entry.8', program:'entry.9'},
+  };
+  const values = {name:'Próba', email:'proba@example.com', phone:'+36300000000', time_choice:'masik', other_time:'kedd este', class_date:'', note:''};
+  const url = new URL(taiChiPrefilledUrl(config, values, '2026-11-12'));
+  assert.match(url.searchParams.get('entry.9'), /más időpontot kér: kedd este/);
+  assert.match(url.searchParams.get('entry.6'), /értesíts, ha van megfelelő terem/);
+  assert.equal(validOtherTime('ab'), false);
+  assert.equal(validOtherTime('szombat délelőtt'), true);
+  assert.throws(() => taiChiPrefilledUrl(config, {...values, other_time:''}, '2026-11-12'));
 });

@@ -115,6 +115,12 @@ input[type=date] {min-width:0;max-width:100%;appearance:none}
 .class-contact .form-row {grid-template-columns:1fr 1fr;gap:20px}
 .class-contact .form-row label {min-width:0}
 .class-contact .date-field {margin-bottom:26px}
+.class-contact .time-choice {border:0;margin:0 0 18px;padding:0;display:grid;gap:4px}
+.class-contact .time-choice legend {font-weight:600;margin-bottom:6px;padding:0}
+.class-contact .time-choice label {display:flex;align-items:center;gap:10px;min-height:44px;font-weight:400;margin:0}
+.class-contact .time-choice input {width:22px;height:22px;margin:0;flex:none;accent-color:var(--green)}
+.class-contact .other-time-field {margin-bottom:26px}
+.class-contact [hidden] {display:none!important}
 .class-contact .consent {margin-top:25px}
 .principles {grid-template-columns:repeat(3,minmax(0,1fr))}
 .principles .door {cursor:default}

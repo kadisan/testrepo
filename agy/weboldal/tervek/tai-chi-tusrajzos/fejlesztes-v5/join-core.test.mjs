@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {validateJoin,mockReceive} from './join-core.mjs';
 const today='2026-12-07';
 const good={place:'kesztyugyar',date:'2026-12-09',name:'TESZT Érdeklődő',contact:'teszt@example.com',message:'',consent:true};
-const other={...good,place:'elsewhere',otherPlace:'Budapest XI.',contact:'+36 20 000 0000',message:'Egyeztetést kérek.'};
+const other={...good,place:'elsewhere',otherPlace:'Budapest XI.',otherTime:'kedd este',contact:'+36 20 000 0000',message:'Egyeztetést kérek.'};
 const cases=[
 ['Kesztyűgyár, e-mail, üres üzenet',()=>validateJoin(good,today).ok],
 ['Máshol, telefon, üzenet',()=>validateJoin(other,today).ok],
@@ -13,6 +13,8 @@ const cases=[
 ['Hibás elérhetőség',()=>!validateJoin({...good,contact:'abc'},today).ok],
 ['Nem szerda',()=>!validateJoin({...good,date:'2026-12-10'},today).ok],
 ['Múltbeli szerda',()=>!validateJoin({...good,date:'2026-12-02'},today).ok],
+['Más időpont hiányzik',()=>!validateJoin({...other,otherTime:''},today).ok],
+['Más időpont a rekordban',()=>validateJoin(other,today).record.time==='kedd este'],
 ['Más helyszín hiányzik',()=>!validateJoin({...other,otherPlace:''},today).ok],
 ['Nincs hozzájárulás',()=>!validateJoin({...good,consent:false},today).ok],
 ['Rejtett dátum kizárása',()=>validateJoin(other,today).record.date===null],

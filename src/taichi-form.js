@@ -26,7 +26,23 @@ export function validClassDate(value, today = budapestToday()) {
   return Boolean(date && value >= today && date.getUTCDay() === 3);
 }
 
+export function validOtherTime(value) {
+  const text = String(value ?? '').trim();
+  return text.length >= 3 && text.length <= 160;
+}
+
 export function taiChiValues(values, today = budapestToday()) {
+  const note = values.note?.trim() ? `\nKérdésem: ${values.note.trim()}` : '';
+  if (values.time_choice === 'masik') {
+    if (!validOtherTime(values.other_time)) throw new Error('Írd meg, melyik nap és napszak lenne jó.');
+    const wish = values.other_time.trim();
+    return {
+      name: values.name.trim(), email: values.email.trim(), phone: values.phone.trim(),
+      program: `Tai Chi — más időpontot kér: ${wish}`,
+      what_brought_you: `Más időpontban szeretnék gyakorolni: ${wish}. Kérlek, értesíts, ha van megfelelő terem.${note}`,
+      call_window: 'Tai Chi-órával kapcsolatos egyeztetést kérek e-mailben vagy telefonon.',
+    };
+  }
   if (!validClassDate(values.class_date, today)) throw new Error('Válassz egy mai vagy későbbi szerdát.');
   const date = new Intl.DateTimeFormat('hu-HU', {
     timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric',
@@ -34,7 +50,7 @@ export function taiChiValues(values, today = budapestToday()) {
   return {
     name: values.name.trim(), email: values.email.trim(), phone: values.phone.trim(),
     program: `Tai Chi — ${date}, szerda 10:30-tól (érkezés 10:15-től) — Kesztyűgyár`,
-    what_brought_you: `A ${date} napján tartott Tai Chi-órára szeretnék jönni.${values.note?.trim() ? `\nKérdésem: ${values.note.trim()}` : ''}`,
+    what_brought_you: `A ${date} napján tartott Tai Chi-órára szeretnék jönni.${note}`,
     call_window: 'Tai Chi-órával kapcsolatos egyeztetést kérek e-mailben vagy telefonon.',
   };
 }
@@ -51,9 +67,25 @@ export function initTaiChiForm(form, config) {
   const submit = form.querySelector('[type=submit]');
   date.min = budapestToday();
   date.value = nextWednesday(date.min);
+  const other = form.elements.other_time;
+  const otherField = form.querySelector('.other-time-field');
+  const dateField = form.querySelector('.date-field');
+  const choice = () => form.querySelector('[name=time_choice]:checked')?.value || 'szerda';
+  const showChoice = () => {
+    const isOther = choice() === 'masik';
+    otherField.hidden = !isOther; other.required = isOther;
+    dateField.hidden = isOther; date.required = !isOther;
+  };
+  form.querySelectorAll('[name=time_choice]').forEach(radio => radio.addEventListener('change', showChoice));
+  showChoice();
   const showDate = () => {
     const chosen = calendarDate(date.value);
-    form.querySelector('#class-date-summary').textContent = chosen
+    const summary = form.querySelector('#class-date-summary');
+    if (chosen && chosen.getUTCDay() !== 3) {
+      summary.textContent = 'Az órák szerdánként vannak. Ha más nap jó neked, válaszd a „Más időpont lenne jó” lehetőséget.';
+      return;
+    }
+    summary.textContent = chosen
       ? `${new Intl.DateTimeFormat('hu-HU', {timeZone: 'UTC', month: 'long', day: 'numeric', weekday: 'long'}).format(chosen)} · 10:30-tól, érkezés 10:15-től`
       : 'Az órák szerdán 10:30-kor kezdődnek, érkezés 10:15-től.';
   };
@@ -66,10 +98,11 @@ export function initTaiChiForm(form, config) {
     form.querySelectorAll('.invalid').forEach(element => {
       element.classList.remove('invalid'); element.removeAttribute('aria-invalid');
     });
-    const invalid = [...form.querySelectorAll('[required]')].filter(element => {
+    const invalid = [...form.querySelectorAll('[required]')].filter(element => !element.closest('[hidden]')).filter(element => {
       if (element.type === 'checkbox') return !element.checked;
       if (!element.value.trim()) return true;
       if (element.name === 'class_date') return !validClassDate(element.value);
+      if (element.name === 'other_time') return !validOtherTime(element.value);
       if (element.name === 'email') return !validEmail(element.value);
       if (element.name === 'phone') return !validPhone(element.value);
       return false;
@@ -77,7 +110,9 @@ export function initTaiChiForm(form, config) {
     if (invalid.length) {
       invalid.forEach(element => { element.classList.add('invalid'); element.setAttribute('aria-invalid', 'true'); });
       status.textContent = invalid.includes(date)
-        ? 'Az órák szerdán vannak. Válassz egy mai vagy későbbi szerdát.'
+        ? 'Az órák szerdán vannak. Válassz egy mai vagy későbbi szerdát, vagy jelöld, hogy más időpont lenne jó.'
+        : invalid.includes(other)
+        ? 'Írd meg, melyik nap és napszak lenne jó neked.'
         : 'Kérlek, add meg a jelölt adatokat, és jelezd, hogy kéred az órával kapcsolatos egyeztetést.';
       status.classList.add('error'); invalid[0].focus(); return;
     }
