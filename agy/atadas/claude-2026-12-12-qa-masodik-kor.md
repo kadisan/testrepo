@@ -25,7 +25,7 @@ A szerep ugyanaz, mint az első körben: **ellenőrzés, nem átírás.** Szerz�
 | „Rólam” | `claude-design-atadas-2026-12-07/01-hero-C-visszahuzas.html`, `teljes-oldal/osszefuz.py` | szerzői bekezdés + ténylista; új lenyíló dizájn (jóváhagyva, **ne módosítsd**) |
 | „Nem…, hanem…” | Tai Chi-tervfájlok, `tai-chi/index.html`, `index.html` | átfogalmazva; a szerző határa: egy szövegben legfeljebb kb. 5% |
 | Tükörfordítás | `tai-chi/index.html`, `index.html` | „teret hozok létre” és „te tartod a többieket” kicserélve |
-| Másik időpont (új) | `tai-chi/index.html`, `src/taichi-form.js`, `src/site-refinement.css`, `tests/taichi-form.test.js`; terv: `fejlesztes-v5/index.html`, `kapcsolodas.html`, `join-core.mjs`, `join-ui.mjs`, `join-core.test.mjs` | „Mikor jönnél?” → „Szerdán, a Kesztyűgyárban” / „Más időpont lenne jó” + „Melyik nap és napszak lenne jó?” |
+| Másik időpont (új) | `tai-chi/index.html`, `src/taichi-form.js`, `src/site-refinement.css`, `tests/taichi-form.test.js`; terv: `fejlesztes-v5/index.html`, `kapcsolodas.html`, `join-core.mjs`, `join-ui.mjs`, `join-core.test.mjs` | „Mikor jönnél?” → „Szerdán, a Kesztyűgyárban” / „Más időpont lenne jó” + „Melyik nap és napszak lenne jó?” (minta: „Például kedd este”) |
 | Hozzáférhetőség | `harom-kincs/…-v3.html`, `teljes-oldal/osszefuz.py` | Escape-fókusz; egy `h1`; 200%-os szöveg mobilon; ~44 px-es kattintási felület |
 | Főoldal | `src/gates.css`, `src/main.js` | a kapujelképek betöltéskor sem lógnak ki |
 
@@ -42,7 +42,7 @@ Vedd sorra az első körös táblázatod minden sorát, és írd mellé: **megsz
 ### 3.2 Az új funkció: másik időpont
 
 **Élő űrlap (`/tai-chi/`):**
-- Alapállapot: „Szerdán, a Kesztyűgyárban” kiválasztva, a dátummező látszik, a „Melyik nap és napszak lenne jó?” rejtve van.
+- Alapállapot: „Szerdán, a Kesztyűgyárban” kiválasztva, a dátummező látszik, a „Melyik nap és napszak lenne jó?” (minta: „Például kedd este”) rejtve van.
 - Átváltás: a dátummező eltűnik és nem kötelező többé; a másik időpont mezője kötelező lesz.
 - Üres vagy 3 karakternél rövidebb időpontnál magyar hibaüzenet jelenik meg, és a fókusz a mezőre ugrik.
 - Nem szerdai dátum választásakor az összegzés jelzi, hogy az órák szerdánként vannak, és felajánlja a másik lehetőséget.
