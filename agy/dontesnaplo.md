@@ -463,3 +463,7 @@ A szerző a hat kaput (grafika, kapumondatok, rámutatásos kiemelés és halvá
 ### 2026-12-12 — A három kincs: a hat kapu elve, négy szöveges javítás
 
 A szerző kérése: a kincsek grafikája ne szabályos körben álljon („mintha periszkópon nézném”), hanem a hat kapu elvét kövesse. Megvalósítás: a hat kapu saját, kézzel festett tusívei a kincsképek köré tekerve, lágy és szabálytalan kifutás, a gépi kör és kör alakú vágás megszűnt. Jóváhagyott szövegek: bevezető „A kínai hagyomány három, egymást tápláló kincsről beszél. A Tai Chi gyakorlása mindhármat érinti.”; Qi: „Erőlködés nélküli erő.”; Shen neve „Szellem” („Figyelem és tudat.” marad); súgó: „Mutass rá egy képre, vagy kattints rá.” / érintőképernyőn „Koppints egy képre.”, nagyobb betűvel.
+
+### 2026-12-12 — „Jövök” gomb: a szerző grafikája; a Tai Chi-oldal vöröse #AA1804
+
+A szerző a három kincs új grafikáját jóváhagyta. Átadta a „Jövök” gomb végleges grafikáját (PNG és WebP, 2167×726, „mintaértékű”). Szabályok: a WebP kerül a weboldalra, a PNG az eredeti grafikai anyagok közé (`agy/weboldal/tervek/tai-chi-tusrajzos/eredeti-grafika/`); az eredeti képarány változatlan; nincs CSS-árnyék, keret vagy további felirat; akadálymentes megnevezés: „Jövök – jelentkezés”. A szerző kérésére a színkódot a grafika mély vöröséhez igazítottuk: a Tai Chi-oldal vöröse #AA1804 (a korábbi #BA2A16 és rokon árnyalatai helyett), rámutatásra #8C1303.

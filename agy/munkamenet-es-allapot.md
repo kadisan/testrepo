@@ -761,3 +761,10 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - Új kincsképek (`harom-kincs/kepkeszites/`: a kapuk tusíveiből, átlátszó alapon; darabonként 100–135 KB). CSS: gépi kör és körvágás ki, fókuszjelzés pótolva, a súgó a készülékhez igazodik. Négy szöveges javítás (lásd döntésnapló).
 - Ellenőrzés: node 51/51, Playwright 102/102, build rendben.
 - Következő: dizájnátnézés, „Hová juthatsz el?”.
+
+### 2026-12-12 16:45 — Claude: „Jövök” grafika és egységes vörös
+
+- Mindkét „Jövök” gomb (nyitókép: link, gyakorlás: gomb) a szerző grafikája; a weboldalon a WebP kicsinyített, arányában változatlan példányai (`public/images/tai-chi/tengely-es-tempo-cta-jovok-480/720.webp`, 24 és 47 KB) srcsettel; a teljes 1 MB-os WebP és a PNG az `eredeti-grafika/` mappában. Szélesség 210 / 250 px, arány 2,985. Fókuszjelzés csak billentyűzetes fókuszra.
+- `osszefuz.py`: `jovok_gomb()` és `egyseges_szin()` lépés.
+- Ellenőrzés: node 51/51, Playwright 102/102, build rendben; a gombok neve „Jövök – jelentkezés”.
+- Következő: dizájnátnézés, „Hová juthatsz el?”.

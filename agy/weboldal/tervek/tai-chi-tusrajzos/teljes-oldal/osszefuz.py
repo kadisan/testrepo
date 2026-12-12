@@ -248,8 +248,38 @@ def egyseges_betu(text):
     assert "system-ui" not in text and "Segoe" not in text, "rendszerbetű maradt"
     return text
 
+# „Jövök” gomb: a szerző jóváhagyott grafikája (2026-12-12), eredeti arányban,
+# árnyék, keret és ráírt felirat nélkül. Akadálymentes név: „Jövök – jelentkezés”.
+import base64 as _b64
+CTA_DIR = HERE.parents[4] / "public" / "images" / "tai-chi"
+CTA_URI = "data:image/webp;base64," + _b64.b64encode((CTA_DIR / "tengely-es-tempo-cta-jovok-720.webp").read_bytes()).decode()
+CTA_SRCSET = "/images/tai-chi/tengely-es-tempo-cta-jovok-480.webp 480w, /images/tai-chi/tengely-es-tempo-cta-jovok-720.webp 720w"
+CTA_IMG = f'<img class="cta-kep" src="{CTA_URI}" alt="" width="2167" height="726" decoding="async"><span class="cta-label">Jövök – jelentkezés</span>'
+def jovok_gomb(text):
+    text, n = re.subn(r'(<(?:a|button)[^>]*class="(?:primary hero-brush|brush-cta)"[^>]*>)<svg viewBox="0 0 260 74".*?</svg><span class="cta-label">Jövök</span>',
+                      lambda m: m.group(1) + CTA_IMG, text, flags=re.S)
+    assert n == 2, n
+    text = text.replace("</style>", """
+.s-hero .hero-brush,.s-v5 .brush-cta{display:block;height:auto;min-height:0;aspect-ratio:2167/726;padding:0;border:0;background:none!important;box-shadow:none}
+.s-hero .hero-brush{width:min(100%,210px)}
+.s-v5 .brush-cta{width:min(100%,250px)}
+.s-hero .hero-brush .cta-kep,.s-v5 .brush-cta .cta-kep{display:block;width:100%;height:auto;transition:filter .25s ease}
+.s-hero .hero-brush:hover .cta-kep,.s-v5 .brush-cta:hover .cta-kep{filter:brightness(.92)}
+.s-hero .hero-brush:focus-visible,.s-v5 .brush-cta:focus-visible{outline:2px solid #292824;outline-offset:4px}
+</style>""", 1)
+    return text
+
+# Egységes vörös (szerzői kérés, 2026-12-12): a „Jövök” grafika mély vöröse.
+VOROS, VOROS_SOTET = "#AA1804", "#8C1303"
+def egyseges_szin(text):
+    for regi in ("#BA2A16", "#ba2a16", "#B8402E", "#b8402e"):
+        text = text.replace(regi, VOROS)
+    for regi in ("#A72C18", "#a72c18", "#A9281B", "#a9281b", "#9E2312", "#9e2312"):
+        text = text.replace(regi, VOROS_SOTET)
+    return text
+
 assert html.count('id="preview"') == 1
-html = egyseges_betu(html)
+html = egyseges_szin(jovok_gomb(egyseges_betu(html)))
 OUT.write_text(html, encoding="utf-8")
 print(f"{OUT.name}: {OUT.stat().st_size // 1024} KB")
 
@@ -371,6 +401,7 @@ assert n == 1, "a próbaűrlap cseréje nem sikerült"
 site, n = re.subn(r'<script type="module">.*?</script>', '<script type="module" src="/src/taichi-tus.js"></script>', site, count=1, flags=re.S)
 assert n == 1, "a próbaszkript cseréje nem sikerült"
 site = site.replace("</main>", FOOTER.join(['<div class="s-v5">', "</div>"]) + "</main>", 1)
+site = site.replace(f'src="{CTA_URI}"', f'src="/images/tai-chi/tengely-es-tempo-cta-jovok-720.webp" srcset="{CTA_SRCSET}" sizes="250px"')
 site = extract_images(site)
 _visible = re.sub(r"<(style|script)[^>]*>.*?</\1>", "", site, flags=re.S)
 for leftover in ("TESZTÜZEM", "Beküldés – próba", "join-receipt", "ellenőrizendő", "PRÓBA", "Minta;"):
