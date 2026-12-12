@@ -784,3 +784,11 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 
 - A szerző kérésére állandó hely Helennek: `agy/weboldal/tervek/tai-chi-tusrajzos/helen/` (README agenteknek, `beerkezo/` dátumozott átadásokkal és `UZENET.md`-vel, `feladatok/`, `naplo.md`). A 12-i feladat átkerült a `feladatok/` mappába. `AGENTS.md`: hivatkozás a „Munka a szerzővel” részben.
 - Következő: Helen első anyagát a `beerkezo/` mappába tenni, ha megérkezik.
+
+### 2026-12-12 16:40 — Claude: Helen QA-jának megvalósítható tételei
+
+- Checklist: `agy/weboldal/tervek/tai-chi-tusrajzos/helen/checklist-2026-12-12-qa.md` (6 kész, 4 Helenre, 4 a szerzőre vár).
+- Megosztási kép Helen terve szerint (`teljes-oldal/megosztasi-kep/`, kimenet `public/images/tai-chi/tus/megosztas-tengely-es-tempo.jpg`), og:image:alt frissítve.
+- Három kincs: Qi erősebb tónus, Shen hold és köd lágyítva (szögletes, kockás ködszél javítva), 800 px, 119/186/196 KB; mobilon tömörebb (1879 → 1417 px).
+- Helen új feladata: `helen/feladatok/2026-12-12-valasz-es-kovetkezo-feladatok.md` (elválasztók elsőként).
+- Ellenőrzés: node 51/51, Playwright 102/102, build rendben. Nem élesítés.

@@ -475,3 +475,7 @@ A szerző kérése: a legfrissebb videóból (3781, Drive `VID_20261212_150209.m
 ### 2026-12-12 — Helen műhelye a repóban
 
 A szerző kérése: Helen, a grafikusa állandó helyet kap a repóban, amelyet bármelyik agent elolvas, és amely most elsősorban Claude tájékoztatására szolgál. A szerző értékelése szerint Helen anyaga szakmailag kiemelkedő. Hely: `agy/weboldal/tervek/tai-chi-tusrajzos/helen/`.
+
+### 2026-12-12 — Helen QA-ja: szabad út a megvalósítható tételekre
+
+A szerző Helen grafikai QA-jának minden most megvalósítható tételére szabad utat adott, tételes checklistet kért, és kérte, hogy Helen a GitHubon keresztül kapjon tájékoztatást és köszönetet. A megosztási kép Helen terve szerint készül (Georgia cím és alcím, teljes alak, kis pecsét, gomb nélkül).

@@ -327,7 +327,7 @@ HEAD = """<meta charset="UTF-8" />
 <meta property="og:image" content="https://sarkadisandor.hu/images/tai-chi/tus/megosztas-tengely-es-tempo.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Tusrajzos Tai Chi-figura és a felirat: Találj vissza a saját ritmusodhoz." />
+<meta property="og:image:alt" content="Tusrajzos Tai Chi-figura, mellette a felirat: Tengely és tempó. Találj vissza a saját ritmusodhoz." />
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
