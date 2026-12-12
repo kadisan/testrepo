@@ -58,3 +58,13 @@ A két külső oldal új lapon nyílik, de **nem kap külön „külső oldal”
 - Átadás a másik agentnek: `agy/atadas/<agent>-<dátum>-<téma>.md`.
 - Új szerzői döntés: `agy/dontesnaplo.md`. Elvégzett munka és ellenőrzés: `agy/munkamenet-es-allapot.md`.
 - Ha Sándor azt mondja, „tedd el, jó lesz még valamire”: `agy/kozos/otletek-talonban.md` vagy az ajánlat saját `tervek-talonban.md` fájlja.
+
+## 7. Melyik oldalon dolgozunk? Forrás- és értelmezési protokoll (2026-12-12)
+
+A szerző kérése, egy félreértés után: Claude egy héten át a régi, zöld `tai-chi/index.html` oldalt kezelte élesítendőnek, és „tervnek” nevezte azt a tusrajzos oldalt, amelyet a szerző élesíteni akart. Sándor sok mindenen dolgozik párhuzamosan, ezért elhiszi, amit az agent mond. Emiatt az agentnek kell biztosítania, hogy ugyanarról beszéljenek.
+
+1. **Pontos megnevezés.** Minden oldal vagy terv a szerző saját nevén és a pontos útvonalán szerepel (például: „Tengely és tempó, a tusrajzos oldal — `agy/weboldal/tervek/tai-chi-tusrajzos/teljes-oldal/`”). Az agent nem ad saját címkét, például „tervet” vagy „élő oldalt”, a szerző tárgyának.
+2. **Élesítés előtt két kérdés.** *Mi a szerző célja?* Erről a döntésnapló, az `AGENTS.md` és a szerző legutóbbi szava dönt. *Mi megy ki ténylegesen?* Erről a csomagoló szkript dönt: a `scripts/package_site.py` milyen forrásból épít. Ha a kettő eltér, az agent **azonnal jelzi és megkérdezi** a szerzőt, és csak utána dolgozik tovább.
+3. **Egy mondat a munka elején.** Minden munkamenet elején és minden QA-brief elején egy sor áll: „Ezen dolgozom: … (útvonal). Ez megy élesbe: … (útvonal).”
+4. **Kétség esetén kérdezni kell.** Ha egy kérés két oldalra is érthető, az agent egy rövid kérdéssel tisztázza, és csak utána építkezik. A feltételezést sem írja le egy sorban úgy, mintha döntés volna.
+5. **Átadáskor a pontos útvonal.** Az agent minden átadásban és képernyőképnél megnevezi, melyik fájlról vagy oldalról van szó.
