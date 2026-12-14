@@ -491,3 +491,7 @@ A szerző megerősítette, hogy Helen repóba írt üzeneteit vele egyeztette, e
 ## 2026. december 14. — A tusrajzos Tai Chi-oldal élesítése
 
 A szerző kérte, hogy a weboldal ma este élesedjen, és a Cloudflare-oldali munkát Claude végezze. Élesítve: `sarkadi-site` `9a0099a5` (forrás `1c25f4c`); visszaállítási pont `a7818d42`. Részletek: állapotfájl, 2026-12-14 este.
+
+### 2026-12-14 — Mozdulatkép-hármas és saját Tai Chi-jelentkezés
+
+A szerző jóváhagyta a három mozdulatkép („Oldalra lépés”, „Nyitás”, „Faállás”) beépítését a „Hová juthatsz el?” bevezetője és az állomások közé. Azt kérte, hogy a Tai Chi-jelentkezés a zarándokkérdések nélkül, közvetlenül a saját fogadóba (Google-táblázat, külön „Tai Chi-jelentkezések” lap) érkezzen. Jóváhagyott új feliratok: „Jelentkezem”; „Ez még nem helyfoglalás, és nem jár fizetési kötelezettséggel.”; „Köszönöm, megkaptam a jelentkezésedet.”; „Várlak a Kesztyűgyárban: [nap], 10:30-tól, érkezés 10:15-től.”; „Megkeresem a megfelelő termet, és értesítelek, hol és hogyan gyakorolhatunk.”; a hibaüzenet „A jelentkezést most nem sikerült elküldeni. Az adataid itt maradtak, próbáld újra, vagy hívj: +36 70 316 1897.”
