@@ -487,3 +487,7 @@ A szerző az 1. mozdulatképet (oldalra lépés) jóváhagyta. A mozdulatképek 
 ### 2026-12-12 18:06 — Helen üzenetei szerzői döntésként; élesítés holnap
 
 A szerző megerősítette, hogy Helen repóba írt üzeneteit vele egyeztette, ezért azok szerzői döntésként érvényesek: a hat kapu lezárva (nincs újrafestés), az első elválasztó kiválasztva (csak ez kell), a nyitás és a faállás felülvizsgálandó utómunka, az élesítés az elsődleges, a grafikai utómunka nem blokkoló. Az élesítést a szerző holnap reggel egy Cloudflare-hozzáféréssel rendelkező agenttel intézi.
+
+## 2026. december 14. — A tusrajzos Tai Chi-oldal élesítése
+
+A szerző kérte, hogy a weboldal ma este élesedjen, és a Cloudflare-oldali munkát Claude végezze. Élesítve: `sarkadi-site` `9a0099a5` (forrás `1c25f4c`); visszaállítási pont `a7818d42`. Részletek: állapotfájl, 2026-12-14 este.

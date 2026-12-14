@@ -823,3 +823,12 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - Tai Chi-jelentkezés a csomagban: alapdátum 2027-01-06 (téli szünet 12-16 – 01-05), átadás a közös Google-űrlapra 7 előre kitöltött mezővel. Az élő Google-űrlap elfogad válaszokat; mind a hat kötelező kérdését (név, telefon, idősáv, „Mi hozott ide”, hozzájárulás, „Melyik út”) kitölti az átadás, mind szöveges mező. Valódi beküldés nem történt.
 - Élő állapot: `sarkadisandor.hu` a `b731c56` (11-26) kiadást futtatja; az Életutak visszahívás-fogadója él (`{"enabled":true}`).
 - Élesítési akadály: a Claude-környezet (`kadisan-testrepo`) eléri az `api.cloudflare.com`-ot, de a mentett Cloudflare-kulcsot az API formailag hibásnak jelzi (6111, Authorization-fejléc). A feltöltés ezért még nem történt meg. Nyitott még a szerző vizuális jóváhagyása Helen elválasztóira (12-12 18:35).
+
+### 2026-12-14 este — Claude: ÉLESÍTÉS megtörtént (tusrajzos Tengely és tempó)
+
+- A szerző kérésére (ma esti élesítés, a Cloudflare-munka Claude-ra bízva) a `sarkadi-site` Worker frissítve: **új verzió `9a0099a5-14b5-4e84-ba47-770baa44a501`**, forrás `1c25f4c` (`site/csendes-konyv`), kiadás `2026-12-14-tengely-es-tempo-tusrajzos`. Parancs: `npm run build && python3 scripts/package_site.py && wrangler deploy --config wrangler.site.jsonc --keep-vars`.
+- **Visszaállítási pont:** az előző élő verzió `a7818d42-f800-4258-b257-a79c8759d85c` (2026-11-26). Visszaállítás: `wrangler rollback a7818d42-f800-4258-b257-a79c8759d85c --config wrangler.site.jsonc`.
+- Éles ellenőrzés (saját domain): `/`, `/tai-chi/`, `/eletutak-talalkozasa/`, adatkezelés, impresszum 200; `release-version.json` az új forrást mutatja; 390 és 1440 px-en egy h1, nincs kilógás, törött kép vagy JS-hiba; a „Jövök” átadás a közös Google-űrlapra 9 mezővel (valódi beküldés nélkül); az Életutak visszahívás-fogadója `{"enabled":true}`. A megosztási kép a feltöltés utáni első percben 404-et adott, utána 200.
+- Változatlan: DNS, levelezés, a `sarkadi-kapcsolat` fogadó API, az Életutak rögzített élő példánya (b731c56). Helen elválasztói a csomag szerint élesek.
+- Technikai tanulság: a Claude-munkamenet hálózati kulcskezelése felülírja a Cloudflare fájlfeltöltési jegyét (401). Feltöltéshez kulcs nélküli környezet és parancsra szóló token kell. A szerző tokenje a beszélgetésben is szerepelt, ezért cserélendő (Cloudflare: API Tokens → Roll vagy törlés).
+- Következő: a token cseréje; a jóváhagyott mozdulatkép-hármas beépítése külön kiadásban; később saját Tai Chi-fogadó vagy -űrlap a zarándokkérdések nélkül.
