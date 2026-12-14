@@ -1,7 +1,7 @@
 // A tusrajzos „Tengely és tempó” oldal (/tai-chi/) valódi jelentkezése.
 // Az űrlap logikája közös: óranaptár, más időpont, Google-átadás (taichi-form.js).
 import {isConfigured} from './form.js';
-import {initTaiChiForm} from './taichi-form.js';
+import {initTaiChiForm, taiChiDirectEnabled} from './taichi-form.js';
 
 const config = window.SARKADI_CONFIG || {};
 const panel = document.getElementById('join-preview');
@@ -11,7 +11,7 @@ const individual = document.getElementById('individual-trigger');
 
 if (form) {
   initTaiChiForm(form, config);
-  if (isConfigured(config)) panel.querySelector('.draft-note').hidden = true;
+  if (isConfigured(config) || taiChiDirectEnabled(config)) panel.querySelector('.draft-note').hidden = true;
 }
 
 function openPanel(choice) {

@@ -75,7 +75,42 @@ export function taiChiPrefilledUrl(config, values, today = budapestToday()) {
   return url.href;
 }
 
+// Közvetlen jelentkezés (2026-12-14): a saját fogadó a tulajdonos Google-táblázatába ment,
+// külön „Tai Chi-jelentkezések” lapra. Csak igazolt mentés után ad sikert.
+export function taiChiDirectEnabled(config) {
+  return config?.taiChiDirect === true && typeof config.callbackEndpoint === 'string' && /^\/(?![\/\\])/.test(config.callbackEndpoint);
+}
+
+export function taiChiPayload(values, today = budapestToday()) {
+  const base = {
+    program: 'tai-chi',
+    name: String(values.name || '').trim(),
+    phone: String(values.phone || '').trim(),
+    email: String(values.email || '').trim(),
+    note: String(values.note || '').trim(),
+    consent: values.consent === true || values.consent === 'on',
+    website: String(values.website || ''),
+  };
+  if (values.time_choice === 'masik') {
+    if (!validOtherTime(values.other_time)) throw new Error('Írd meg, melyik nap és napszak lenne jó.');
+    return {...base, timeChoice: 'masik', otherTime: values.other_time.trim()};
+  }
+  if (!validClassDate(values.class_date, today)) throw new Error('Válassz egy szerdát, amikor van óra.');
+  return {...base, timeChoice: 'szerda', classDate: values.class_date};
+}
+
+export function taiChiThanks(payload) {
+  if (payload.timeChoice === 'masik') {
+    return 'Megkeresem a megfelelő termet, és értesítelek, hol és hogyan gyakorolhatunk.';
+  }
+  return `Várlak a Kesztyűgyárban: ${hosszuNap(payload.classDate)}, 10:30-tól, érkezés 10:15-től.`;
+}
+
 export function initTaiChiForm(form, config) {
+  const direct = taiChiDirectEnabled(config);
+  let requestId = '';
+  let lastFingerprint = '';
+  form.querySelectorAll('[data-mod]').forEach(el => { el.hidden = el.dataset.mod !== (direct ? 'kozvetlen' : 'google'); });
   const date = form.elements.class_date;
   const status = form.querySelector('.form-status');
   const submit = form.querySelector('[type=submit]');
@@ -112,7 +147,7 @@ export function initTaiChiForm(form, config) {
   showDate();
   // Az űrlap csak akkor látszik, ha a program betöltődött; addig csak a telefonszám és az e-mail-cím.
   form.hidden = false;
-  form.addEventListener('submit', event => {
+  form.addEventListener('submit', async event => {
     event.preventDefault();
     status.textContent = '';
     status.classList.remove('error');
@@ -136,6 +171,48 @@ export function initTaiChiForm(form, config) {
         ? 'Írd meg, melyik nap és napszak lenne jó neked.'
         : 'Kérlek, add meg a jelölt adatokat, és jelezd, hogy kéred az órával kapcsolatos egyeztetést.';
       status.classList.add('error'); invalid[0].focus(); return;
+    }
+    if (direct) {
+      let payload;
+      try {
+        payload = taiChiPayload(Object.fromEntries(new FormData(form)));
+      } catch (error) {
+        status.textContent = error.message; status.classList.add('error'); return;
+      }
+      // Ugyanaz az adat ugyanazzal az azonosítóval megy újra, így nem lesz dupla sor.
+      const fingerprint = JSON.stringify(payload);
+      if (!requestId || fingerprint !== lastFingerprint) { requestId = crypto.randomUUID(); lastFingerprint = fingerprint; }
+      const label = submit.innerHTML;
+      submit.disabled = true;
+      submit.textContent = 'Küldöm…';
+      status.textContent = '';
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 55000);
+      try {
+        const response = await fetch(config.callbackEndpoint, {
+          method: 'POST', credentials: 'same-origin', cache: 'no-store', signal: controller.signal,
+          headers: {'Content-Type': 'application/json', Accept: 'application/json'},
+          body: JSON.stringify({...payload, requestId}),
+        });
+        const result = await response.json().catch(() => null);
+        if (!response.ok || result?.ok !== true || result.requestId !== requestId) throw new Error('nincs visszaigazolás');
+        const done = document.createElement('div');
+        done.className = 'join-done';
+        done.setAttribute('role', 'status');
+        done.setAttribute('tabindex', '-1');
+        const head = document.createElement('h3'); head.textContent = 'Köszönöm, megkaptam a jelentkezésedet.';
+        const text = document.createElement('p'); text.textContent = taiChiThanks(payload);
+        done.append(head, text);
+        form.replaceWith(done);
+        done.focus();
+      } catch {
+        status.textContent = `A jelentkezést most nem sikerült elküldeni. Az adataid itt maradtak, próbáld újra, vagy hívj: ${config.phone ? config.phone.replace(/^\+36(\d{2})(\d{3})(\d{4})$/, '+36 $1 $2 $3') : ''}.`;
+        status.classList.add('error');
+      } finally {
+        clearTimeout(timer);
+        if (form.isConnected) { submit.disabled = false; submit.innerHTML = label; }
+      }
+      return;
     }
     if (!isConfigured(config)) {
       status.textContent = 'Ez még előnézet: a jelzésedet nem küldtük el. Az órára telefonon vagy e-mailben is jelezhetsz.';

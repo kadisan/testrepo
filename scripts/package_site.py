@@ -4,6 +4,7 @@ Never changes the existing landing-only Pages project. Legal and foreign pages
 stay on the previous published deployment through the domain router.
 """
 import json
+import os
 import html as html_module
 import re
 import shutil
@@ -37,6 +38,9 @@ config = (target / 'config.js').read_text()
 # reported as a confirmed Lead by the main/Tai Chi application.
 config = re.sub(r'formEnabled:\s*false', 'formEnabled: true', config)
 config = re.sub(r'metaPixelEnabled:\s*false', 'metaPixelEnabled: true', config)
+# Tai Chi közvetlen jelentkezés: csak kifejezett kérésre (TAICHI_DIRECT=1), az Apps Script frissítése után.
+if os.environ.get('TAICHI_DIRECT') == '1':
+    config = re.sub(r'taiChiDirect:\s*false', 'taiChiDirect: true', config)
 (target / 'config.js').write_text(config)
 landing = target / 'eletutak-talalkozasa/index.html'
 html = landing.read_text().replace('<meta name="robots" content="noindex,nofollow">', '<meta name="robots" content="index,follow">')
@@ -68,5 +72,5 @@ if updates!={'flow':1,'measurement':1,'date':1}:
 (target / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>https://sarkadisandor.hu'+p+'</loc></url>' for p in ['/', '/tai-chi/', '/eletutak-talalkozasa/'])+'</urlset>\n')
 (target / '_headers').write_text('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n\n/config.js\n  Cache-Control: no-store, max-age=0\n')
 commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=root, text=True).strip()
-(target / 'release-version.json').write_text(json.dumps({'sourceBranch':'site/csendes-konyv','sourceCommit':commit,'release':'2026-12-14-tengely-es-tempo-tusrajzos','googleFormHandoffEnabled':True,'callbackReceiverVerified':True}, ensure_ascii=False, indent=2)+'\n')
+(target / 'release-version.json').write_text(json.dumps({'sourceBranch':'site/csendes-konyv','sourceCommit':commit,'release':'2026-12-14-tai-chi-mozdulatkepek','googleFormHandoffEnabled':True,'callbackReceiverVerified':True,'taiChiDirect':os.environ.get('TAICHI_DIRECT') == '1'}, ensure_ascii=False, indent=2)+'\n')
 print(f'Élesítésre előkészített webes csomag: {target}')

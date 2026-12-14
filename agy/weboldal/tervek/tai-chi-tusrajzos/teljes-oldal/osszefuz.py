@@ -317,8 +317,37 @@ def elvalasztok(text):
 </style>""", 1)
     return text
 
+# Mozdulatkép-hármas (szerzői jóváhagyás 2026-12-13, beépítés 2026-12-14): a „Hová juthatsz el?”
+# bevezetője és a négy állomás közé. Forrás: ../hova-juthatsz-el/mozdulatkepek/README.md.
+# Széles nézetben és telefonon is három egymás mellett, a test teljes magassága látszik.
+# A webes változat háttere a lap papírszínére igazítva (public/images/tai-chi/mozdulatok/);
+# Helen eredeti fájljai a hova-juthatsz-el/mozdulatkepek/ mappában változatlanok.
+MOZD_DIR = HERE.parents[4] / "public" / "images" / "tai-chi" / "mozdulatok"
+MOZDULATOK = [
+    ("01-oldallepes", "Oldalra lépés", "Tai Chi-oldallépés: az egyik láb tart, a másik oldalra nyúlik.", 1280, 1600),
+    ("02-nyitas", "Nyitás", "Tai Chi-nyitás: a karok előre emelkednek, a kezek lazán lefelé lógnak.", 1122, 1402),
+    ("03-faallas", "Faállás", "Tai Chi-faállás: a karok kört formálnak a mellkas előtt.", 1122, 1402),
+]
+MOZD_URI = {n: "data:image/webp;base64," + _b64.b64encode((MOZD_DIR / f"{n}.webp").read_bytes()).decode()
+            for n, *_ in MOZDULATOK}
+MOZD_HORGONY = 'A Tai Chi ennél többet is tartogathat számodra.</p></div><div class="stages">'
+def mozdulatkepek(text):
+    elemek = "".join(
+        f'<li><figure><img src="{MOZD_URI[n]}" alt="{alt}" width="{w}" height="{h}" decoding="async" loading="lazy">'
+        f'<figcaption>{cim}</figcaption></figure></li>'
+        for n, cim, alt, w, h in MOZDULATOK)
+    blokk = f'<ul class="mozdulatok">{elemek}</ul>'
+    assert text.count(MOZD_HORGONY) == 1, "a mozdulatképek helye nem egyértelmű"
+    text = text.replace(MOZD_HORGONY, MOZD_HORGONY.replace('<div class="stages">', blokk + '<div class="stages">'), 1)
+    return text.replace("</style>", """
+.s-v5 .mozdulatok{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2.4vw,28px);max-width:729px;margin:34px auto 30px;padding:0}
+.s-v5 .mozdulatok figure{margin:0}
+.s-v5 .mozdulatok img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain}
+.s-v5 .mozdulatok figcaption{margin-top:8px;text-align:center;font:italic 400 17px/1.4 var(--serif,Georgia,serif);color:var(--muted)}
+</style>""", 1)
+
 assert html.count('id="preview"') == 1
-html = elvalasztok(egyseges_szin(jovok_gomb(egyseges_betu(html))))
+html = mozdulatkepek(elvalasztok(egyseges_szin(jovok_gomb(egyseges_betu(html)))))
 OUT.write_text(html, encoding="utf-8")
 print(f"{OUT.name}: {OUT.stat().st_size // 1024} KB")
 
@@ -375,8 +404,10 @@ FORM = """<div id="join-preview" hidden>
 <p class="field-help">Az elérhetőségeidet az órával kapcsolatos egyeztetéshez kérem.</p>
 <label for="class-note">Van kérdésed? <span class="optional-label">Nem kötelező.</span><textarea id="class-note" name="note" rows="3" maxlength="1000" placeholder="Ha szeretnél, írj pár szót."></textarea></label>
 <label class="consent join-consent"><input type="checkbox" name="consent" required><span>Elolvastam az <a id="privacy-link" href="/eletutak-talalkozasa/adatkezeles/" target="_blank" rel="noopener">adatkezelési tájékoztatót</a>, és hozzájárulok, hogy az órával kapcsolatban e-mailben vagy telefonon keress. <span aria-hidden="true">*</span></span></label>
-<button class="send-preview submit-button" type="submit">Tovább a véglegesítéshez <span aria-hidden="true">↗</span></button>
-<p class="field-help">A közös Google-űrlapon ellenőrizheted az adatokat, majd a Küldés gombbal véglegesíted a jelzésedet. Ez még nem helyfoglalás, és nem jár fizetési kötelezettséggel.</p>
+<label class="hp-field" aria-hidden="true">Ezt a mezőt hagyd üresen<input name="website" tabindex="-1" autocomplete="off"></label>
+<button class="send-preview submit-button" type="submit"><span data-mod="google">Tovább a véglegesítéshez <span aria-hidden="true">↗</span></span><span data-mod="kozvetlen" hidden>Jelentkezem</span></button>
+<p class="field-help" data-mod="google">A közös Google-űrlapon ellenőrizheted az adatokat, majd a Küldés gombbal véglegesíted a jelzésedet. Ez még nem helyfoglalás, és nem jár fizetési kötelezettséggel.</p>
+<p class="field-help" data-mod="kozvetlen" hidden>Ez még nem helyfoglalás, és nem jár fizetési kötelezettséggel.</p>
 <p class="form-status" role="status" aria-live="polite"></p>
 </form>
 </div>"""
@@ -397,6 +428,10 @@ SITE_CSS = """
 .s-v5 #join-preview .consent{display:block;position:relative;margin:22px 0 0;padding:2px 0 2px 32px;font:15px/1.55 var(--sans)}
 .s-v5 #join-preview .consent input{position:absolute;left:0;top:4px}
 .s-v5 #join-preview .form-status{margin:14px 0 0;font:15px/1.55 var(--sans)}
+.s-v5 #join-preview .hp-field{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.s-v5 .join-done{margin:8px 0 0;padding:18px 20px;border-left:3px solid var(--red);background:rgba(167,44,24,.05)}
+.s-v5 .join-done h3{margin:0 0 8px}
+.s-v5 .join-done p{margin:0;font:17px/1.6 var(--sans)}
 .s-v5 #join-preview .form-status.error{padding:10px 14px;border-left:3px solid var(--red);background:rgba(167,44,24,.06)}
 .s-v5 .site-footer{max-width:845px;margin:0 auto;padding:30px 58px 46px;border-top:1px solid var(--line);font:14.5px/1.6 var(--sans);color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 22px}
 .s-v5 .site-footer a{color:inherit;display:inline-block;padding-block:12px;margin-block:-12px}
@@ -441,7 +476,11 @@ site, n = re.subn(r'<script type="module">.*?</script>', '<script type="module" 
 assert n == 1, "a próbaszkript cseréje nem sikerült"
 site = site.replace("</main>", FOOTER.join(['<div class="s-v5">', "</div>"]) + "</main>", 1)
 site = site.replace(f'src="{ELV_URI}"', f'src="/images/tai-chi/tengely-es-tempo-elvalaszto-1-760.webp" srcset="{ELV_SRCSET}" sizes="(max-width: 780px) 100vw, 730px"')
-site = site.replace(f'src="{CTA_URI}"', f'src="/images/tai-chi/tengely-es-tempo-cta-jovok-720.webp" srcset="{CTA_SRCSET}" sizes="250px"')
+for n, *_ in MOZDULATOK:
+    w = dict((m[0], m[3]) for m in MOZDULATOK)[n]
+    site = site.replace(f'src="{MOZD_URI[n]}"',
+                        f'src="/images/tai-chi/mozdulatok/{n}-480.webp" srcset="/images/tai-chi/mozdulatok/{n}-480.webp 480w, /images/tai-chi/mozdulatok/{n}.webp {w}w" sizes="(max-width: 780px) 31vw, 230px"')
+site = site.replace(f'src="{CTA_URI}"',f'src="/images/tai-chi/tengely-es-tempo-cta-jovok-720.webp" srcset="{CTA_SRCSET}" sizes="250px"')
 site = extract_images(site)
 _visible = re.sub(r"<(style|script)[^>]*>.*?</\1>", "", site, flags=re.S)
 for leftover in ("TESZTÜZEM", "Beküldés – próba", "join-receipt", "ellenőrizendő", "PRÓBA", "Minta;"):

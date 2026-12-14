@@ -5,6 +5,9 @@ window.SARKADI_CONFIG = {
   // Az API elérhetőségét külön ellenőrizzük; fogadó nélkül nincs beküldés.
   callbackEnabled: true,
   callbackEndpoint: '/eletutak-talalkozasa/api/callback',
+  // Tai Chi: közvetlen jelentkezés a saját fogadóra, a Google-űrlap nélkül. Csak akkor kapcsold be,
+  // ha a tulajdonos Apps Scriptje már a Tai Chi-lapot is kezeli (integrations/callback/README.md).
+  taiChiDirect: false,
   formEnabled: false, // Csak a fogadás és a végleges tájékoztató ellenőrzése után.
   formAction: 'https://docs.google.com/forms/d/e/1FAIpQLSedMILa7IZE3Jx86ikaW4asKFDW2-Z-haClJwkU46LLfIJ-ww/formResponse',
   entries: {

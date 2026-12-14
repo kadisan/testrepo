@@ -64,8 +64,58 @@ async function readBody(request) {
   return JSON.parse(content);
 }
 
+const TEXT_CONTROL = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/;
+const EMAIL = /^[^\s@]{1,64}@[^\s@]+\.[^\s@]{2,}$/;
+
+function validDate(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return null;
+  const date = new Date(`${value}T12:00:00Z`);
+  return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value ? date : null;
+}
+
+// Tai Chi-jelentkezés (2026-12-14): a heti szerdai óra vagy más időpont kérése,
+// a zarándokutas Google-kérdések nélkül. Ugyanaz a fogadó, külön táblázatlap.
+function validateTaiChi(input) {
+  if (typeof input.requestId !== 'string' || !UUID.test(input.requestId)) return null;
+  if (typeof input.name !== 'string' || typeof input.phone !== 'string' || typeof input.email !== 'string') return null;
+  const name = input.name.trim();
+  const phone = input.phone.trim();
+  const email = input.email.trim();
+  if (!name || name.length > 120 || /[\u0000-\u001f\u007f]/.test(name)) return null;
+  const digits = phone.replace(/\D/g, '');
+  if (phone.length > 40 || !/^\+?[\d\s().-]+$/.test(phone) || digits.length < 7 || digits.length > 15) return null;
+  if (email.length > 254 || !EMAIL.test(email)) return null;
+  if (input.consent !== true) return null;
+  if (input.website !== undefined && (typeof input.website !== 'string' || input.website.trim())) return null;
+  const note = input.note === undefined ? '' : input.note;
+  if (typeof note !== 'string' || note.length > 1000 || TEXT_CONTROL.test(note)) return null;
+  let classDate = '';
+  let otherTime = '';
+  if (input.timeChoice === 'szerda') {
+    const date = validDate(input.classDate);
+    if (!date || date.getUTCDay() !== 3) return null;
+    classDate = input.classDate;
+  } else if (input.timeChoice === 'masik') {
+    if (typeof input.otherTime !== 'string') return null;
+    otherTime = input.otherTime.trim();
+    if (otherTime.length < 3 || otherTime.length > 160 || TEXT_CONTROL.test(otherTime)) return null;
+  } else {
+    return null;
+  }
+  return {
+    requestId: input.requestId.toLowerCase(),
+    program: 'tai-chi',
+    name, phone, email,
+    timeChoice: input.timeChoice,
+    classDate, otherTime,
+    note: note.trim(),
+    consent: true,
+  };
+}
+
 function validate(input) {
   if (!input || Array.isArray(input) || typeof input !== 'object') return null;
+  if (input.program === 'tai-chi') return validateTaiChi(input);
   if (typeof input.requestId !== 'string' || !UUID.test(input.requestId)) return null;
   if (typeof input.name !== 'string' || typeof input.phone !== 'string') return null;
   const name = input.name.trim();
