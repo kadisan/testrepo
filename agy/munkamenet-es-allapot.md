@@ -814,3 +814,12 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 
 - A gépi vektorhullámok (6 db, köztük a „Hová juthatsz el?” utáni) helyén Helen szárazecsetes vonása (`eredeti-grafika/tengely-es-tempo-elvalaszto-1.png`; web: `public/images/tai-chi/tengely-es-tempo-elvalaszto-1-760/1460.webp`), minden második tükrözve. `osszefuz.py`: `elvalasztok()`.
 - Ellenőrzés: node 51/51, Playwright 102/102, build rendben. A szerző vizuális jóváhagyására vár; utána élesítés a go/no-go szerint.
+
+### 2026-12-14 este — Claude: élesítés előtti ellenőrzés a mai állapoton (`aff46a3`)
+
+- 12-12 18:35 óta csak az `agy/` mappa változott; az alkalmazáskód és a csomag tartalma azonos a go/no-go-ban ellenőrzöttel.
+- Egységteszt 51/51 (Node 22-n `--test-isolation` nélkül; a projekt Node 24-et ajánl), Playwright 102/102, build és `package_site.py` rendben (16 MB).
+- A csomag helyi kiszolgálással: `/`, `/tai-chi/`, `/eletutak-talalkozasa/`, adatkezelés 390 és 1440 px-en: egy h1, nincs kilógás, törött kép, hibás erőforrás vagy JS-hiba.
+- Tai Chi-jelentkezés a csomagban: alapdátum 2027-01-06 (téli szünet 12-16 – 01-05), átadás a közös Google-űrlapra 7 előre kitöltött mezővel. Az élő Google-űrlap elfogad válaszokat; mind a hat kötelező kérdését (név, telefon, idősáv, „Mi hozott ide”, hozzájárulás, „Melyik út”) kitölti az átadás, mind szöveges mező. Valódi beküldés nem történt.
+- Élő állapot: `sarkadisandor.hu` a `b731c56` (11-26) kiadást futtatja; az Életutak visszahívás-fogadója él (`{"enabled":true}`).
+- Élesítési akadály: a Claude-környezet (`kadisan-testrepo`) eléri az `api.cloudflare.com`-ot, de a mentett Cloudflare-kulcsot az API formailag hibásnak jelzi (6111, Authorization-fejléc). A feltöltés ezért még nem történt meg. Nyitott még a szerző vizuális jóváhagyása Helen elválasztóira (12-12 18:35).
