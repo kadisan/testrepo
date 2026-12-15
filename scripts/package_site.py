@@ -67,10 +67,13 @@ policy=re.sub(r'<p\b[^>]*>.*?</p>',update_policy_paragraph,policy,flags=re.S)
 if updates!={'flow':1,'measurement':1,'date':1}:
     raise SystemExit('Az adatkezelési alap megváltozott; a technikai pontosítást újra ellenőrizni kell.')
 (target/'eletutak-talalkozasa/adatkezeles/index.html').write_text(policy)
+# A Tai Chi saját adatkezelési tájékoztatója (szerzői döntés, 2026-12-15): külön a Tai Chi-jelentkezésről.
+(target/'tai-chi'/'adatkezeles').mkdir(parents=True, exist_ok=True)
+shutil.copy2(root/'integrations/legal/tai-chi-adatkezeles.html', target/'tai-chi'/'adatkezeles'/'index.html')
 # No inherited preview-wide Disallow/noindex rule may enter the live build.
 (target / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://sarkadisandor.hu/sitemap.xml\n')
 (target / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>https://sarkadisandor.hu'+p+'</loc></url>' for p in ['/', '/tai-chi/', '/eletutak-talalkozasa/'])+'</urlset>\n')
 (target / '_headers').write_text('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n\n/config.js\n  Cache-Control: no-store, max-age=0\n')
 commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=root, text=True).strip()
-(target / 'release-version.json').write_text(json.dumps({'sourceBranch':'site/csendes-konyv','sourceCommit':commit,'release':'2026-12-14-tai-chi-mozdulatkepek','googleFormHandoffEnabled':True,'callbackReceiverVerified':True,'taiChiDirect':os.environ.get('TAICHI_DIRECT') == '1'}, ensure_ascii=False, indent=2)+'\n')
+(target / 'release-version.json').write_text(json.dumps({'sourceBranch':'site/csendes-konyv','sourceCommit':commit,'release':'2026-12-15-tai-chi-visszaigazolas','googleFormHandoffEnabled':True,'callbackReceiverVerified':True,'taiChiDirect':os.environ.get('TAICHI_DIRECT') == '1'}, ensure_ascii=False, indent=2)+'\n')
 print(f'Élesítésre előkészített webes csomag: {target}')

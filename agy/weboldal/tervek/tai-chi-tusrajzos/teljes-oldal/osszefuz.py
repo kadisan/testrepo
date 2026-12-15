@@ -420,11 +420,11 @@ FORM = """<div id="join-preview" hidden>
 <label class="other-time-field" for="class-other-time" hidden>Melyik nap és napszak lenne jó? <span aria-hidden="true">*</span><input id="class-other-time" name="other_time" maxlength="160" placeholder="Például kedd este" aria-describedby="other-time-help"><small class="field-help" id="other-time-help">Megkeresem a megfelelő termet, és értesítelek, hol és hogyan gyakorolhatunk.</small></label>
 <label class="date-field" for="class-date">Melyik szerdán jönnél? <span aria-hidden="true">*</span><input id="class-date" type="date" name="class_date" required aria-describedby="class-date-summary"><small class="date-summary" id="class-date-summary" aria-live="polite">Az óra 10:30-kor kezdődik, érkezés 10:15-től.</small></label>
 <label for="class-name">Neved <span aria-hidden="true">*</span><input id="class-name" name="name" required maxlength="120" autocomplete="name" placeholder="Ahogy szólíthatlak"></label>
-<label for="class-email">E-mail-címed <span aria-hidden="true">*</span><input id="class-email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="pelda@email.hu"></label>
-<label for="class-phone">Telefonszámod <span aria-hidden="true">*</span><input id="class-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel" placeholder="+36 …"></label>
-<p class="field-help">Az elérhetőségeidet az órával kapcsolatos egyeztetéshez kérem.</p>
+<p class="field-help contact-help" id="contact-help">Elég az egyik: e-mail-cím vagy telefonszám. Ha e-mail-címet adsz meg, visszaigazolást és az óra előtti napon egy emlékeztetőt küldök.</p>
+<label for="class-email">E-mail-címed<input id="class-email" name="email" type="email" maxlength="254" autocomplete="email" placeholder="pelda@email.hu" aria-describedby="contact-help"></label>
+<label for="class-phone">Telefonszámod<input id="class-phone" name="phone" type="tel" maxlength="30" autocomplete="tel" placeholder="+36 …" aria-describedby="contact-help"></label>
 <label for="class-note">Van kérdésed? <span class="optional-label">Nem kötelező.</span><textarea id="class-note" name="note" rows="3" maxlength="1000" placeholder="Ha szeretnél, írj pár szót."></textarea></label>
-<label class="consent join-consent"><input type="checkbox" name="consent" required><span>Elolvastam az <a id="privacy-link" href="/eletutak-talalkozasa/adatkezeles/" target="_blank" rel="noopener">adatkezelési tájékoztatót</a>, és hozzájárulok, hogy az órával kapcsolatban e-mailben vagy telefonon keress. <span aria-hidden="true">*</span></span></label>
+<label class="consent join-consent"><input type="checkbox" name="consent" required><span>Elolvastam az <a id="privacy-link" href="/tai-chi/adatkezeles/" target="_blank" rel="noopener">adatkezelési tájékoztatót</a>, és hozzájárulok, hogy az órával kapcsolatban e-mailben vagy telefonon keress. <span aria-hidden="true">*</span></span></label>
 <label class="hp-field" aria-hidden="true">Ezt a mezőt hagyd üresen<input name="website" tabindex="-1" autocomplete="off"></label>
 <button class="send-preview submit-button" type="submit"><span data-mod="google">Tovább a véglegesítéshez <span aria-hidden="true">↗</span></span><span data-mod="kozvetlen" hidden>Jelentkezem</span></button>
 <p class="field-help" data-mod="google">A közös Google-űrlapon ellenőrizheted az adatokat, majd a Küldés gombbal véglegesíted a jelzésedet. Ez még nem helyfoglalás, és nem jár fizetési kötelezettséggel.</p>
@@ -445,6 +445,7 @@ SITE_CSS = """
 .s-v5 #join-preview .invalid{border-color:var(--red)!important;box-shadow:0 0 0 1px var(--red)}
 .s-v5 #join-preview .field-help,.s-v5 #join-preview .date-summary{display:block;margin:6px 0 0;font:400 14.5px/1.5 var(--sans);color:var(--muted)}
 .s-v5 #join-preview .date-summary{color:var(--ink);font-weight:600}
+.s-v5 #join-preview .contact-help{margin:20px 0 -8px}
 .s-v5 #join-preview .optional-label{font-weight:400;color:var(--muted)}
 .s-v5 #join-preview .consent{display:block;position:relative;margin:22px 0 0;padding:2px 0 2px 32px;font:15px/1.55 var(--sans)}
 .s-v5 #join-preview .consent input{position:absolute;left:0;top:4px}
@@ -459,7 +460,7 @@ SITE_CSS = """
 @media (max-width:700px){.s-v5 .site-footer{padding:26px 22px 40px}}
 """
 
-FOOTER = """<footer class="site-footer"><span>© 2026 Sarkadi Sándor</span><a href="https://sarkadisandor.hu/">sarkadisandor.hu</a><a href="/eletutak-talalkozasa/impresszum/">Impresszum</a><a href="/eletutak-talalkozasa/adatkezeles/">Adatvédelem</a></footer>"""
+FOOTER = """<footer class="site-footer"><span>© 2026 Sarkadi Sándor</span><a href="https://sarkadisandor.hu/">sarkadisandor.hu</a><a href="/eletutak-talalkozasa/impresszum/">Impresszum</a><a href="/tai-chi/adatkezeles/">Adatvédelem</a></footer>"""
 
 
 def extract_images(text):

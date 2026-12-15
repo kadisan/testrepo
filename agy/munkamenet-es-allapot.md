@@ -873,3 +873,14 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 
 - Újratelepítés után (futás `49513538298`) a Claude-próba `200 {"ok":true}`; a „Tai Chi — új jelentkezés” levél megérkezett a kadisan@gmail.com-ra. A szerző saját próbája is sikeres: táblázat és e-mail rendben. A próbasorok törölhetők.
 - A Tai Chi élesítése lezárva. Nyitott (szerzői jóváhagyásra): saját Tai Chi-adatkezelési oldal (a hozzájárulási link most az Életutak adatkezelésére visz), visszaigazoló levél a jelentkezőnek, középső jelentkezési pont a hosszú oldalon.
+
+## 2026-12-15 — Margós mozdulatképek élesben; visszaigazolás, emlékeztető, saját adatkezelés (előkészítve)
+
+- **Élesítve** (GitHub Actions 49517531470, forrás c293a9c): a három mozdulatkép a „Hová juthatsz el?” állomásai mellett, bal margón; középső „Jövök – jelentkezés” gomb. Élő ellenőrzés: asztali és mobil nézetben a középső gomb kinyitja az űrlapot, nincs vízszintes túlcsordulás, JS-hiba nincs; `/tai-chi/api/jelentkezes` → `{"enabled":true}`.
+- **Előkészítve, nem éles:**
+  - Űrlap: név kötelező, e-mail-cím és telefonszám közül elég az egyik (böngésző, `src/taichi-api.js`, `integrations/tai-chi/Code.gs`).
+  - `Code.gs`: visszaigazoló levél a jelentkezőnek (ha adott e-mail-címet), emlékeztető az óra előtti 24 órában (`emlekeztetoBekapcsolasa()` egyszer, utána óránkénti `emlekeztetoKuldes`). Két új oszlop: „Óra napja”, „Visszaigazolás és emlékeztető”; a meglévő táblázat automatikusan megkapja. Feladó neve „Sarkadi Sándor”, válaszcím `melletted@sarkadisandor.hu` (`TAICHI_REPLY_TO` felülírja). Csak telefonos jelentkezőnek nincs automatikus üzenet (SMS később, GHL); a tulajdonosi értesítés ezt jelzi.
+  - Saját tájékoztató: `integrations/legal/tai-chi-adatkezeles.html` → `/tai-chi/adatkezeles/` (csomagolás + útvonal). Az űrlap és a lábléc „Adatvédelem” linkje ide mutat. Az Impresszum marad a régi címen.
+- Ellenőrzés: `node --test tests/*.test.js` 59/59, build, csomagolás; vite preview-ban üres elérhetőségnél mindkét mező hibát jelez, csak telefonszámmal sikeres a beküldés.
+- **Kiadási sorrend (fontos):** előbb az új `Code.gs` a „Tai Chi” Apps Script-projektbe + új verzió (Kezelés), és egyszer `emlekeztetoBekapcsolasa()`; csak utána a weboldal. Fordítva a csak telefonos jelentkezést a régi szkript elutasítaná.
+- Következő: szerzői jóváhagyás a levélszövegekre, az új feliratokra és a tájékoztatóra.

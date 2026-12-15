@@ -9,6 +9,7 @@ const callbackOrigin = 'https://sarkadi-kapcsolat.pages.dev';
 const taiChiApi = '/tai-chi/api/jelentkezes';
 const files = new Set([
   '/', '/index.html', '/tai-chi', '/tai-chi/', '/tai-chi/index.html',
+  '/tai-chi/adatkezeles', '/tai-chi/adatkezeles/', '/tai-chi/adatkezeles/index.html',
   '/config.js', '/robots.txt', '/sitemap.xml', '/release-version.json',
   '/favicon.ico', '/favicon-16.png', '/favicon-32.png',
   '/apple-touch-icon.png', '/icon-192.png', '/icon-512.png', '/forest-canopy.webp',
@@ -82,11 +83,12 @@ export async function handleSiteRequest(request, env = {}, {fetcher = fetch} = {
   if (!known) return preview ? new Response('Not found', {status:404}) : fetcher(request);
 
   if (url.protocol !== 'https:' || url.hostname === 'www.'+host ||
-      ['/index.html','/tai-chi','/tai-chi/index.html',prefix,prefix+'/index.html'].includes(url.pathname)) {
+      ['/index.html','/tai-chi','/tai-chi/index.html','/tai-chi/adatkezeles','/tai-chi/adatkezeles/index.html',prefix,prefix+'/index.html'].includes(url.pathname)) {
     url.protocol = 'https:';
     if (!preview) url.hostname = host;
     if (url.pathname === '/index.html') url.pathname = '/';
     if (['/tai-chi','/tai-chi/index.html'].includes(url.pathname)) url.pathname = '/tai-chi/';
+    if (['/tai-chi/adatkezeles','/tai-chi/adatkezeles/index.html'].includes(url.pathname)) url.pathname = '/tai-chi/adatkezeles/';
     if ([prefix,prefix+'/index.html'].includes(url.pathname)) url.pathname = prefix+'/';
     return Response.redirect(url.href, 308);
   }

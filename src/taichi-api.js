@@ -82,9 +82,11 @@ function validateTaiChi(input) {
   const phone = input.phone.trim();
   const email = input.email.trim();
   if (!name || name.length > 120 || /[\u0000-\u001f\u007f]/.test(name)) return null;
+  // Név kötelező; az e-mail-cím és a telefonszám közül legalább az egyik (szerzői döntés, 2026-12-15).
+  if (!phone && !email) return null;
   const digits = phone.replace(/\D/g, '');
-  if (phone.length > 40 || !/^\+?[\d\s().-]+$/.test(phone) || digits.length < 7 || digits.length > 15) return null;
-  if (email.length > 254 || !EMAIL.test(email)) return null;
+  if (phone && (phone.length > 40 || !/^\+?[\d\s().-]+$/.test(phone) || digits.length < 7 || digits.length > 15)) return null;
+  if (email && (email.length > 254 || !EMAIL.test(email))) return null;
   if (input.consent !== true) return null;
   if (input.website !== undefined && (typeof input.website !== 'string' || input.website.trim())) return null;
   const note = input.note === undefined ? '' : input.note;

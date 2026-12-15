@@ -163,9 +163,23 @@ export function initTaiChiForm(form, config) {
       if (element.name === 'phone') return !validPhone(element.value);
       return false;
     });
+    // Név kötelező; az e-mail-cím és a telefonszám közül elég az egyik (2026-12-15).
+    const email = form.elements.email;
+    const phone = form.elements.phone;
+    const noContact = !email.value.trim() && !phone.value.trim();
+    if (noContact) invalid.push(email, phone);
+    else {
+      if (email.value.trim() && !validEmail(email.value)) invalid.push(email);
+      if (phone.value.trim() && !validPhone(phone.value)) invalid.push(phone);
+    }
     if (invalid.length) {
       invalid.forEach(element => { element.classList.add('invalid'); element.setAttribute('aria-invalid', 'true'); });
-      status.textContent = invalid.includes(date)
+      const onlyContact = invalid.every(element => element === email || element === phone);
+      status.textContent = onlyContact && noContact
+        ? 'Add meg az e-mail-címedet vagy a telefonszámodat, hogy elérjelek.'
+        : onlyContact
+        ? 'Ellenőrizd az e-mail-címet vagy a telefonszámot.'
+        : invalid.includes(date)
         ? `Ezen a napon nincs óra. A következő óra: ${hosszuNap(nextWednesday())}. Válassz egy szerdát, amikor van óra, vagy jelöld, hogy más időpont lenne jó.`
         : invalid.includes(other)
         ? 'Írd meg, melyik nap és napszak lenne jó neked.'
@@ -201,7 +215,8 @@ export function initTaiChiForm(form, config) {
         done.setAttribute('role', 'status');
         done.setAttribute('tabindex', '-1');
         const head = document.createElement('h3'); head.textContent = 'Köszönöm, megkaptam a jelentkezésedet.';
-        const text = document.createElement('p'); text.textContent = taiChiThanks(payload);
+        const text = document.createElement('p');
+        text.textContent = taiChiThanks(payload) + (result.confirmationSent === true ? ' A visszaigazolást elküldtem az e-mail-címedre.' : '');
         done.append(head, text);
         form.replaceWith(done);
         done.focus();
