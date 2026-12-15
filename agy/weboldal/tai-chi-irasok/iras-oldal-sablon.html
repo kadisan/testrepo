@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Írások – Tengely és tempó (látványterv, 2. változat)</title>
+<style>
+:root{--paper:#F7F3EA;--ink:#292824;--muted:#6b6255;--red:#AA1804;--line:#dcd6c9;--card:#fffdf8;--serif:Georgia,'Noto Serif','Times New Roman',serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 19px/1.75 var(--serif)}
+a{color:inherit}
+img{max-width:100%;display:block}
+
+/* csak az előnézethez: állapotváltó */
+.demo{position:sticky;top:0;z-index:5;display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center;padding:10px 16px;background:#292824;color:#f7f3ea;font:13px/1.3 system-ui,sans-serif}
+.demo span{opacity:.75;margin-right:4px}
+.demo button{font:inherit;color:inherit;background:transparent;border:1px solid rgba(247,243,234,.4);border-radius:999px;padding:6px 12px;cursor:pointer}
+.demo button[aria-pressed=true]{background:#f7f3ea;color:#292824;border-color:#f7f3ea}
+.view{display:none}.view.on{display:block}
+
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(16px,4vw,50px)}
+header.site{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 0 22px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{width:44px;height:44px}
+.brand b{display:block;font-weight:400;font-size:19px;line-height:1.2}
+.brand small{display:block;font-size:10.5px;letter-spacing:.22em;color:var(--muted);margin-top:4px}
+nav.main{display:flex;gap:26px;font-size:15px;align-items:center}
+nav.main a{text-decoration:none}
+nav.main a[aria-current]{border-bottom:1px solid var(--red);padding-bottom:2px}
+nav.main .back{font-size:13px;color:var(--muted)}
+
+/* egyetlen, csendes szövegoszlop */
+.oszlop{max-width:640px;margin:0 auto}
+article{padding:72px 0 40px}
+.kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+h1{font-weight:400;font-style:italic;font-size:clamp(36px,5.4vw,54px);line-height:1.1;letter-spacing:-.01em;margin:0 0 20px}
+.meta{font-size:14.5px;color:var(--muted);margin:0 0 56px}
+.meta .ido{color:var(--red)}
+article p{margin:0 0 1.2em}
+article p.egy{font-style:italic;margin:1.8em 0}
+article .idezet{margin:2em 0;padding:4px 0 4px 26px;border-left:2px solid var(--red);font-size:21px;line-height:1.65}
+article h2{font-weight:400;font-size:26px;line-height:1.3;margin:2.4em 0 .8em}
+.pihen{text-align:center;color:var(--muted);letter-spacing:.6em;margin:2.6em 0;font-size:15px}
+
+.gyakorlat{margin:2.6em 0 0;padding:26px 28px;background:var(--card);border:1px solid var(--line)}
+.gyakorlat .cim{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin:0 0 10px}
+.gyakorlat h3{font-weight:400;font-style:italic;font-size:26px;margin:0 0 14px}
+.gyakorlat ol{margin:0;padding-left:1.2em}
+.gyakorlat li{margin:.35em 0}
+
+/* következő alkalmak – átkattintás nélkül is elég */
+.alkalmak{margin:0;padding:20px 28px 8px;border:1px solid var(--line);border-top:0;font-size:16.5px;line-height:1.55}
+.alkalmak .cim{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.alkalmak ul{list-style:none;margin:0;padding:0}
+.alkalmak li{display:grid;grid-template-columns:200px 1fr auto;gap:4px 16px;align-items:baseline;padding:12px 0;border-top:1px solid var(--line)}
+.alkalmak li:first-child{border-top:0}
+.alkalmak b{font-weight:600}
+.alkalmak .kik{display:block;color:var(--muted);font-size:14.5px}
+.alkalmak a{color:var(--red);white-space:nowrap;font-size:15px}
+.kit{background:#f1e6c9;border-bottom:1px dashed #b38a2e;padding:0 3px;font-style:normal}
+
+.szerda{margin:3em 0 0}
+.szerda .adat{font-size:15.5px;color:var(--muted);margin:.4em 0 0}
+.cta{display:inline-block;width:230px;margin:14px 0 6px}
+.cta img{width:100%;height:auto}
+.alairas{margin-top:1.8em}
+.tovabb{margin:2.6em 0 0;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:17px}
+.tovabb a{color:var(--red)}
+.linkek{margin:2em 0 0;font-size:16.5px}
+.linkek h2{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:400}
+.linkek ul{margin:0;padding-left:1.1em}
+.linkek li{margin:.3em 0}
+
+.felirat{margin:56px 0 80px;padding:28px;background:var(--card);border:1px solid var(--line)}
+.felirat h2{font-weight:400;font-size:22px;margin:0 0 6px}
+.felirat p{margin:0 0 14px;font-size:16.5px;line-height:1.6}
+.felirat label{display:block;font-size:15px;margin:0 0 6px}
+.felirat .sor{display:flex;gap:10px;flex-wrap:wrap}
+.felirat input{flex:1 1 240px;min-width:0;font:inherit;font-size:16px;padding:11px 12px;border:1px solid #b9ad9a;background:#fff;border-radius:0}
+.felirat button,.gomb{display:inline-block;font:600 15px/1 var(--serif);color:#fff;background:var(--red);border:0;padding:14px 18px;cursor:pointer;text-decoration:none}
+.felirat small{display:block;color:var(--muted);font-size:13.5px;margin-top:12px;line-height:1.5}
+.felirat .koszi{display:none;font-size:17px}
+.felirat.kesz form{display:none}.felirat.kesz .koszi{display:block}
+.felirat .koszi a{color:var(--red)}
+
+/* lejárt állapot */
+.lejart{padding:80px 0 20px}
+.lejart h1{font-size:clamp(32px,4.6vw,46px)}
+.kartya{margin:34px 0;padding:24px 26px;background:var(--card);border:1px solid var(--line)}
+.kartya p{margin:.3em 0}
+.kartya a.cim{font-size:23px;font-style:italic;text-decoration:none;border-bottom:1px solid var(--red)}
+
+/* levél előnézet */
+.levelkeret{max-width:640px;margin:50px auto 90px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 40px rgba(41,40,36,.08)}
+.levelfej{padding:16px 22px;border-bottom:1px solid var(--line);font:14px/1.6 system-ui,sans-serif;color:#555}
+.levelfej b{color:#222}
+.level{padding:30px 34px 34px;font-size:18px}
+.level .megsz{font-size:21px;margin:0 0 18px}
+.level .gomb{margin:18px 0 6px}
+.level small{display:block;color:var(--muted);font-size:14.5px}
+.level .lab{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);line-height:1.55}
+
+/* a Tai Chi-főoldal részlete */
+.taichi{padding:70px 0 20px}
+.taichi .megj{font:13px/1.5 system-ui,sans-serif;color:var(--muted);border:1px dashed var(--line);padding:10px 14px;margin:0 0 34px}
+.taichi h2.nagy{font-weight:400;font-style:italic;font-size:clamp(30px,4.4vw,42px);line-height:1.15;margin:0 0 14px}
+.most{margin:22px 0 0;padding:16px 0 0;border-top:1px solid var(--line);font-size:16.5px}
+.most a{color:var(--red)}
+
+footer.site{border-top:1px solid var(--line);padding:22px 0 40px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 22px}
+footer.site a{color:var(--muted)}
+
+@media (max-width:600px){
+  body{font-size:18px}
+  nav.main{gap:16px;font-size:14px}
+  nav.main .back{display:none}
+  .brand b{font-size:17px}
+  article{padding-top:44px}
+  .meta{margin-bottom:40px}
+  .gyakorlat{padding:20px 18px}
+  .alkalmak{padding:16px 18px 6px}
+  .alkalmak li{grid-template-columns:1fr auto}
+  .alkalmak li .mikor{grid-column:1 / -1;grid-row:2}
+  .felirat{padding:22px 18px}
+  .level{padding:24px 20px}
+}
+</style>
+</head>
+<body>
+<div class="demo" role="group" aria-label="Előnézeti állapot (csak a tervben)">
+  <span>Előnézet:</span>
+  <button type="button" data-v="iras" aria-pressed="true">Az írás (7 napig)</button>
+  <button type="button" data-v="lejart" aria-pressed="false">Lejárt állapot</button>
+  <button type="button" data-v="level" aria-pressed="false">A levél</button>
+  <button type="button" data-v="taichi" aria-pressed="false">Feliratkozás a Tai Chi-oldalon</button>
+</div>
+
+<div class="wrap">
+<header class="site">
+  <a class="brand" href="#"><img src="{{PECSET}}" alt="Tengely és tempó pecsét"><span><b>Tengely és tempó</b><small>TAI CHI FLOW</small></span></a>
+  <nav class="main" aria-label="Fő navigáció"><a href="#">Gyakorlás</a><a href="#" aria-current="page">Írások</a><a class="back" href="#">sarkadisandor.hu</a></nav>
+</header>
+
+<!-- ===================== AZ ÍRÁS ===================== -->
+<main class="view on" id="iras">
+<div class="oszlop">
+<article>
+  <p class="kicker">Írások · 1.</p>
+  <h1>A szakács, akinek nem csorbult ki a kése</h1>
+  <p class="meta">6 perc olvasás · <span class="ido">Elérhető december 22-ig</span></p>
+
+  <p>Csuang-ce, a Krisztus előtti 4. században élt kínai gondolkodó, leír egy jelenetet egy fejedelmi konyháról.</p>
+  <p>Ting szakács egy ökröt bont. A keze, a válla, a lába és a térde egyetlen mozdulatban halad. A kés hangja olyan, mintha zenére táncolna. A fejedelem megáll az ajtóban, és nem hisz a szemének.</p>
+  <p>– Hogyan lehet valaki ennyire ügyes? – kérdezi.</p>
+  <p>Ting leteszi a kést.</p>
+  <p class="egy">Amit mond, az nem az ügyességről szól.</p>
+  <p class="idezet">A jó szakács évente cseréli a kését, mert vág vele. Az átlagos havonta, mert töri. Az én késem tizenkilenc éve ugyanaz, és olyan éles, mintha most jött volna le a fenőkőről. Mert nem vágok. A pengém a hézagokat követi, amelyek eleve ott vannak.</p>
+  <p>Valószínűleg ismered az ellenkezőjét.</p>
+  <p>A vállad lassan a füled felé húzódik a billentyűzet fölött. Felfelé a lépcsőn visszatartod a lélegzeted. A zsebedben ökölbe szorul a kezed, miközben semmi okod rá. Egész nap vágsz, ott is, ahol hézag van.</p>
+
+  <h2>Nem az erő hiányzik</h2>
+  <p>Hanem az erő van túl sok, rossz helyen. A Tai Chiban ennek az ellenkezőjére külön szó van: <em>szung</em>. Nem ernyedtséget jelent. Azt jelenti, hogy semmi nem dolgozik feleslegesen, és ami dolgozik, az a helyén dolgozik.</p>
+  <p>Ting tizenkilenc évig nem élezte újra a kését. Nem azért, mert jobb pengéje volt. Azért, mert megtanulta, hol enged az anyag.</p>
+
+  <section class="gyakorlat" aria-labelledby="gy-cim">
+    <p class="cim">Egy perc gyakorlás</p>
+    <h3 id="gy-cim">Keresd meg a hézagot</h3>
+    <ol>
+      <li>Állj meg ott, ahol vagy. A lábad csípőszélességben, a térded puha.</li>
+      <li>Egy kilégzésnyit engedd le a vállad.</li>
+      <li>Nézd meg, hol tartasz még feleslegesen: állkapocs, tenyér, has.</li>
+      <li>Ne javítsd erővel. Csak vedd észre, és várj egy lélegzetnyit.</li>
+    </ol>
+  </section>
+  <section class="alkalmak" aria-labelledby="alk-cim">
+    <p class="cim" id="alk-cim">Következő alkalmak</p>
+    <ul>
+      <li><b>Zarándoklat</b><span class="mikor"><span class="kit">[időpont]</span> · <span class="kit">[helyszín]</span></span><a href="https://zarandoklat.com" target="_blank" rel="noopener">Részletek</a></li>
+      <li><span><b>Fák Bölcsessége</b><span class="kik">Molnár Szilvia és Sarkadi Sándor</span></span><span class="mikor"><span class="kit">[időpont]</span> · <span class="kit">[helyszín]</span></span><a href="https://fakbolcsessege.com" target="_blank" rel="noopener">Részletek</a></li>
+    </ul>
+  </section>
+
+  <div class="szerda">
+    <p>Szerdánként a Kesztyűgyárban ezt gyakoroljuk együtt: lassan, figyelemmel, egymás mellett. Ha szeretnéd kipróbálni, gyere el.</p>
+    <p class="adat">Szerda 10:30 · Kesztyűgyár, Budapest VIII., Mátyás tér 15. · Nincs fix díj, önkéntes adomány</p>
+    <a class="cta" href="#"><img src="{{CTA}}" alt="Jövök – jelentkezés" width="720" height="241"></a>
+    <p class="alairas">Szeretettel:<br>Sándor</p>
+  </div>
+
+  <p class="tovabb">Ha tetszett ez az írás, <a href="#">küldd tovább</a> valakinek, akinek most jól jön egy perc a hézagban.</p>
+
+  <section class="linkek" aria-labelledby="l-cim">
+    <h2 id="l-cim">Hasznos linkek</h2>
+    <ul>
+      <li><a href="#">Csuang-ce magyarul (forrás később)</a></li>
+      <li><a href="#">Videó: a hézag mozdulatban (később)</a></li>
+    </ul>
+  </section>
+</article>
+
+<section class="felirat" aria-labelledby="f-cim">
+  <form onsubmit="this.parentNode.classList.add('kesz');return false">
+    <h2 id="f-cim">Szeretnéd megkapni a következő írást?</h2>
+    <p>Ha új írás jelenik meg, e-mailben szólok.</p>
+    <label for="f-email">E-mail-címed</label>
+    <div class="sor"><input id="f-email" type="email" placeholder="pelda@email.hu" autocomplete="email"><button type="submit">Feliratkozom</button></div>
+    <small>Csak akkor írok, ha új írás jelenik meg. Bármikor leiratkozhatsz. <a href="#">Adatkezelés</a></small>
+  </form>
+  <p class="koszi">Köszönöm! A következő írást elküldöm.</p>
+</section>
+</div>
+</main>
+
+<!-- ===================== LEJÁRT ===================== -->
+<main class="view" id="lejart">
+<div class="oszlop">
+<div class="lejart">
+  <p class="kicker">Írások</p>
+  <h1>Ez az írás már nem olvasható.</h1>
+  <p>Az írásaim hét napig érhetők el. Utána visszakerülnek a jegyzeteim közé, és tovább dolgozom velük.</p>
+  <div class="kartya">
+    <p class="kicker" style="margin-bottom:8px">Most olvasható</p>
+    <a class="cim" href="#">Lassan, de nem lomhán</a>
+    <p style="color:var(--muted);font-size:15px;margin-top:10px">Elérhető december 29-ig</p>
+  </div>
+  <div class="szerda" style="margin-top:0">
+    <p>Ha inkább gyakorolnál: szerdánként 10:30-tól várlak a Kesztyűgyárban.</p>
+    <a class="cta" href="#" style="width:200px"><img src="{{CTA}}" alt="Jövök – jelentkezés" width="720" height="241"></a>
+  </div>
+</div>
+<section class="felirat" aria-labelledby="f-cim2">
+  <form onsubmit="this.parentNode.classList.add('kesz');return false">
+    <h2 id="f-cim2">Szeretnéd megkapni a következő írást?</h2>
+    <p>Ha új írás jelenik meg, e-mailben szólok.</p>
+    <label for="f-email2">E-mail-címed</label>
+    <div class="sor"><input id="f-email2" type="email" placeholder="pelda@email.hu" autocomplete="email"><button type="submit">Feliratkozom</button></div>
+    <small>Csak akkor írok, ha új írás jelenik meg. Bármikor leiratkozhatsz. <a href="#">Adatkezelés</a></small>
+  </form>
+  <p class="koszi">Köszönöm! A következő írást elküldöm.</p>
+</section>
+</div>
+</main>
+
+<!-- ===================== LEVÉL ===================== -->
+<main class="view" id="level">
+<div class="levelkeret">
+  <div class="levelfej"><b>Sarkadi Sándor</b><br>Tárgy: <b>Tizenkilenc év, egy kés</b></div>
+  <div class="level">
+    <p class="megsz">Drága Gyakorló!</p>
+    <p>Egy szakács tizenkilenc évig használta ugyanazt a kést, és nem csorbult ki.</p>
+    <p>Nem azért, mert jobb kése volt, mint a többieknek. Hanem valami miatt, amit a legtöbben egész nap pont fordítva csinálunk.</p>
+    <a class="gomb" href="#">Olvasd tovább »</a>
+    <small>Az írás 7 napig olvasható, december 22-ig.</small>
+    <p style="margin-top:24px">Szeretettel:<br>Sándor</p>
+    <p class="lab">Ezt a levelet azért kaptad, mert feliratkoztál a Tai Chi-írásaimra. Ha nem szeretnél több levelet, <a href="#">itt leiratkozhatsz</a>.</p>
+  </div>
+</div>
+</main>
+
+<!-- ===================== A TAI CHI-OLDALON ===================== -->
+<main class="view" id="taichi">
+<div class="oszlop">
+<div class="taichi">
+  <p class="megj">Ez a doboz a Tai Chi-oldalon jelenne meg, a jelentkezési rész alatt. A színek és a betűk ott a meglévő tusrajzos oldalhoz igazodnak.</p>
+  <section class="felirat" style="margin-top:0" aria-labelledby="f-cim3">
+    <form onsubmit="this.parentNode.classList.add('kesz');return false">
+      <p class="kicker" style="margin-bottom:10px">Írások</p>
+      <h2 class="nagy" id="f-cim3">Egy történet, egy perc gyakorlás</h2>
+      <p>Időnként írok a gyakorlásról. Ha új írás jelenik meg, e-mailben szólok. Minden írás hét napig olvasható.</p>
+      <label for="f-email3">E-mail-címed</label>
+      <div class="sor"><input id="f-email3" type="email" placeholder="pelda@email.hu" autocomplete="email"><button type="submit">Feliratkozom</button></div>
+      <small>Csak akkor írok, ha új írás jelenik meg. Bármikor leiratkozhatsz. <a href="#">Adatkezelés</a></small>
+      <p class="most">Nézd meg, mire számíthatsz. Most olvasható: <a href="#" data-ugras="iras">A szakács, akinek nem csorbult ki a kése »</a></p>
+    </form>
+    <p class="koszi">Köszönöm! A következő írást elküldöm. Addig is itt olvashatod az aktuálisat: <a href="#" data-ugras="iras">A szakács, akinek nem csorbult ki a kése »</a></p>
+  </section>
+</div>
+</div>
+</main>
+
+<footer class="site"><span>© 2026 Sarkadi Sándor</span><a href="#">sarkadisandor.hu</a><a href="#">Impresszum</a><a href="#">Adatvédelem</a></footer>
+</div>
+
+<script>
+function mutat(v){
+  document.querySelectorAll('.demo button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===v));
+  document.querySelectorAll('.view').forEach(el=>el.classList.toggle('on',el.id===v));
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('.demo button').forEach(b=>b.addEventListener('click',()=>mutat(b.dataset.v)));
+document.querySelectorAll('[data-ugras]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();mutat(a.dataset.ugras)}));
+</script>
+</body>
+</html>

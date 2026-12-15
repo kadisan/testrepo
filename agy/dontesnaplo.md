@@ -525,3 +525,10 @@ Weboldal (jóváhagyva): „Hozzájárulás: Nincs fix díj”, „Nincs fix dí
 ## 2026-12-15 — Tai Chi-írások (parkoló, irány rögzítve)
 
 Minta: a Szemléletfejlesztés levelei (rövid felvezető levél, egyetlen „folytatás” gomb, „csak 5 napig elérhető”, aláírás, leiratkozás). A szerző döntései: **7 nap** elérhetőség; lejárat után **archívumba** kerül, mert a szakmai anyaggal később tovább dolgozik (poszt, videó); az 5–10 fős Tai Chi-lista hozzájárult a levelekhez. Az archívum a szerző munkaanyaga, nem nyilvános; ezért az írások szövege nem a nyilvános repóba kerül. Az aloldal neve még nyitott.
+
+## 2026-12-15 — Tai Chi-írások: az oldal szerkezete (szerzői pontosítás)
+
+- **Wabi-sabi szemlélet:** az írás oldala letisztult, egyetlen szövegoszlop: cím, történet, tagolás. Nincs szerzői bemutatkozás (kép, tények) és nincs testimonial. Ez felülírja a Szemléletfejlesztés-minta oldalsávját.
+- **A végén ebben a sorrendben:** egy perc gyakorlás; alatta a következő zarándoklat és a következő Fák Bölcsessége-alkalom időponttal és helyszínnel, hogy ne kelljen átkattintani (a „Részletek” új lapon nyílik); a szerdai óra adatai a „Jövök” gombbal, mert a jelentkezésből a szerző tudja, kire számíthat; végül egy feliratkozó doboz annak, aki a weboldalról érkezik.
+- **Megszólítás a levélben:** „Drága Gyakorló!” mindenkinek (a feliratkozók egy részének neve nem olvasható ki).
+- **Feliratkozás a Tai Chi-oldalon:** a feliratkozó doboz az aktuális írásra is mutat („Nézd meg, mire számíthatsz”).
