@@ -62,6 +62,11 @@ test('the API forwards a valid Tai Chi sign-up and rejects bad dates or a filled
   assert.equal(off.status, 503, 'az Életutak kulcsaival nem működik');
   assert.deepEqual(await (await handleTaiChiRequest(new Request(endpoint), env)).json(), { enabled: true });
   assert.deepEqual(await (await handleTaiChiRequest(new Request(endpoint), eletutak)).json(), { enabled: false });
+  const rejected = await handleTaiChiRequest(post(signup), env, { fetcher: async () => Response.json({ ok: false, error: 'unauthorized' }), retryTimeoutsMs: [] });
+  assert.equal(rejected.status, 502);
+  assert.equal((await rejected.json()).reason, 'unauthorized', 'a fogadó hibakódja látszik');
+  const login = await handleTaiChiRequest(post(signup), env, { fetcher: async () => new Response(null, { status: 302, headers: { Location: 'https://accounts.google.com/ServiceLogin' } }), retryTimeoutsMs: [] });
+  assert.equal((await login.json()).reason, 'google_login_required');
   const notTaiChi = await handleTaiChiRequest(post({ ...signup, program: 'eletutak' }), env, { fetcher: () => assert.fail('no write') });
   assert.equal(notTaiChi.status, 400);
   for (const bad of [{ classDate: '2027-01-07' }, { classDate: '2027-02-31' }, { email: 'nem-email' }, { website: 'spam' },

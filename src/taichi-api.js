@@ -134,9 +134,9 @@ async function deliver(config, payload, fetcher, signal) {
     signal,
   });
   for (let redirects = 0; [301, 302, 303, 307, 308].includes(response.status); redirects++) {
-    if (redirects >= 2) throw new Error('receiver');
+    if (redirects >= 2) throw new Error('too_many_redirects');
     const next = trustedOutputRedirect(response.headers.get('Location'), currentUrl);
-    if (!next) throw new Error('receiver');
+    if (!next) throw new Error(/accounts\.google\.com/.test(response.headers.get('Location') || '') ? 'google_login_required' : 'unexpected_redirect');
     // Release the discarded redirect body before opening Google's output URL.
     await response.body?.cancel();
     // Apps Script's ContentService redirects to Google-hosted output. Never
@@ -146,11 +146,12 @@ async function deliver(config, payload, fetcher, signal) {
       method: 'GET', headers: { Accept: 'application/json' }, redirect: 'manual', signal,
     });
   }
-  if (!response.ok) throw new Error('receiver');
+  if (!response.ok) throw new Error(`http_${response.status}`);
   const type = response.headers.get('Content-Type') || '';
-  if (!/^application\/json(?:;|$)/i.test(type)) throw new Error('receiver');
+  if (!/^application\/json(?:;|$)/i.test(type)) throw new Error('not_json');
   const result = await readBody(response);
-  if (result?.ok !== true || result.requestId !== payload.requestId) throw new Error('unconfirmed');
+  if (result?.ok !== true) throw new Error(typeof result?.error === 'string' ? result.error : 'unconfirmed');
+  if (result.requestId !== payload.requestId) throw new Error('unconfirmed');
   return result;
 }
 
@@ -210,10 +211,13 @@ export async function handleTaiChiRequest(request, env = {}, { fetcher = fetch, 
       }),
     ]);
     return reply({ ok: true, requestId: payload.requestId });
-  } catch {
+  } catch (error) {
+    // A fogadó rövid hibakódja (pl. unauthorized, google_login_required) a hibakereséshez;
+    // adatot vagy kulcsot nem tartalmaz.
+    const reason = /^[a-z0-9_]{1,40}$/.test(error?.message || '') ? error.message : 'unknown';
     // Időtúllépés a mentés után is történhet: a böngésző ugyanazzal a requestId-vel
     // próbálkozik újra, a fogadó pedig a már mentett sort adja vissza.
-    return reply({ ok: false, error: GENERIC_ERROR, retryable: true }, controller.signal.aborted ? 504 : 502);
+    return reply({ ok: false, error: GENERIC_ERROR, retryable: true, reason }, controller.signal.aborted ? 504 : 502);
   } finally {
     clearTimeout(timeout);
   }
