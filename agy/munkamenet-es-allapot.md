@@ -915,3 +915,9 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - **Adatkezelés:** `integrations/legal/tai-chi-adatkezeles.html` új 7. pont (`#irasok`).
 - Ellenőrzés: `node --test tests/*.test.js` 69/69 (új: `tests/taichi-irasok.test.js`), `npm run build` rendben, mobil és asztali képernyőkép.
 - **Következő lépés:** a szerző jóváhagyja a levelet; az Apps Script frissítése (Code.gs beillesztése, `irasokBeallitasa` futtatása, Új verzió); kiadás; az írás Drive-fájljának létrehozása (ezzel indul a küldés). Később: feliratkozó doboz a Tai Chi-főoldalon is.
+
+### 2026-12-15 — Claude: Tai Chi-írások élesben, első levél
+
+- Kiadás: run 49548801072 (66d27d4), sikeres. Élő: `/tai-chi/irasok/`, `/tai-chi/irasok/2026-12-15/`, `/tai-chi/leiratkozas/`, adatkezelés `#irasok`. Az Apps Script frissítve (a szerző: `irasokBeallitasa`, Új verzió), az élő API válaszol.
+- A mai írás a Drive-on: `tai-chi-iras-2026-12-15.md` (megjelenés 14:17, lejárat 2026-12-22 23:59); archívum: `kadisan/tai-chi-irasok` 4aaa8f7. A régi, teljes levelet tartalmazó Gmail-piszkozat törölve.
+- Heti Claude-feladat: szombat 9:47 (Budapest), a hétfői írás előkészítése jóváhagyásra.
