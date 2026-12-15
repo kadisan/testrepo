@@ -91,6 +91,10 @@ function validateTaiChi(input) {
   if (input.website !== undefined && (typeof input.website !== 'string' || input.website.trim())) return null;
   const note = input.note === undefined ? '' : input.note;
   if (typeof note !== 'string' || note.length > 1000 || TEXT_CONTROL.test(note)) return null;
+  // Önkéntes, bizalmas egészségi megjegyzés (különleges adat): csak külön, kifejezett hozzájárulással.
+  const health = input.health === undefined ? '' : input.health;
+  if (typeof health !== 'string' || health.length > 1000 || TEXT_CONTROL.test(health)) return null;
+  if (health.trim() && input.healthConsent !== true) return null;
   let classDate = '';
   let otherTime = '';
   if (input.timeChoice === 'szerda') {
@@ -111,6 +115,8 @@ function validateTaiChi(input) {
     timeChoice: input.timeChoice,
     classDate, otherTime,
     note: note.trim(),
+    health: health.trim(),
+    healthConsent: Boolean(health.trim()),
     consent: true,
   };
 }

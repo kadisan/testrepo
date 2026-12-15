@@ -884,3 +884,4 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - Ellenőrzés: `node --test tests/*.test.js` 59/59, build, csomagolás; vite preview-ban üres elérhetőségnél mindkét mező hibát jelez, csak telefonszámmal sikeres a beküldés.
 - **Kiadási sorrend (fontos):** előbb az új `Code.gs` a „Tai Chi” Apps Script-projektbe + új verzió (Kezelés), és egyszer `emlekeztetoBekapcsolasa()`; csak utána a weboldal. Fordítva a csak telefonos jelentkezést a régi szkript elutasítaná.
 - Következő: szerzői jóváhagyás a levélszövegekre, az új feliratokra és a tájékoztatóra.
+- 2026-12-15, kiegészítés: önkéntes, bizalmas egészségi megjegyzés az űrlapon (`health` + `healthConsent`), új oszlop „Egészségi megjegyzés (bizalmas)” (14.), levelekbe nem kerül, egy év után az óránkénti futás törli. Tájékoztató 3. pontja átírva (`#egeszseg`). Tesztek 60/60; böngészőben: a külön hozzájárulás csak kitöltéskor jelenik meg, nélküle nem küld.

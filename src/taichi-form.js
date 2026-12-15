@@ -88,6 +88,9 @@ export function taiChiPayload(values, today = budapestToday()) {
     phone: String(values.phone || '').trim(),
     email: String(values.email || '').trim(),
     note: String(values.note || '').trim(),
+    // Önkéntes, bizalmas egészségi megjegyzés: csak külön, kifejezett hozzájárulással megy tovább.
+    health: String(values.health || '').trim(),
+    healthConsent: Boolean(String(values.health || '').trim()) && (values.health_consent === true || values.health_consent === 'on'),
     consent: values.consent === true || values.consent === 'on',
     website: String(values.website || ''),
   };
@@ -126,6 +129,16 @@ export function initTaiChiForm(form, config) {
     dateField.hidden = isOther; date.required = !isOther;
   };
   form.querySelectorAll('[name=time_choice]').forEach(radio => radio.addEventListener('change', showChoice));
+  const health = form.elements.health;
+  const healthConsent = form.querySelector('.health-consent');
+  const showHealthConsent = () => {
+    const filled = Boolean(health?.value.trim());
+    if (!healthConsent) return;
+    healthConsent.hidden = !filled;
+    healthConsent.querySelector('input').required = filled;
+  };
+  health?.addEventListener('input', showHealthConsent);
+  showHealthConsent();
   showChoice();
   const showDate = () => {
     const chosen = calendarDate(date.value);
@@ -175,7 +188,10 @@ export function initTaiChiForm(form, config) {
     if (invalid.length) {
       invalid.forEach(element => { element.classList.add('invalid'); element.setAttribute('aria-invalid', 'true'); });
       const onlyContact = invalid.every(element => element === email || element === phone);
-      status.textContent = onlyContact && noContact
+      const healthBox = form.elements.health_consent;
+      status.textContent = invalid.length === 1 && invalid[0] === healthBox
+        ? 'Az egészségi megjegyzéshez a külön hozzájárulásodat is kérem. Ha nem szeretnéd, töröld a megjegyzést.'
+        : onlyContact && noContact
         ? 'Add meg az e-mail-címedet vagy a telefonszámodat, hogy elérjelek.'
         : onlyContact
         ? 'Ellenőrizd az e-mail-címet vagy a telefonszámot.'

@@ -18,7 +18,9 @@ var TAICHI_HEADERS_ = [
   'Értesítés állapota', 'Utolsó frissítés', 'Adatlenyomat'
 ];
 // A 2026-12-15-i bővítés két új oszlopa; a meglévő táblázat végére kerülnek.
-var TAICHI_EXTRA_HEADERS_ = ['Óra napja', 'Visszaigazolás és emlékeztető'];
+var TAICHI_EXTRA_HEADERS_ = ['Óra napja', 'Visszaigazolás és emlékeztető', 'Egészségi megjegyzés (bizalmas)'];
+// A bizalmas egészségi megjegyzés a beérkezéstől számított egy év után automatikusan törlődik.
+var TAICHI_HEALTH_DAYS_ = 365;
 var TAICHI_PLACE_ = 'Kesztyűgyár Közösségi Ház, Budapest VIII., Mátyás tér 15.';
 var TAICHI_PHONE_ = '+36 70 316 1897';
 var TAICHI_SHEET_NAME_ = 'Jelentkezések';
@@ -92,8 +94,9 @@ function doPost(event) {
       sheet.appendRow([
         now, lead.requestId, safeCallbackCell_(lead.name), safeCallbackCell_(lead.phone),
         safeCallbackCell_(lead.email), safeCallbackCell_(taiChiTime_(lead)), safeCallbackCell_(lead.note),
-        'Hozzájárult az órával kapcsolatos egyeztetéshez.', 'Mentve, értesítésre vár', now, fingerprint,
-        lead.classDate ? "'" + lead.classDate : '', lead.email ? '' : 'Nincs e-mail-cím'
+        lead.health ? 'Hozzájárult az órával kapcsolatos egyeztetéshez, és kifejezetten az egészségi megjegyzés kezeléséhez is.'
+          : 'Hozzájárult az órával kapcsolatos egyeztetéshez.', 'Mentve, értesítésre vár', now, fingerprint,
+        lead.classDate ? "'" + lead.classDate : '', lead.email ? '' : 'Nincs e-mail-cím', safeCallbackCell_(lead.health)
       ]);
       row = sheet.getLastRow();
       SpreadsheetApp.flush();
@@ -148,12 +151,13 @@ function assertTaiChiHeaders_(sheet) {
   var all = TAICHI_HEADERS_.concat(TAICHI_EXTRA_HEADERS_);
   var headers = sheet.getRange(1, 1, 1, all.length).getValues()[0];
   if (headers.slice(0, TAICHI_HEADERS_.length).join('\t') !== TAICHI_HEADERS_.join('\t')) throw new Error('unexpected_sheet');
-  var extra = headers.slice(TAICHI_HEADERS_.length);
-  if (extra.join('') === '') {
-    // A 2026-12-15 előtti táblázat: az új oszlopok fejlécét egyszer hozzáadjuk.
-    sheet.getRange(1, TAICHI_HEADERS_.length + 1, 1, TAICHI_EXTRA_HEADERS_.length).setValues([TAICHI_EXTRA_HEADERS_]);
-  } else if (extra.join('\t') !== TAICHI_EXTRA_HEADERS_.join('\t')) {
-    throw new Error('unexpected_sheet');
+  // Régebbi táblázat: a hiányzó új oszlopok fejlécét a végére egyszer hozzáadjuk.
+  for (var i = 0; i < TAICHI_EXTRA_HEADERS_.length; i++) {
+    var cell = headers[TAICHI_HEADERS_.length + i];
+    if (cell === TAICHI_EXTRA_HEADERS_[i]) continue;
+    var rest = headers.slice(TAICHI_HEADERS_.length + i).join('');
+    if (rest !== '') throw new Error('unexpected_sheet');
+    sheet.getRange(1, TAICHI_HEADERS_.length + i + 1).setValue(TAICHI_EXTRA_HEADERS_[i]);
   }
 }
 
@@ -180,6 +184,14 @@ function emlekeztetoKuldes() {
     if (last < 2) return 0;
     var rows = sheet.getRange(2, 1, last - 1, TAICHI_HEADERS_.length + TAICHI_EXTRA_HEADERS_.length).getValues();
     var now = new Date().getTime();
+    var cutoff = Utilities.formatDate(new Date(now - TAICHI_HEALTH_DAYS_ * 24 * 3600 * 1000), 'Europe/Budapest', 'yyyy-MM-dd HH:mm:ss');
+    for (var h = 0; h < rows.length; h++) {
+      var received = rows[h][0] instanceof Date
+        ? Utilities.formatDate(rows[h][0], 'Europe/Budapest', 'yyyy-MM-dd HH:mm:ss') : String(rows[h][0]);
+      if (rows[h][13] && rows[h][13] !== 'Törölve (egy év után)' && received < cutoff) {
+        sheet.getRange(h + 2, 14).setValue('Törölve (egy év után)');
+      }
+    }
     for (var i = 0; i < rows.length; i++) {
       var email = String(rows[i][4]).replace(/^'/, '').trim();
       var classDate = taiChiDateCell_(rows[i][11]);
@@ -279,6 +291,9 @@ function validateTaiChi_(data) {
   if (email && (email.length > 254 || !/^[^\s@]{1,64}@[^\s@]+\.[^\s@]{2,}$/.test(email))) return null;
   var note = data.note === undefined ? '' : data.note;
   if (typeof note !== 'string' || note.length > 1000 || /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/.test(note)) return null;
+  var health = data.health === undefined ? '' : data.health;
+  if (typeof health !== 'string' || health.length > 1000 || /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/.test(health)) return null;
+  if (health.trim() && data.healthConsent !== true) return null;
   var classDate = '';
   var otherTime = '';
   if (data.timeChoice === 'szerda') {
@@ -294,7 +309,7 @@ function validateTaiChi_(data) {
     return null;
   }
   return { requestId: data.requestId.toLowerCase(), program: 'tai-chi', name: name, phone: phone, email: email,
-    timeChoice: data.timeChoice, classDate: classDate, otherTime: otherTime, note: note.trim(), consent: true };
+    timeChoice: data.timeChoice, classDate: classDate, otherTime: otherTime, note: note.trim(), health: health.trim(), consent: true };
 }
 
 function taiChiTime_(lead) {
@@ -305,7 +320,7 @@ function taiChiTime_(lead) {
 }
 
 function taiChiFingerprint_(lead) {
-  var value = JSON.stringify(['tai-chi', lead.name, lead.phone, lead.email, lead.timeChoice, lead.classDate, lead.otherTime, lead.note]);
+  var value = JSON.stringify(['tai-chi', lead.name, lead.phone, lead.email, lead.timeChoice, lead.classDate, lead.otherTime, lead.note, lead.health]);
   return Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, value, Utilities.Charset.UTF_8)
     .map(function(byte) { return ('0' + ((byte + 256) % 256).toString(16)).slice(-2); }).join('');
 }
@@ -317,6 +332,8 @@ function taiChiEmail_(lead, received, spreadsheetUrl) {
     'Név: ' + lead.name, 'Telefon: ' + (lead.phone || 'nincs megadva'), 'E-mail: ' + (lead.email || 'nincs megadva'),
     'Melyik órára: ' + taiChiTime_(lead), '',
     'Kérdés:', lead.note || '—', '',
+    // A bizalmas egészségi megjegyzés nem kerül levélbe: csak a táblázatban van, onnan törölhető.
+    lead.health ? 'Egészségi megjegyzést is írt (bizalmas). Csak a táblázatban látod, az „Egészségi megjegyzés” oszlopban.' : 'Egészségi megjegyzést nem írt.', '',
     'Kérésazonosító: ' + lead.requestId,
     'A jelentkezés már el van mentve a táblázatban:', spreadsheetUrl, '',
     'A jelentkezés jelzés, nem helyfoglalás. Hírlevélre nem iratkozott fel.',

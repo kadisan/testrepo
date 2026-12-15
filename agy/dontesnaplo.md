@@ -512,3 +512,7 @@ A szerző döntései a Tai Chi-oldalra:
 ## 2026-12-15 — Egészségi állapot a Tai Chi-tájékoztatóban
 
 A szerző kérése: a Tai Chi-adatkezelésben szerepeljen, hogy amit valaki négyszemközt az egészségi állapotáról elmond, azt Sándor titoktartással kezeli, és csak a gyakorlás hozzáigazítására használja. Megvalósítás: külön 3. pont a `/tai-chi/adatkezeles/` oldalon (titoktartás; személyes közlést nem rögzít; írásos feljegyzés csak kifejezett engedéllyel; az űrlapon leírt ilyen adatot törli, amint az órához nem szükséges; jogalap GDPR 9. cikk (2) a)). Nem orvosi vizsgálat vagy kezelés.
+
+## 2026-12-15 — Egészségi megjegyzés az űrlapon (felülírja az előző bejegyzés „nem írom le” elvét az űrlapra)
+
+A szerző kérése: az órán előfordulhat megváltozott munkaképesség, rehabilitáció, gyógyszerérzékenység, pszichiátriai kezelés, epilepsziára való hajlam; ezekről tudnia kell, és a kialakult helyzeteket kezelnie kell. Ezért a jelentkezésen önkéntes, sosem nyilvános egészségi megjegyzés kérhető, utalással az adatkezelési tájékoztatóra. Megvalósítás: külön mező + csak kitöltéskor megjelenő, külön kifejezett hozzájárulás (GDPR 9. cikk (2) a)); külön táblázatoszlop; levélbe (értesítés, visszaigazolás) nem kerül; egy év után automatikusan törlődik; vészhelyzetben a mentőknek közölhető (9. cikk (2) c)). Személyesen elmondott adatot továbbra sem rögzít engedély nélkül.

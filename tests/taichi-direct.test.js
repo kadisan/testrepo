@@ -30,7 +30,7 @@ const post = body => new Request(endpoint, {
 test('the Tai Chi form builds a clean payload without the walking questions', () => {
   const values = { name: ' Próba Anna ', phone: '+36 30 123 4567', email: 'anna@example.com', time_choice: 'szerda', class_date: '2027-01-06', note: '', consent: 'on' };
   const payload = taiChiPayload(values, '2026-12-14');
-  assert.deepEqual(Object.keys(payload).sort(), ['classDate', 'consent', 'email', 'name', 'note', 'phone', 'program', 'timeChoice', 'website']);
+  assert.deepEqual(Object.keys(payload).sort(), ['classDate', 'consent', 'email', 'health', 'healthConsent', 'name', 'note', 'phone', 'program', 'timeChoice', 'website']);
   assert.equal(payload.name, 'Próba Anna');
   assert.equal(payload.consent, true);
   const other = taiChiPayload({ ...values, time_choice: 'masik', other_time: 'kedd este' }, '2026-12-14');
@@ -137,7 +137,7 @@ function harness({ now = '2026-12-15T12:00:00Z', legacyRows = null } = {}) {
       newTrigger: handler => ({ timeBased: () => ({ everyHours: hours => ({ create: () => triggers.push({ handler, hours, getHandlerFunction: () => handler }) }) }) }),
     },
     Utilities: { getUuid: () => '0f0e0d0c-0b0a-4908-8706-050403020100',
-      formatDate: (date, zone, format) => format === 'XXX' ? '+01:00' : format === 'yyyy-MM-dd' ? date.toISOString().slice(0, 10) : '2026-12-14 18:00:00', DigestAlgorithm: { SHA_256: 'sha256' }, Charset: { UTF_8: 'utf8' },
+      formatDate: (date, zone, format) => format === 'XXX' ? '+01:00' : format === 'yyyy-MM-dd' ? date.toISOString().slice(0, 10) : date.toISOString().replace('T', ' ').slice(0, 19), DigestAlgorithm: { SHA_256: 'sha256' }, Charset: { UTF_8: 'utf8' },
       computeDigest: (a, v, c) => Array.from(createHash(a).update(v, c).digest()) },
     ContentService: { MimeType: { JSON: 'application/json' }, createTextOutput: text => ({ text, setMimeType() { return this; } }) },
     console: { log(line) { logs.push(line); } },
@@ -251,4 +251,31 @@ test('the Tai Chi privacy page has its own address, and the form and footer poin
   const policy = readFileSync(new URL('../integrations/legal/tai-chi-adatkezeles.html', import.meta.url), 'utf8');
   assert.match(policy, /Tai Chi-jelentkezés/);
   assert.doesNotMatch(policy, /visszahíváskérő/);
+});
+
+test('the optional health note needs its own explicit consent, stays out of every e-mail and is cleared after a year', async () => {
+  const health = 'Epilepsziára való hajlam, gyógyszert szedek.';
+  const formValues = { name: 'Próba Anna', phone: '', email: 'anna@example.com', time_choice: 'szerda', class_date: '2027-01-06', consent: 'on' };
+  const calls = [];
+  const fetcher = async (url, init) => { calls.push(JSON.parse(init.body)); return Response.json({ ok: true, requestId }); };
+  assert.equal((await handleTaiChiRequest(post({ ...signup, health }), env, { fetcher })).status, 400, 'külön hozzájárulás nélkül nem megy át');
+  assert.equal((await handleTaiChiRequest(post({ ...signup, health, healthConsent: true }), env, { fetcher })).status, 200);
+  assert.equal(calls[0].health, health);
+  assert.equal(taiChiPayload({ ...formValues, health, health_consent: 'on' }, '2026-12-14').healthConsent, true);
+  assert.equal(taiChiPayload({ ...formValues, health: '  ', health_consent: 'on' }, '2026-12-14').healthConsent, false);
+
+  const script = harness();
+  assert.equal(script.submit({ ...signup, health }).error, 'invalid_request');
+  assert.equal(script.submit({ ...signup, health, healthConsent: true }).ok, true);
+  const sheet = script.sheets.get('Jelentkezések');
+  assert.equal(sheet.rows[0][13], 'Egészségi megjegyzés (bizalmas)');
+  assert.equal(sheet.rows[1][13], health);
+  assert.match(sheet.rows[1][7], /kifejezetten az egészségi megjegyzés/);
+  assert.equal(script.messages.length, 2);
+  for (const message of script.messages) assert.ok(!message.body.includes('Epilepszi'), 'egészségi adat nem kerül levélbe');
+  assert.match(script.messages[0].body, /Egészségi megjegyzést is írt \(bizalmas\)/);
+
+  script.clock.now = Date.parse('2027-12-16T12:00:00Z');
+  script.context.emlekeztetoKuldes();
+  assert.equal(sheet.rows[1][13], 'Törölve (egy év után)');
 });
