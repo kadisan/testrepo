@@ -218,7 +218,11 @@ async function deliverWithRetry(config, payload, fetcher, signal, retryTimeoutsM
 export async function handleCallbackRequest(request, env = {}, { fetcher = fetch, timeoutMs = 45000, retryTimeoutsMs = [8000, 16000] } = {}) {
   if (!sameOrigin(request)) return reply({ ok: false, error: 'A kérés erről az oldalról nem fogadható.' }, 403);
   const config = receiverConfiguration(env);
-  if (request.method === 'GET') return reply({ enabled: Boolean(config) });
+  if (request.method === 'GET') {
+    // ?tai-chi reports the separate Tai Chi receiver; the plain GET stays Életutak-only.
+    if (new URL(request.url).searchParams.has('tai-chi')) return reply({ enabled: Boolean(receiverConfiguration(env, 'TAICHI')) });
+    return reply({ enabled: Boolean(config) });
+  }
   if (request.method !== 'POST') return reply({ ok: false, error: 'Nem támogatott kérés.' }, 405, { Allow: 'GET, POST' });
   if (!/^application\/json(?:\s*;|$)/i.test(request.headers.get('Content-Type') || '')) {
     return reply({ ok: false, error: 'Hibás kérés.' }, 415);

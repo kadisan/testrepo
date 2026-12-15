@@ -56,6 +56,9 @@ test('the API forwards a valid Tai Chi sign-up and rejects bad dates or a filled
   const off = await handleCallbackRequest(post(signup), { CALLBACK_SECRET: env.CALLBACK_SECRET, CALLBACK_WEBHOOK_URL: env.CALLBACK_WEBHOOK_URL },
     { fetcher: () => assert.fail('no fallback to the Életutak receiver') });
   assert.equal(off.status, 503);
+  const status = async e => (await handleCallbackRequest(new Request(endpoint + '?tai-chi'), e)).json();
+  assert.deepEqual(await status(env), { enabled: true });
+  assert.deepEqual(await status({ CALLBACK_SECRET: env.CALLBACK_SECRET, CALLBACK_WEBHOOK_URL: env.CALLBACK_WEBHOOK_URL }), { enabled: false });
   for (const bad of [{ classDate: '2027-01-07' }, { classDate: '2027-02-31' }, { email: 'nem-email' }, { website: 'spam' },
     { timeChoice: 'masik', otherTime: 'x' }, { consent: false }, { timeChoice: 'barmikor' }]) {
     const res = await handleCallbackRequest(post({ ...signup, ...bad }), env, { fetcher: () => assert.fail('no write') });
