@@ -864,3 +864,7 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - Éles ellenőrzés: `/`, `/tai-chi/`, `/eletutak-talalkozasa/`, adatkezelés 200; `release-version.json`: forrás `d45ff87`, `taiChiDirect: true`; `/tai-chi/api/jelentkezes` → `{"enabled":true}`; az Életutak fogadója továbbra is `{"enabled":true}`. Böngészőben 390 és 1440 px-en: a három mozdulatkép betölt, a gomb „Jelentkezem”, nincs kilógás és JS-hiba. Valódi beküldés még nem történt.
 - Visszaállítási pont (weboldal): `wrangler rollback 9a0099a5-14b5-4e84-ba47-770baa44a501 --config wrangler.site.jsonc` (a 12-14-i verzió).
 - Következő: közös próbajelentkezés (Tai Chi-táblázat + e-mail).
+
+### 2026-12-15 — Claude: a Tai Chi-próba első hibája
+
+- Az első próbajelentkezés (szerző és Claude) 502-t adott. A `src/taichi-api.js` mostantól a fogadó rövid hibakódját is visszaadja (`reason`, adat és kulcs nélkül). Eredmény: `unauthorized`, vagyis a GitHubra mentett `TAICHI_SECRET` nem egyezett a szkriptével (a Projektbeállítások csonkolva mutatja a hosszú értéket). A szerző a szerkesztőmezőből újramásolta; újratelepítés a titok átvételéhez.
