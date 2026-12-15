@@ -6,7 +6,7 @@ const MAX_BODY_BYTES = 12 * 1024;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 const GENERIC_ERROR = 'A jelentkezést most nem sikerült elküldeni. Próbáld újra, vagy hívj közvetlenül.';
 
-function reply(body, status = 200, extraHeaders = {}) {
+export function reply(body, status = 200, extraHeaders = {}) {
   return Response.json(body, {
     status,
     headers: {
@@ -17,7 +17,7 @@ function reply(body, status = 200, extraHeaders = {}) {
   });
 }
 
-function receiverConfiguration(env) {
+export function receiverConfiguration(env) {
   const secret = env?.TAICHI_SECRET;
   if (typeof secret !== 'string' || secret.length < 32 || secret.length > 512) return null;
   try {
@@ -31,13 +31,13 @@ function receiverConfiguration(env) {
   }
 }
 
-function sameOrigin(request) {
+export function sameOrigin(request) {
   if (request.headers.get('Sec-Fetch-Site')?.toLowerCase() === 'cross-site') return false;
   const origin = request.headers.get('Origin');
   return !origin || origin === new URL(request.url).origin;
 }
 
-async function readBody(request) {
+export async function readBody(request) {
   const length = request.headers.get('Content-Length');
   if (length && (!/^\d+$/.test(length) || Number(length) > MAX_BODY_BYTES)) {
     throw new RangeError('body');
@@ -163,7 +163,7 @@ async function deliver(config, payload, fetcher, signal) {
   return result;
 }
 
-async function deliverWithRetry(config, payload, fetcher, signal, retryTimeoutsMs) {
+export async function deliverWithRetry(config, payload, fetcher, signal, retryTimeoutsMs) {
   // Every retry carries the same validated requestId and data. The receiver's
   // durable deduplication and lock prevent another row or owner notification.
   for (let attempt = 0; ; attempt++) {

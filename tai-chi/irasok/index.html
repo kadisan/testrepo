@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Írások – Tengely és tempó</title>
+<meta name="description" content="Heti Tai Chi-írás Sarkadi Sándortól: mit gyakoroltunk, mit tanultunk belőle, és mi jön legközelebb. Minden írás egy hétig olvasható.">
+<!-- Az írások egy hétig olvashatók, utána archívumba kerülnek: a keresők ne őrizzék meg őket. -->
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/src/taichi-irasok.css">
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <a class="brand" href="/tai-chi/"><img src="/images/tai-chi/tus/aca9132e01364269.webp" alt="Tengely és tempó pecsét" width="44" height="44"><span><b>Tengely és tempó</b><small>TAI CHI FLOW</small></span></a>
+  <nav class="main" aria-label="Fő navigáció"><a href="/tai-chi/#gyakorlas">Gyakorlás</a><a href="/tai-chi/irasok/" aria-current="page">Írások</a><a class="back" href="https://sarkadisandor.hu/">sarkadisandor.hu</a></nav>
+</header>
+<main class="oszlop">
+  <div id="iras" aria-live="polite"><p class="betolt">Töltöm az írást…</p></div>
+  <noscript><p class="betolt">Az írás megjelenítéséhez kapcsold be a JavaScriptet.</p></noscript>
+  <section class="felirat" aria-labelledby="f-cim">
+    <form id="feliratkozas" novalidate>
+      <h2 id="f-cim">Szeretnéd megkapni a következő írást?</h2>
+      <p>Hetente írok arról, mit gyakoroltunk, és mi jön legközelebb. A mostani írást azonnal megkapod.</p>
+      <label for="f-email">E-mail-címed</label>
+      <div class="sor"><input id="f-email" name="email" type="email" required maxlength="254" placeholder="pelda@email.hu" autocomplete="email"><button type="submit">Feliratkozom</button></div>
+      <label class="rejtett" aria-hidden="true">Weboldal<input name="website" tabindex="-1" autocomplete="off"></label>
+      <p class="hiba" role="alert" hidden></p>
+      <small>Hetente egy levél, más nem. Bármikor leiratkozhatsz. <a href="/tai-chi/adatkezeles/#irasok">Adatkezelés</a></small>
+    </form>
+    <p class="koszi" hidden tabindex="-1">Köszönöm! Küldtem egy üdvözlő levelet, benne a mostani írással.</p>
+  </section>
+</main>
+<footer class="site"><span>© 2026 Sarkadi Sándor</span><a href="https://sarkadisandor.hu/">sarkadisandor.hu</a><a href="/tai-chi/">Tai Chi</a><a href="/tai-chi/adatkezeles/">Adatkezelés</a></footer>
+</div>
+<script type="module" src="/src/taichi-irasok.js"></script>
+</body>
+</html>

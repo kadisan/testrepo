@@ -553,3 +553,11 @@ Minta: a Szemléletfejlesztés levelei (rövid felvezető levél, egyetlen „fo
 - **Megszólítás:** „Drága gyakorló,” vesszővel, soha nem felkiáltójellel, utána kisbetűvel folytatva. Ez felülírja a korábbi „Drága Gyakorló!” bejegyzést. A szabály bekerült az AGENTS.md-be, a márkahangba és az archívum README-jébe.
 - **Linkek:** Fák Bölcsessége (egynapos erdei jelenlét-program: december 20., 4000 Ft; 2027. január 31., ingyenes) → fakbolcsessege.com. Zarándoklat és Életutak-hétvégék → `/eletutak-talalkozasa/`, első körben.
 - Programadatot a szerző nem kér fejből: amit a saját élő oldalaink tartalmaznak, azt onnan kell átvenni.
+
+## 2026-12-15 — Tai Chi-írások: a hírlevél a weboldalon él, a levél csak kedvcsináló (szerzői döntés)
+
+- **A heti írás a weboldalon olvasható** (`/tai-chi/irasok/`, állandó cím: `/tai-chi/irasok/ÉÉÉÉ-HH-NN/`), egy hétig. A feliratkozók csak egy rövid, kb. 60 szavas kedvcsináló levelet kapnak, kattintható linkkel az írásra. A cél, hogy a meglévő gyakorlók is lássák az élő oldalt.
+- **Minden hétfőn 8:00-kor** kimegy a levél, a karácsonyi szünetben is: ilyenkor feladatos vagy kontemplatív jellegű írás készül. Kivétel: a 2026. december 15-i levél kedden megy ki, amint kész.
+- A levelet a szerző a chatben hagyja jóvá; utána a rendszer mindig így működik.
+- **Saját mini-CRM** a weboldal mögött: feliratkozó doboz, a feliratkozó azonnal megkapja a mostani írást, egy kattintásos automatikus leiratkozás. Az adatkezelési tájékoztató ezzel kiegészül (a szerző szerint ez magától értetődő; ilyen változásnál mindig frissíteni kell).
+- A levél aláírása „Szasa”, a weboldalon „Sándor”.
