@@ -395,7 +395,7 @@ HEAD = """<meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="theme-color" content="#F7F3EA" />
 <title>Tai Chi Budapesten — Tengely és tempó · Sarkadi Sándor</title>
-<meta name="description" content="Tai Chi Sarkadi Sándorral: szerdánként 10:30-tól, Kesztyűgyár Közösségi Ház, Budapest VIII. Kezdőknek is. A részvétel ingyenes." />
+<meta name="description" content="Tai Chi Sarkadi Sándorral: szerdánként 10:30-tól, Kesztyűgyár Közösségi Ház, Budapest VIII. Kezdőknek is. Adományalapú, fix díj nélkül." />
 <meta property="og:title" content="Tai Chi — tengely és tempó · Sarkadi Sándor" />
 <meta property="og:description" content="Figyelmet használj, erő helyett. Heti Tai Chi Budapesten, kezdőknek is." />
 <meta property="og:type" content="website" />

@@ -520,3 +520,4 @@ A szerző kérése: az órán előfordulhat megváltozott munkaképesség, rehab
 ## 2026-12-15 — Tai Chi: nincs fix díj, adományalapú
 
 A szerző pontosítása: a részvételnek nincs fix díja, adományhoz kötött. A visszaigazoló levélben: „A részvételnek fix díja nincs, önkéntes adománnyal támogathatod a munkámat.” (az „ingyenes” helyett).
+Weboldal (jóváhagyva): „Hozzájárulás: Nincs fix díj”, „Nincs fix díj, önkéntes adomány”, „A Kesztyűgyárban a részvételnek fix díja nincs, önkéntes adománnyal…”, meta: „Adományalapú, fix díj nélkül.” Az „ingyenes” szó a Tai Chi-oldalon nem szerepel.
