@@ -332,18 +332,39 @@ MOZD_URI = {n: "data:image/webp;base64," + _b64.b64encode((MOZD_DIR / f"{n}.webp
             for n, *_ in MOZDULATOK}
 MOZD_HORGONY = 'A Tai Chi ennél többet is tartogathat számodra.</p></div><div class="stages">'
 def mozdulatkepek(text):
+    # Szerzői döntés (2026-12-15): a három mozdulat margóelem a „Hová juthatsz el?” részben,
+    # bal oldalon, mellette a négy állomás szövege (nem külön, köztes blokk). Utána még egy
+    # „Jövök – jelentkezés” gomb, hogy az oldal közepén is lehessen jelentkezni.
     elemek = "".join(
         f'<li><figure><img src="{MOZD_URI[n]}" alt="{alt}" width="{w}" height="{h}" decoding="async" loading="lazy">'
         f'<figcaption>{cim}</figcaption></figure></li>'
         for n, cim, alt, w, h in MOZDULATOK)
-    blokk = f'<ul class="mozdulatok">{elemek}</ul>'
     assert text.count(MOZD_HORGONY) == 1, "a mozdulatképek helye nem egyértelmű"
-    text = text.replace(MOZD_HORGONY, MOZD_HORGONY.replace('<div class="stages">', blokk + '<div class="stages">'), 1)
+    i = text.index(MOZD_HORGONY) + len(MOZD_HORGONY) - len('<div class="stages">')
+    # a négy állomás <div class="stages"> elemének lezárása (beágyazott div-ek számolásával)
+    melyseg, j = 0, i
+    for m in re.finditer(r'<div\b|</div>', text[i:]):
+        melyseg += 1 if m.group(0) != '</div>' else -1
+        if melyseg == 0:
+            j = i + m.end()
+            break
+    assert j > i, "a négy állomás vége nem található"
+    racs = (f'<div class="hova-racs"><ul class="mozdulatok">{elemek}</ul>' + text[i:j] + '</div>'
+            f'<p class="kozep-cta"><a class="brush-cta" href="#gyakorlas">{CTA_IMG}</a></p>')
+    text = text[:i] + racs + text[j:]
     return text.replace("</style>", """
-.s-v5 .mozdulatok{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2.4vw,28px);max-width:729px;margin:34px auto 30px;padding:0}
+.s-v5 .hova-racs{display:grid;grid-template-columns:clamp(150px,22%,200px) minmax(0,1fr);gap:clamp(24px,4.5vw,60px);align-items:stretch;margin:44px 0 10px}
+.s-v5 .hova-racs .stages{margin:0}
+.s-v5 .mozdulatok{list-style:none;margin:0;padding:0;display:grid;gap:30px;align-content:start}
 .s-v5 .mozdulatok figure{margin:0}
 .s-v5 .mozdulatok img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain}
-.s-v5 .mozdulatok figcaption{margin-top:8px;text-align:center;font:italic 400 17px/1.4 var(--serif,Georgia,serif);color:var(--muted)}
+.s-v5 .mozdulatok figcaption{margin-top:6px;text-align:center;font:italic 400 16px/1.35 var(--serif,Georgia,serif);color:var(--muted)}
+.s-v5 .kozep-cta{display:flex;justify-content:center;margin:34px 0 0}
+@media (max-width:600px){
+.s-v5 .hova-racs{grid-template-columns:25% minmax(0,1fr);gap:14px;margin-top:30px}
+.s-v5 .mozdulatok{gap:22px;padding:4px 0 0;align-content:space-around}
+.s-v5 .mozdulatok figcaption{font-size:13px;margin-top:4px}
+}
 </style>""", 1)
 
 assert html.count('id="preview"') == 1
@@ -479,7 +500,7 @@ site = site.replace(f'src="{ELV_URI}"', f'src="/images/tai-chi/tengely-es-tempo-
 for n, *_ in MOZDULATOK:
     w = dict((m[0], m[3]) for m in MOZDULATOK)[n]
     site = site.replace(f'src="{MOZD_URI[n]}"',
-                        f'src="/images/tai-chi/mozdulatok/{n}-480.webp" srcset="/images/tai-chi/mozdulatok/{n}-480.webp 480w, /images/tai-chi/mozdulatok/{n}.webp {w}w" sizes="(max-width: 780px) 31vw, 230px"')
+                        f'src="/images/tai-chi/mozdulatok/{n}-480.webp" srcset="/images/tai-chi/mozdulatok/{n}-480.webp 480w, /images/tai-chi/mozdulatok/{n}.webp {w}w" sizes="(max-width: 600px) 25vw, 200px"')
 site = site.replace(f'src="{CTA_URI}"',f'src="/images/tai-chi/tengely-es-tempo-cta-jovok-720.webp" srcset="{CTA_SRCSET}" sizes="250px"')
 site = extract_images(site)
 _visible = re.sub(r"<(style|script)[^>]*>.*?</\1>", "", site, flags=re.S)

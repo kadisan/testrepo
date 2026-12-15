@@ -499,3 +499,12 @@ A szerző jóváhagyta a három mozdulatkép („Oldalra lépés”, „Nyitás�
 ### 2026-12-15 — Három külön alprojekt, a Cloudflare-ben is
 
 A szerző döntése: a sarkadisandor.hu három külön alprojektje az Életutak, a Tai Chi és a zarándoklat. Ennek a technikai elnevezésekben is látszania kell. A Tai Chi saját Google Apps Script-projektet és táblázatot („Tai Chi”), saját Cloudflare Workert (`sarkadi-tai-chi`) és saját címet (`/tai-chi/api/jelentkezes`) kap. Semmi Tai Chi-adat nem fut Életutak nevű útvonalon, projekten vagy szkripten át.
+
+### 2026-12-15 — Tai Chi: mozdulatok a margón, középső jelentkezés, visszaigazolás, saját adatkezelés
+
+A szerző döntései a Tai Chi-oldalra:
+- A három mozdulat a „Hová juthatsz el?” részben **margóelem bal oldalon, mellette a négy állomás szövege**, nem külön, köztes blokk (a szerző és a grafikus megállapodása; felülírja a 12-12-i elhelyezést).
+- A „Jövök – jelentkezés” gomb az oldal közepén is megjelenik, új felirat nélkül.
+- Saját Tai Chi-adatkezelési oldal kell; a jelentkezésnél ne az Életutak tájékoztatója nyíljon meg.
+- A név kötelező. A telefonszám és az e-mail közül legalább az egyik kell, a jelentkező választ. E-mail esetén azonnali visszaigazoló levél és az alkalom előtt 24 órával szelíd emlékeztető; csak telefonszám esetén ugyanez SMS-ben (az SMS a GoHighLevel bekötésével).
+- A fejlécben a sarkadisandor.hu link marad.
