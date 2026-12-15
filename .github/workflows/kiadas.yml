@@ -1,9 +1,11 @@
-# Kiadás a sarkadisandor.hu-ra, kézi indítással (Actions → Kiadás → Run workflow).
+# Kiadás a sarkadisandor.hu-ra: a jóváhagyott állapotot a `kiadas` ágra kell feltölteni
+# (git push origin site/csendes-konyv:kiadas). Csak írási joggal rendelkező indíthatja.
 # A Cloudflare-token csak GitHub-titokként létezik (CLOUDFLARE_API_TOKEN), chatbe és repóba nem kerül.
-# Csak írási joggal rendelkező indíthatja; idegen ágról nem fut.
 name: Kiadás (sarkadisandor.hu)
 
 on:
+  push:
+    branches: [kiadas]
   workflow_dispatch:
     inputs:
       taichi_direct:
@@ -22,10 +24,11 @@ concurrency:
 
 jobs:
   kiadas:
-    if: github.ref == 'refs/heads/site/csendes-konyv'
+    if: github.ref == 'refs/heads/kiadas'
     runs-on: ubuntu-latest
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      TAICHI_DIRECT: ${{ inputs.taichi_direct || '1' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -43,7 +46,7 @@ jobs:
           python3 scripts/package_callback_api.py
           npx --yes wrangler@4 pages deploy deploy/callback-api --project-name=sarkadi-kapcsolat --branch=main --commit-dirty=true
       - name: A Tai Chi-fogadó beállításának ellenőrzése
-        if: inputs.taichi_direct == '1'
+        if: env.TAICHI_DIRECT == '1'
         run: |
           for i in $(seq 1 12); do
             if curl -fsS 'https://sarkadi-kapcsolat.pages.dev/eletutak-talalkozasa/api/callback?tai-chi' | grep -q '"enabled":true'; then
@@ -55,7 +58,7 @@ jobs:
           exit 1
       - name: Weboldal feltöltése (sarkadi-site)
         run: |
-          TAICHI_DIRECT=${{ inputs.taichi_direct }} python3 scripts/package_site.py
+          python3 scripts/package_site.py
           npx --yes wrangler@4 deploy --config wrangler.site.jsonc --keep-vars
       - name: Éles ellenőrzés
         run: |
