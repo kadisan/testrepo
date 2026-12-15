@@ -516,3 +516,7 @@ A szerző kérése: a Tai Chi-adatkezelésben szerepeljen, hogy amit valaki nég
 ## 2026-12-15 — Egészségi megjegyzés az űrlapon (felülírja az előző bejegyzés „nem írom le” elvét az űrlapra)
 
 A szerző kérése: az órán előfordulhat megváltozott munkaképesség, rehabilitáció, gyógyszerérzékenység, pszichiátriai kezelés, epilepsziára való hajlam; ezekről tudnia kell, és a kialakult helyzeteket kezelnie kell. Ezért a jelentkezésen önkéntes, sosem nyilvános egészségi megjegyzés kérhető, utalással az adatkezelési tájékoztatóra. Megvalósítás: külön mező + csak kitöltéskor megjelenő, külön kifejezett hozzájárulás (GDPR 9. cikk (2) a)); külön táblázatoszlop; levélbe (értesítés, visszaigazolás) nem kerül; egy év után automatikusan törlődik; vészhelyzetben a mentőknek közölhető (9. cikk (2) c)). Személyesen elmondott adatot továbbra sem rögzít engedély nélkül.
+
+## 2026-12-15 — Tai Chi: nincs fix díj, adományalapú
+
+A szerző pontosítása: a részvételnek nincs fix díja, adományhoz kötött. A visszaigazoló levélben: „A részvételnek fix díja nincs, önkéntes adománnyal támogathatod a munkámat.” (az „ingyenes” helyett).

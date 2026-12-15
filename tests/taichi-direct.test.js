@@ -170,6 +170,8 @@ test('the separate Tai Chi Apps Script saves sign-ups once, in its own spreadshe
   assert.equal(script.messages[1].replyTo, 'melletted@sarkadisandor.hu');
   assert.match(script.messages[1].body, /^Kedves Próba Anna!/);
   assert.match(script.messages[1].body, /2027\. január 6\., szerda, 10:30-tól \(érkezés 10:15-től\)/);
+  assert.match(script.messages[1].body, /A részvételnek fix díja nincs, önkéntes adománnyal támogathatod a munkámat\./);
+  assert.doesNotMatch(script.messages[1].body, /ingyenes/);
   assert.equal(sheet.rows[0][12], 'Visszaigazolás és emlékeztető');
   assert.equal(sheet.rows[1][11], "'2027-01-06");
   assert.equal(sheet.rows[1][12], 'Visszaigazolás elküldve');

@@ -259,7 +259,7 @@ function taiChiConfirmation_(lead) {
       day.year + '. ' + day.monthDay + ', szerda, 10:30-tól (érkezés 10:15-től)',
       TAICHI_PLACE_, '',
       'Hozd magaddal: kényelmes, réteges ruhát, lapos talpú cipőt és egy kis vizet.',
-      'A részvétel ingyenes; önkéntes adománnyal támogathatod a munkámat.', '',
+      'A részvételnek fix díja nincs, önkéntes adománnyal támogathatod a munkámat.', '',
       'Az óra előtti napon küldök egy rövid emlékeztetőt. Ha közbejön valami, csak válaszolj erre a levélre, vagy hívj: ' + TAICHI_PHONE_ + '.'
     ].concat(TAICHI_SIGNATURE_).join('\n')
   };
