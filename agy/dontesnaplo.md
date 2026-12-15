@@ -508,3 +508,7 @@ A szerző döntései a Tai Chi-oldalra:
 - Saját Tai Chi-adatkezelési oldal kell; a jelentkezésnél ne az Életutak tájékoztatója nyíljon meg.
 - A név kötelező. A telefonszám és az e-mail közül legalább az egyik kell, a jelentkező választ. E-mail esetén azonnali visszaigazoló levél és az alkalom előtt 24 órával szelíd emlékeztető; csak telefonszám esetén ugyanez SMS-ben (az SMS a GoHighLevel bekötésével).
 - A fejlécben a sarkadisandor.hu link marad.
+
+## 2026-12-15 — Egészségi állapot a Tai Chi-tájékoztatóban
+
+A szerző kérése: a Tai Chi-adatkezelésben szerepeljen, hogy amit valaki négyszemközt az egészségi állapotáról elmond, azt Sándor titoktartással kezeli, és csak a gyakorlás hozzáigazítására használja. Megvalósítás: külön 3. pont a `/tai-chi/adatkezeles/` oldalon (titoktartás; személyes közlést nem rögzít; írásos feljegyzés csak kifejezett engedéllyel; az űrlapon leírt ilyen adatot törli, amint az órához nem szükséges; jogalap GDPR 9. cikk (2) a)). Nem orvosi vizsgálat vagy kezelés.
