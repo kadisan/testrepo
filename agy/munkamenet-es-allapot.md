@@ -921,3 +921,10 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - Kiadás: run 49548801072 (66d27d4), sikeres. Élő: `/tai-chi/irasok/`, `/tai-chi/irasok/2026-12-15/`, `/tai-chi/leiratkozas/`, adatkezelés `#irasok`. Az Apps Script frissítve (a szerző: `irasokBeallitasa`, Új verzió), az élő API válaszol.
 - A mai írás a Drive-on: `tai-chi-iras-2026-12-15.md` (megjelenés 14:17, lejárat 2026-12-22 23:59); archívum: `kadisan/tai-chi-irasok` 4aaa8f7. A régi, teljes levelet tartalmazó Gmail-piszkozat törölve.
 - Heti Claude-feladat: szombat 9:47 (Budapest), a hétfői írás előkészítése jóváhagyásra.
+
+### 2026-12-15 — Claude: három szünetes írás feltöltve, vasárnapi emlékeztető
+
+- A szerző jóváhagyta: a 2026-12-21 (Hét nap, egy szőnyegnyi hely), 2026-12-28 (A két év között) és 2027-01-04 (Kezdő elme) írás fent van a Drive-on; a megjelenés napján 8:00-kor élesedik, és akkor megy ki a levél. Ellenőrizve: a jövőbeli írás addig nem látszik.
+- Naptár: ismétlődő vasárnapi emlékeztető 17:00-kor („Holnap 8:00-kor megy a heti Tai Chi-írás – nézd meg”), link a Drive-fájlokra.
+- Szombati Claude-feladat frissítve: előbb megnézi, van-e már fent a hétfői írás. Következő teendő: a január 11-i írás a január 6-i óra diktálásával.
+- Projektbrief (PDF) a chates munkához: privát archívum `brief/2026-12-15-projektbrief.pdf`.
