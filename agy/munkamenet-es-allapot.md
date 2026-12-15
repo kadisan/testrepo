@@ -868,3 +868,8 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 ### 2026-12-15 — Claude: a Tai Chi-próba első hibája
 
 - Az első próbajelentkezés (szerző és Claude) 502-t adott. A `src/taichi-api.js` mostantól a fogadó rövid hibakódját is visszaadja (`reason`, adat és kulcs nélkül). Eredmény: `unauthorized`, vagyis a GitHubra mentett `TAICHI_SECRET` nem egyezett a szkriptével (a Projektbeállítások csonkolva mutatja a hosszú értéket). A szerző a szerkesztőmezőből újramásolta; újratelepítés a titok átvételéhez.
+
+### 2026-12-15 — Claude: a Tai Chi-jelentkezés élesben igazolva
+
+- Újratelepítés után (futás `49513538298`) a Claude-próba `200 {"ok":true}`; a „Tai Chi — új jelentkezés” levél megérkezett a kadisan@gmail.com-ra. A szerző saját próbája is sikeres: táblázat és e-mail rendben. A próbasorok törölhetők.
+- A Tai Chi élesítése lezárva. Nyitott (szerzői jóváhagyásra): saját Tai Chi-adatkezelési oldal (a hozzájárulási link most az Életutak adatkezelésére visz), visszaigazoló levél a jelentkezőnek, középső jelentkezési pont a hosszú oldalon.
