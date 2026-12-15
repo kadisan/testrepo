@@ -12,6 +12,8 @@ const requestId = '33d9a455-a930-42d0-912d-9127080f2f44';
 const env = {
   CALLBACK_SECRET: 'a-test-secret-at-least-thirty-two-characters-long',
   CALLBACK_WEBHOOK_URL: 'https://script.google.com/macros/s/DEPLOYMENT_ID/exec',
+  TAICHI_SECRET: 'a-separate-tai-chi-secret-of-thirty-two-plus-chars',
+  TAICHI_WEBHOOK_URL: 'https://script.google.com/macros/s/TAICHI_DEPLOYMENT/exec',
 };
 const signup = {
   requestId, program: 'tai-chi', name: 'Próba Anna', phone: '+36 30 123 4567', email: 'anna@example.com',
@@ -42,14 +44,18 @@ test('direct mode stays off unless explicitly enabled with a same-site endpoint'
 });
 
 test('the API forwards a valid Tai Chi sign-up and rejects bad dates or a filled trap field', async () => {
-  let sent;
-  const fetcher = async (url, init) => { sent = JSON.parse(init.body); return Response.json({ ok: true, requestId }); };
+  let sent, sentTo;
+  const fetcher = async (url, init) => { sentTo = url; sent = JSON.parse(init.body); return Response.json({ ok: true, requestId }); };
   const response = await handleCallbackRequest(post(signup), env, { fetcher });
   assert.equal(response.status, 200);
   assert.deepEqual(await response.json(), { ok: true, requestId });
   assert.equal(sent.program, 'tai-chi');
   assert.equal(sent.classDate, '2027-01-06');
-  assert.equal(sent.secret, env.CALLBACK_SECRET);
+  assert.equal(sent.secret, env.TAICHI_SECRET, 'a Tai Chi saját kulcsa');
+  assert.equal(sentTo, env.TAICHI_WEBHOOK_URL, 'a Tai Chi saját fogadója, nem az Életutaké');
+  const off = await handleCallbackRequest(post(signup), { CALLBACK_SECRET: env.CALLBACK_SECRET, CALLBACK_WEBHOOK_URL: env.CALLBACK_WEBHOOK_URL },
+    { fetcher: () => assert.fail('no fallback to the Életutak receiver') });
+  assert.equal(off.status, 503);
   for (const bad of [{ classDate: '2027-01-07' }, { classDate: '2027-02-31' }, { email: 'nem-email' }, { website: 'spam' },
     { timeChoice: 'masik', otherTime: 'x' }, { consent: false }, { timeChoice: 'barmikor' }]) {
     const res = await handleCallbackRequest(post({ ...signup, ...bad }), env, { fetcher: () => assert.fail('no write') });
@@ -77,42 +83,49 @@ function harness() {
       };
     },
   });
-  sheets.set('Életutak-visszahívások', makeSheet([[
-    'Beérkezett (budapesti idő)', 'Kérésazonosító', 'Név', 'Telefonszám', 'Mi hozott most ide?', 'Csomag', 'Hétvégék',
-    'Hozzájárulás', 'Értesítés állapota', 'Utolsó frissítés', 'Adatlenyomat']]));
+  sheets.set('Jelentkezések', makeSheet([]));
   const messages = [];
   let held = false;
-  const properties = new Map([['CALLBACK_SECRET', env.CALLBACK_SECRET], ['CALLBACK_SPREADSHEET_ID', 'owner-sheet'], ['CALLBACK_SHEET_NAME', 'Életutak-visszahívások']]);
+  const properties = new Map();
+  const logs = [];
+  const spreadsheet = {
+    getSheetByName: name => sheets.get(name) || null,
+    insertSheet: name => { const s = makeSheet([]); sheets.set(name, s); return s; },
+    getSheets: () => [{ setName() {} }],
+    setSpreadsheetTimeZone() {},
+    getId: () => 'taichi-sheet',
+    getUrl: () => 'https://docs.google.com/spreadsheets/d/taichi-sheet' };
   const context = {
-    PropertiesService: { getScriptProperties: () => ({ getProperty: key => properties.get(key) }) },
+    PropertiesService: { getScriptProperties: () => ({ getProperty: key => properties.get(key) ?? null, setProperty: (k, v) => properties.set(k, v) }) },
     LockService: { getScriptLock: () => ({ tryLock() { held = true; return true; }, hasLock: () => held, releaseLock() { held = false; } }) },
-    SpreadsheetApp: { openById: () => ({
-      getSheetByName: name => sheets.get(name) || null,
-      insertSheet: name => { const s = makeSheet([]); sheets.set(name, s); return s; },
-      getUrl: () => 'https://docs.google.com/spreadsheets/d/owner-sheet' }), flush() {} },
-    MailApp: { sendEmail(message) { messages.push(message); } },
-    Utilities: { formatDate: () => '2026-12-14 18:00:00', DigestAlgorithm: { SHA_256: 'sha256' }, Charset: { UTF_8: 'utf8' },
+    SpreadsheetApp: { openById: () => spreadsheet, create: () => spreadsheet, flush() {} },
+    MailApp: { sendEmail(message) { messages.push(message); }, getRemainingDailyQuota: () => 100 },
+    Utilities: { getUuid: () => '0f0e0d0c-0b0a-4908-8706-050403020100', formatDate: () => '2026-12-14 18:00:00', DigestAlgorithm: { SHA_256: 'sha256' }, Charset: { UTF_8: 'utf8' },
       computeDigest: (a, v, c) => Array.from(createHash(a).update(v, c).digest()) },
     ContentService: { MimeType: { JSON: 'application/json' }, createTextOutput: text => ({ text, setMimeType() { return this; } }) },
-    console: { log() { assert.fail('no runtime logs'); } },
+    console: { log(line) { logs.push(line); } },
   };
-  runInNewContext(readFileSync(new URL('../integrations/callback/Code.gs', import.meta.url), 'utf8'), context);
-  return { sheets, messages, submit: body => JSON.parse(context.doPost({ postData: { contents: JSON.stringify({ ...body, secret: env.CALLBACK_SECRET }) } }).text) };
+  runInNewContext(readFileSync(new URL('../integrations/tai-chi/Code.gs', import.meta.url), 'utf8'), context);
+  context.beallitas();
+  const secret = properties.get('TAICHI_SECRET');
+  assert.ok(secret.length >= 32, 'a beállítás saját kulcsot hoz létre');
+  assert.ok(logs.every(line => !line.includes(secret)), 'a kulcs nem kerül a naplóba');
+  return { sheets, messages, secret,
+    submit: (body, key = secret) => JSON.parse(context.doPost({ postData: { contents: JSON.stringify({ ...body, secret: key }) } }).text) };
 }
 
-test('Apps Script saves Tai Chi sign-ups once, on their own sheet, with a Tai Chi notification', () => {
+test('the separate Tai Chi Apps Script saves sign-ups once, in its own spreadsheet, with a Tai Chi notification', () => {
   const script = harness();
+  assert.equal(script.submit(signup, env.CALLBACK_SECRET).error, 'unauthorized', 'az Életutak kulcsa itt nem érvényes');
   const first = script.submit(signup);
   const again = script.submit(signup);
   assert.equal(first.ok, true);
   assert.equal(again.duplicate, true);
-  const sheet = script.sheets.get('Tai Chi-jelentkezések');
-  assert.ok(sheet, 'a Tai Chi-lap magától létrejön');
+  const sheet = script.sheets.get('Jelentkezések');
   assert.equal(sheet.rows.length, 2);
   assert.equal(sheet.rows[0][5], 'Melyik órára?');
   assert.equal(sheet.rows[1][5], '2027. január 6., szerda 10:30 — Kesztyűgyár');
   assert.equal(sheet.rows[1][4], 'anna@example.com');
-  assert.equal(script.sheets.get('Életutak-visszahívások').rows.length, 1, 'az Életutak-lap érintetlen');
   assert.equal(script.messages.length, 1);
   assert.equal(script.messages[0].subject, 'Tai Chi — új jelentkezés');
   assert.match(script.messages[0].body, /Próba Anna/);

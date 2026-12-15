@@ -16,11 +16,13 @@ function reply(body, status = 200, extraHeaders = {}) {
   });
 }
 
-function receiverConfiguration(env) {
-  const secret = env?.CALLBACK_SECRET;
+// Two independent owner receivers: Életutak callbacks (CALLBACK_*) and Tai Chi
+// sign-ups (TAICHI_*), each with its own Apps Script project, sheet and secret.
+function receiverConfiguration(env, prefix = 'CALLBACK') {
+  const secret = env?.[`${prefix}_SECRET`];
   if (typeof secret !== 'string' || secret.length < 32 || secret.length > 512) return null;
   try {
-    const url = new URL(env.CALLBACK_WEBHOOK_URL);
+    const url = new URL(env[`${prefix}_WEBHOOK_URL`]);
     if (url.protocol !== 'https:' || url.hostname !== 'script.google.com' || url.port ||
         url.username || url.password || url.search || url.hash ||
         !/^\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(url.pathname)) return null;
@@ -218,15 +220,27 @@ export async function handleCallbackRequest(request, env = {}, { fetcher = fetch
   const config = receiverConfiguration(env);
   if (request.method === 'GET') return reply({ enabled: Boolean(config) });
   if (request.method !== 'POST') return reply({ ok: false, error: 'Nem támogatott kérés.' }, 405, { Allow: 'GET, POST' });
-  if (!config) return reply({ ok: false, error: 'Az online visszahíváskérés még nincs bekapcsolva. Hívj közvetlenül.' }, 503);
   if (!/^application\/json(?:\s*;|$)/i.test(request.headers.get('Content-Type') || '')) {
     return reply({ ok: false, error: 'Hibás kérés.' }, 415);
   }
-  let payload;
+  let input;
   try {
-    payload = validate(await readBody(request));
+    input = await readBody(request);
   } catch (error) {
     return reply({ ok: false, error: 'Hibás vagy túl hosszú kérés.' }, error instanceof RangeError ? 413 : 400);
+  }
+  const taiChi = input?.program === 'tai-chi';
+  const target = taiChi ? receiverConfiguration(env, 'TAICHI') : config;
+  if (!target) {
+    return reply({ ok: false, error: taiChi
+      ? 'Az online jelentkezés még nincs bekapcsolva. Hívj közvetlenül.'
+      : 'Az online visszahíváskérés még nincs bekapcsolva. Hívj közvetlenül.' }, 503);
+  }
+  let payload;
+  try {
+    payload = validate(input);
+  } catch {
+    return reply({ ok: false, error: 'Hibás vagy túl hosszú kérés.' }, 400);
   }
   if (!payload) return reply({ ok: false, error: 'Ellenőrizd a nevedet, telefonszámodat és a hozzájárulást.' }, 400);
 
@@ -235,7 +249,7 @@ export async function handleCallbackRequest(request, env = {}, { fetcher = fetch
   try {
     // Promise.race also bounds custom fetch adapters that do not observe abort.
     await Promise.race([
-      deliverWithRetry(config, payload, fetcher, controller.signal, retryTimeoutsMs),
+      deliverWithRetry(target, payload, fetcher, controller.signal, retryTimeoutsMs),
       new Promise((_, reject) => {
         timeout = setTimeout(() => { controller.abort(); reject(new Error('timeout')); }, timeoutMs);
       }),
