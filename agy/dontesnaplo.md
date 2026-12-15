@@ -532,3 +532,11 @@ Minta: a Szemléletfejlesztés levelei (rövid felvezető levél, egyetlen „fo
 - **A végén ebben a sorrendben:** egy perc gyakorlás; alatta a következő zarándoklat és a következő Fák Bölcsessége-alkalom időponttal és helyszínnel, hogy ne kelljen átkattintani (a „Részletek” új lapon nyílik); a szerdai óra adatai a „Jövök” gombbal, mert a jelentkezésből a szerző tudja, kire számíthat; végül egy feliratkozó doboz annak, aki a weboldalról érkezik.
 - **Megszólítás a levélben:** „Drága Gyakorló!” mindenkinek (a feliratkozók egy részének neve nem olvasható ki).
 - **Feliratkozás a Tai Chi-oldalon:** a feliratkozó doboz az aktuális írásra is mutat („Nézd meg, mire számíthatsz”).
+
+## 2026-12-15 — Tai Chi-írások: a szerző saját levélszerkezete (3. változat)
+
+- Az írás a szerző heti leveleinek szerkezetét követi, hétről hétre variálva (`agy/weboldal/tai-chi-irasok/levelszerkezet.md`). Fő irány: mit csináltunk, mit tanultunk belőle, mi jön legközelebb, és egy kis színes vagy „ti kérdeztétek”. Mellé jöhet gyakorlás, YouTube- és programlinkek, a következő alkalmak (zarándoklat, erdei jelenlét).
+- A szerdai résznél kérés: „Kérlek, jelezd, ha jössz: én is ahhoz igazítom a készülést.”
+- A küldd tovább: az írást vagy a weboldalt.
+- **Új feliratkozó** azonnal megkapja a mostani írást. Neki nem indul új 7 nap, ugyanakkor jár le, mint mindenkinek.
+- A Braskó Csaba-féle szerkezet (oldalsáv, testimonialok, alsó értékesítés) emlékeztetőként megmarad, most nem használjuk: `brasko-stilus-emlekezteto.md`.
