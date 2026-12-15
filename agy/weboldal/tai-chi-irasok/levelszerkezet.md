@@ -35,3 +35,38 @@ Minden írás ezekből áll össze. A **félkövér** elem minden héten benne v
 - **Az írás oldala** 7 napig olvasható, utána a szerző privát archívumába kerül (`archivum-tarhely-osszevetes.md`).
 - **Új feliratkozó a weboldalról:** azonnal üdvözlő levelet kap a **mostani** írás linkjével. Neki nem indul új 7 napos óra: az írás ugyanakkor jár le, mint mindenki másnak. A következő heti levelet már a többiekkel együtt kapja.
 - A megszólítás mindenkinek „Drága Gyakorló!”. A nevek később pótolhatók, ha a szerző befotózza a listát.
+
+## Levéljelleg: a „megkülönböztető jegy” (szerzői döntés, 2026-12-15)
+
+A fő szerkezet mindig ugyanaz: megszólítás, mit csináltunk, mi jön legközelebb, szerda, aláírás, küldd tovább, feliratkozás. Minden írás kap mellé egy **jelleget** is. A jelleget a szerző választja aszerint, milyen időszak van, milyen a kedv, milyen volt a gyakorlás, volt-e benne humor, és mennyire volt nyitott a társaság. A jelleg dönti el, melyik választható kocka kap nagyobb helyet.
+
+| Jelleg | Mi kerül előtérbe |
+|---|---|
+| **koanos** | heti koan vagy paradoxon, kérdésekkel, rövid kommentárral |
+| **humoros** | kis színes, anekdota, könnyed hang |
+| **tudásmegosztó** | „ti kérdeztétek”, magyarázat, forrás, videó |
+| **figyelemfelhívó** | egy dologra irányítja a figyelmet (testrész, elv, szokás), gyakorlással |
+| **szakaszhatárhoz érő** | gyakorlási szakasz lezárása (például egy forma vége), ami egyben évszakhatár is: visszatekintés és előretekintés |
+| **önreflexív** | a szerző saját tapasztalata, tanulsága az óráról |
+| **kontemplatív** | csendesebb, rövidebb írás: kép, történet, egy gondolat |
+
+A következő hetekben az írások során derül ki, melyik jelleg mennyire válik be. A lista bővíthető. A jelleg most csak belső jelölés az archívumban; ha a szerző kéri, az írás felső sorában is megjelenhet (például „Heti Tai Chi · koanos”).
+
+## Egy írás fájlja a privát archívumban
+
+Egy írás egy szövegfájl (`2026-12-10-a-szakacs-kese.md`), az elején néhány adattal:
+
+```
+cim: A szakács, akinek nem csorbult ki a kése
+targy: A szakács, akinek nem csorbult ki a kése – heti Tai Chi
+jelleg: koanos
+megjelenes: 2026-12-10
+lejarat: 2026-12-17
+kovetkezo_ora: 2026-12-17
+```
+
+Utána jön maga a szöveg, a fenti építőkockák címeivel. A lejárat után a fájl az archívumban marad, a weboldalról magától eltűnik.
+
+## Leiratkozás egy kattintással
+
+Minden levél alján saját leiratkozó link van. Egy kattintás, és a feliratkozó kikerül a listából; a szerzőnek nincs vele teendője. A megnyíló oldal ennyit mond: „Leiratkoztál. Ha tévedésből kattintottál, itt visszairatkozhatsz.” A táblázatban a sor „leiratkozott” jelölést kap, a cím nem kap több levelet. A leiratkozás az írásokkal együtt épül meg.

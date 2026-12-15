@@ -540,3 +540,10 @@ Minta: a Szemléletfejlesztés levelei (rövid felvezető levél, egyetlen „fo
 - A küldd tovább: az írást vagy a weboldalt.
 - **Új feliratkozó** azonnal megkapja a mostani írást. Neki nem indul új 7 nap, ugyanakkor jár le, mint mindenkinek.
 - A Braskó Csaba-féle szerkezet (oldalsáv, testimonialok, alsó értékesítés) emlékeztetőként megmarad, most nem használjuk: `brasko-stilus-emlekezteto.md`.
+
+## 2026-12-15 — Tai Chi-írások: levéljellegek, leiratkozás, archívum
+
+- Minden írás a fő szerkezet mellett egy **jelleget** kap: koanos, humoros, tudásmegosztó, figyelemfelhívó, szakaszhatárhoz érő (egyben évszakhatár), önreflexív, kontemplatív. A jelleget a szerző az időszak, a kedv, a gyakorlás, a humor és a társaság nyitottsága szerint választja (`levelszerkezet.md`).
+- A leiratkozás egy kattintással, automatikusan történjen, a szerzőnek ne legyen vele teendője.
+- A „Következő alkalmak” a Fák Bölcsessége, az Életutak-hétvégék és a zarándoklat adatait hozza (`kovetkezo-alkalmak.md`).
+- A privát archívum a GitHubon lesz, külön privát tárolóban (`kadisan/tai-chi-irasok`). A tárolót a szerző hozza létre, mert a munkamenet GitHub-hozzáférése nem hozhat létre tárolót.
