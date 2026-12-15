@@ -887,3 +887,10 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - 2026-12-15, kiegészítés: önkéntes, bizalmas egészségi megjegyzés az űrlapon (`health` + `healthConsent`), új oszlop „Egészségi megjegyzés (bizalmas)” (14.), levelekbe nem kerül, egy év után az óránkénti futás törli. Tájékoztató 3. pontja átírva (`#egeszseg`). Tesztek 60/60; böngészőben: a külön hozzájárulás csak kitöltéskor jelenik meg, nélküle nem küld.
 - 2026-12-15, élesítve: a szerző frissítette a „Tai Chi” Apps Scriptet (új kód, `emlekeztetoBekapcsolasa()` lefuttatva, meglévő telepítés új verzió, változatlan webcím). Weboldal: GitHub Actions 49527844788 (7b16045), `/tai-chi/adatkezeles/` 200, egészségi mező élő. Élő próba (Próba (Claude-teszt), szerda 2027-01-06): tulajdonosi értesítés és visszaigazolás megérkezett; az értesítésben az egészségi szöveg nem szerepel. A próbasor január 5-én emlékeztetőt is kap (az emlékeztető élő próbája), utána törölhető.
 - Javítás: a webes fogadó továbbadja a `confirmationSent` jelzést, így a köszönő szöveg csak valódi küldésnél említi a levelet.
+
+## 2026-12-15 — Parkoló ötlet (szerzői vázlat, még nem épül): Tai Chi-írások lejáró bejegyzésként
+
+- A Tai Chi-oldal egy aloldalán időről időre megjelenő szakmai írás: igényes, helyenként szépirodalmi szöveg, hasznos linkekkel; később a szerző saját szakmai videóihoz is hozzáférést ad.
+- Forrás: időzített szövegfájl a repóban (megjelenés és lejárat dátummal); a Worker a lejárat után ajánló oldalt mutat. Ez ugyanaz a rendszer, mint a Drive-on rögzített hírlevél-bejegyzés terv (5–7 napos lejárat).
+- Értesítés: a meglévő 5–10 fős e-mailes Tai Chi-feliratkozók kapnak levelet a linkkel. Ekkora listához a Tai Chi Apps Script levélküldése elég; a GoHighLevel a nagyobb (200 fős) listához kell.
+- Nyitott, később eldöntendő: az aloldal neve; a lejárat hossza; lejárat után teljesen eltűnik-e vagy archívumba kerül; a meglévő feliratkozók hozzájárulásának igazolása.
