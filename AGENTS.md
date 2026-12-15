@@ -21,6 +21,7 @@ A szerző kérése (2026-12-01): a Codex és a Claude Code ugyanezekből a szab�
 - **Írásmód:** Tai Chi, soha nem „Thai Chi”. A „praxisalapú” szót ne cseréld „gyakorlati”-ra.
 - **Tények:** Sándor 12 éve kísér zarándokokat, legalább ezer embert vitt úton. A zarandoklat.com nagyjából tizenöt éves múltja Sebők Zsolté, ne tulajdonítsd Sándornak.
 - **Állítások:** nincs gyógyító vagy egészségügyi ígéret, „átalakulás”, kitalált szám, vélemény vagy idézet, és ellenőrzött adat nélkül nincs sürgetés vagy helyszűke.
+- **Megszólítás a szerző leveleiben (20 éves gyakorlata, ne kérdezd újra):** vessző, soha nem felkiáltójel, és utána kisbetűvel folytatódik. Helyesen: „Drága gyakorló,” új sor, „köszönöm a szerdát.” Helytelen: „Drága Gyakorló!”. Ez minden levélre, hírlevélre és a Tai Chi-írásokra vonatkozik.
 - **A szerző szövege:** módosításnál csak a kért részt változtasd. A megszólítást, a szóhasználatot és a saját képeit ne simítsd át általános marketingnyelvre.
 
 ## Munka a szerzővel

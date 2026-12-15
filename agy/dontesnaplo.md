@@ -547,3 +547,9 @@ Minta: a Szemléletfejlesztés levelei (rövid felvezető levél, egyetlen „fo
 - A leiratkozás egy kattintással, automatikusan történjen, a szerzőnek ne legyen vele teendője.
 - A „Következő alkalmak” a Fák Bölcsessége, az Életutak-hétvégék és a zarándoklat adatait hozza (`kovetkezo-alkalmak.md`).
 - A privát archívum a GitHubon lesz, külön privát tárolóban (`kadisan/tai-chi-irasok`). A tárolót a szerző hozza létre, mert a munkamenet GitHub-hozzáférése nem hozhat létre tárolót.
+
+## 2026-12-15 — Megszólítás, programlinkek (szerzői szabály)
+
+- **Megszólítás:** „Drága gyakorló,” vesszővel, soha nem felkiáltójellel, utána kisbetűvel folytatva. Ez felülírja a korábbi „Drága Gyakorló!” bejegyzést. A szabály bekerült az AGENTS.md-be, a márkahangba és az archívum README-jébe.
+- **Linkek:** Fák Bölcsessége (egynapos erdei jelenlét-program: december 20., 4000 Ft; 2027. január 31., ingyenes) → fakbolcsessege.com. Zarándoklat és Életutak-hétvégék → `/eletutak-talalkozasa/`, első körben.
+- Programadatot a szerző nem kér fejből: amit a saját élő oldalaink tartalmaznak, azt onnan kell átvenni.

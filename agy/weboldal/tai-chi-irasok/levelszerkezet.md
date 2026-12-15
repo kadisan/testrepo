@@ -8,7 +8,7 @@ A szerző kérése (2026-12-15): a szerkezet hétről hétre variálható. A fő
 
 Minden írás ezekből áll össze. A **félkövér** elem minden héten benne van, a többi választható.
 
-1. **Megszólítás:** „Drága Gyakorló!”, utána „Köszönöm a szerdát.”
+1. **Megszólítás:** „Drága gyakorló,” és kisbetűvel tovább: „köszönöm a szerdát.” **Soha nem felkiáltójel** (a szerző 20 éve így ír levelet).
 2. Fókuszok röviden (választható): mire figyeltünk az órán.
 3. **Mit csináltunk.**
 4. Mit tanultunk belőle.
@@ -17,7 +17,7 @@ Minden írás ezekből áll össze. A **félkövér** elem minden héten benne v
 7. Gyakorlás otthon / házi feladat (a levelekben: „Házi feladat”).
 8. **Mi jön legközelebb** (a levelekben: „Mit tervezünk”).
 9. Linkek: YouTube-videók, források, a szerző saját programjai.
-10. Következő alkalmak, átkattintás nélkül is olvashatóan: zarándoklat, Fák Bölcsessége (vezetett erdei jelenlét-séta). Időpont, helyszín, „Részletek” (a levelekben: „Szeretettel hívlak az erdőbe is”).
+10. Következő alkalmak, átkattintás nélkül is olvashatóan: Fák Bölcsessége, az egynapos erdei jelenlét-program (link: fakbolcsessege.com); Életutak-hétvégék és zarándoklat (link: `/eletutak-talalkozasa/`). Időpont, helyszín, „Részletek” (a levelekben: „Szeretettel hívlak az erdőbe is”).
 11. **Várlak szeretettel:** a szerdai óra napja, ideje, helye. Kérés: „Kérlek, jelezd, ha jössz: én is ahhoz igazítom a készülést.” Utána a „Jövök” gomb. Végül az adomány mondata: „A részvételnek fix díja nincs, önkéntes adománnyal támogathatod a munkámat.”
 12. **Aláírás:** „Szeretettel: Sándor”.
 13. **Ui.: küldd tovább** (a levelekben: „Hozd el, akire gondolsz”): „Ha úgy érzed, hogy valakinek szüksége lehet erre, vagy hasznos lehet számára, küldd tovább neki ezt az írást vagy a weboldalamat.”
@@ -31,10 +31,10 @@ Minden írás ezekből áll össze. A **félkövér** elem minden héten benne v
 
 ## Működés
 
-- **Heti levél:** rövid kedvcsináló „Drága Gyakorló!” megszólítással, „Olvasd tovább »” gombbal, a szerdai óra egy sorával és a „jelezd, ha jössz” linkkel.
+- **Heti levél:** rövid kedvcsináló „Drága gyakorló,” megszólítással, „Olvasd tovább »” gombbal, a szerdai óra egy sorával és a „jelezd, ha jössz” linkkel.
 - **Az írás oldala** 7 napig olvasható, utána a szerző privát archívumába kerül (`archivum-tarhely-osszevetes.md`).
 - **Új feliratkozó a weboldalról:** azonnal üdvözlő levelet kap a **mostani** írás linkjével. Neki nem indul új 7 napos óra: az írás ugyanakkor jár le, mint mindenki másnak. A következő heti levelet már a többiekkel együtt kapja.
-- A megszólítás mindenkinek „Drága Gyakorló!”. A nevek később pótolhatók, ha a szerző befotózza a listát.
+- A megszólítás mindenkinek „Drága gyakorló,”. A nevek később pótolhatók, ha a szerző befotózza a listát.
 
 ## Levéljelleg: a „megkülönböztető jegy” (szerzői döntés, 2026-12-15)
 

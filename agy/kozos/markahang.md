@@ -10,6 +10,8 @@ A kötelező nyelvi szabályok (tükörfordítás tilalma, névsorrend, írásm�
 Magyarul tegező, meleg, pontos, szemlélődő, finom öniróniával. Első személy: „felhívlak”, „én viszem”. A „Szasa” becenév ne szerepeljen. Írásmód: Tai Chi, csillagtúra, zarándoklat. Tartományok: 17–31 km.
 
 ## Szövegírási elvek
+
+**Megszólítás a levelekben (szerzői szabály, 2026-12-15):** „Drága gyakorló,” vesszővel, soha nem felkiáltójellel, utána kisbetűvel folytatva („köszönöm a szerdát.”).
 A látogató valós kérdéseire válaszoljunk. Konkrét részvételi tudnivalókat közöljünk. A PAS a magára ismerés és meghívás ívét segítheti; a félelmek felnagyítása kerülendő. Kerüljük az egészségügyi és gyógyító állításokat, az eredményígéretet, a „transzformációt”, a kitalált számokat és véleményeket. Sürgetéshez és kapacitásállításhoz ellenőrzött adat kell.
 
 ## Munkamondatok — nem jóváhagyott idézetek
