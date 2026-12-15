@@ -521,3 +521,7 @@ A szerző kérése: az órán előfordulhat megváltozott munkaképesség, rehab
 
 A szerző pontosítása: a részvételnek nincs fix díja, adományhoz kötött. A visszaigazoló levélben: „A részvételnek fix díja nincs, önkéntes adománnyal támogathatod a munkámat.” (az „ingyenes” helyett).
 Weboldal (jóváhagyva): „Hozzájárulás: Nincs fix díj”, „Nincs fix díj, önkéntes adomány”, „A Kesztyűgyárban a részvételnek fix díja nincs, önkéntes adománnyal…”, meta: „Adományalapú, fix díj nélkül.” Az „ingyenes” szó a Tai Chi-oldalon nem szerepel.
+
+## 2026-12-15 — Tai Chi-írások (parkoló, irány rögzítve)
+
+Minta: a Szemléletfejlesztés levelei (rövid felvezető levél, egyetlen „folytatás” gomb, „csak 5 napig elérhető”, aláírás, leiratkozás). A szerző döntései: **7 nap** elérhetőség; lejárat után **archívumba** kerül, mert a szakmai anyaggal később tovább dolgozik (poszt, videó); az 5–10 fős Tai Chi-lista hozzájárult a levelekhez. Az archívum a szerző munkaanyaga, nem nyilvános; ezért az írások szövege nem a nyilvános repóba kerül. Az aloldal neve még nyitott.
