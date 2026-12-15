@@ -49,6 +49,32 @@ A fő szerkezet mindig ugyanaz: megszólítás, mit csináltunk, mi jön legköz
 | **szakaszhatárhoz érő** | gyakorlási szakasz lezárása (például egy forma vége), ami egyben évszakhatár is: visszatekintés és előretekintés |
 | **önreflexív** | a szerző saját tapasztalata, tanulsága az óráról |
 | **kontemplatív** | csendesebb, rövidebb írás: kép, történet, egy gondolat |
+| **feladatos** | egy heti feladat napokra bontva (főleg szünetben, amikor nincs óra) |
+
+A **feladatos** jelleget a szerző 2026-12-15-én tette hozzá: óra nélküli héten (karácsonyi szünet) is megy levél, ilyenkor feladatos vagy kontemplatív jelleggel.
+
+### Változatok (2026-12-15)
+
+A jelleg mellett még három dolog változik hétről hétre:
+
+- **Időszak:** volt óra (van „Mit csináltunk”), szünet (nincs óra: a „Mit csináltunk” helyére a feladat vagy a gondolat kerül), újrakezdés (az első óra előtti hét).
+- **Fő kocka:** a választható kockák közül melyik kap nagyobb helyet (koan, kis színes, ti kérdeztétek, gyakorlás otthon, linkek).
+- **Hossz:** teljes írás (4–6 perc olvasás) vagy rövid (1–2 perc).
+
+| Jelleg | Mikor illik | Fő kocka | Hossz | A rövid levél hangja |
+|---|---|---|---|---|
+| koanos | óra után, ha a csoport nyitott volt a kérdésekre | heti koan, kérdésekkel, kommentárral | teljes | egy kérdést ad, nem választ |
+| humoros | óra után, ha volt nevetés | kis színes, anekdota | teljes | könnyed, egy jelenettel indít |
+| tudásmegosztó | óra után, ha kérdés vagy új elem jött | ti kérdeztétek, forrás, videó | teljes | megnevezi, mit tud meg az olvasó |
+| figyelemfelhívó | bármikor, főleg újrakezdéskor | egy dolog, amire figyelni kell, gyakorlással | közepes | egyetlen dologra hív |
+| szakaszhatárhoz érő | forma vége, évszak- vagy évhatár | visszatekintés és előretekintés | teljes | lezár és kitekint |
+| önreflexív | óra után, ha a szerzőnek volt saját tanulsága | a szerző tapasztalata | közepes | személyes, első személyben |
+| kontemplatív | szünet, ünnep, csendes hét | egy kép, egy gondolat, egy gyakorlat | rövid | csendes, kevés szó |
+| feladatos | szünet, óra nélküli hét | napokra bontott feladat | közepes | konkrét: mit, mennyit, hol |
+
+**Szabályok a váltakozáshoz:** két egymást követő héten ne legyen ugyanaz a jelleg. Óra nélküli héten csak kontemplatív, feladatos, koanos vagy szakaszhatárhoz érő írás készül, mert nincs „Mit csináltunk”. Az évszakhatár (napforduló, napéjegyenlőség) mindig szakaszhatárhoz érő.
+
+**A következő négy hét (piszkozatok a privát archívumban, `piszkozatok/`):** 2026-12-21 feladatos, 2026-12-28 kontemplatív, 2027-01-04 figyelemfelhívó (újrakezdés), 2027-01-11 koanos (a január 6-i óra után, a szerző diktálásával).
 
 A következő hetekben az írások során derül ki, melyik jelleg mennyire válik be. A lista bővíthető. A jelleg most csak belső jelölés az archívumban; ha a szerző kéri, az írás felső sorában is megjelenhet (például „Heti Tai Chi · koanos”).
 
