@@ -847,3 +847,12 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - `integrations/callback/Code.gs` visszaállítva a `0339331` állapotra (csak Életutak). `src/callback-api.js`: a `program: 'tai-chi'` kérések a `TAICHI_WEBHOOK_URL` / `TAICHI_SECRET` fogadóhoz mennek; ha ez nincs beállítva, 503, az Életutak fogadója nem tartalék.
 - Ellenőrzés: node 55/55.
 - **A 2026-12-14-i élesítési lépések 1. pontja ezzel érvényét veszti.** Új sorrend: 1) a szerző létrehozza a „Tai Chi” Apps Script-projektet, futtatja a `beallitas()`-t, webalkalmazásként telepíti; 2) a Cloudflare `sarkadi-kapcsolat` Pages-projekt Production beállításai közé felveszi a `TAICHI_WEBHOOK_URL` (az `/exec` cím) és a titkosított `TAICHI_SECRET` értéket; 3) API- és oldalfeltöltés `TAICHI_DIRECT=1`-gyel; 4) próbajelentkezés.
+
+### 2026-12-15 — Claude: a Tai Chi saját útvonala és Workere
+
+- A szerző kifogásolta, hogy a Tai Chi-jelentkezés az Életutak útvonalán (`/eletutak-talalkozasa/api/callback`, `sarkadi-kapcsolat`) futott volna. Javítva: új cím `/tai-chi/api/jelentkezes`, amelyet a `sarkadi-site` a `TAICHI` szolgáltatáskötésen át a külön **`sarkadi-tai-chi`** Workernek ad (`workers/tai-chi.mjs`, `src/taichi-api.js`, `wrangler.tai-chi.jsonc`). Titkai: `TAICHI_WEBHOOK_URL`, `TAICHI_SECRET`.
+- `src/callback-api.js` és `integrations/callback/Code.gs` visszaállítva a `0339331` állapotra: az Életutak kódja és a `sarkadi-kapcsolat` Pages-projekt érintetlen, újratelepíteni sem kell.
+- A „Tai Chi” Apps Script-projektet a szerző létrehozta és telepítette (`beallitas()` lefutott, webalkalmazás kész).
+- Kiadás: `.github/workflows/kiadas.yml`, a `kiadas` ágra való feltöltés indítja. A Cloudflare-token és a két Tai Chi-titok GitHub-titok, chatbe nem kerül. Sorrend: titkok ellenőrzése → tesztek → build → `sarkadi-tai-chi` + titkai → `sarkadi-site` (`TAICHI_DIRECT=1`) → éles ellenőrzés (`/tai-chi/api/jelentkezes` → `{"enabled":true}`).
+- Ellenőrzés: node 56/56, build és `package_site.py` rendben (a csomagban `taiChiDirect: true`, `taiChiEndpoint: '/tai-chi/api/jelentkezes'`).
+- Következő: a szerző felveszi a három GitHub-titkot; Claude feltölti a `kiadas` ágat; közös próbajelentkezés.

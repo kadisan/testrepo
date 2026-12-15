@@ -1,19 +1,19 @@
 # Kiadás a sarkadisandor.hu-ra: a jóváhagyott állapotot a `kiadas` ágra kell feltölteni
 # (git push origin site/csendes-konyv:kiadas). Csak írási joggal rendelkező indíthatja.
-# A Cloudflare-token csak GitHub-titokként létezik (CLOUDFLARE_API_TOKEN), chatbe és repóba nem kerül.
+#
+# Mit telepít:
+#   1. sarkadi-tai-chi — a Tai Chi-jelentkezések külön Workere (wrangler.tai-chi.jsonc)
+#   2. sarkadi-site    — a teljes weboldal (wrangler.site.jsonc)
+# Az Életutak visszahívás-fogadójához (sarkadi-kapcsolat) NEM nyúl.
+#
+# GitHub-titkok (Settings → Secrets and variables → Actions); chatbe és repóba nem kerülnek:
+#   CLOUDFLARE_API_TOKEN, TAICHI_WEBHOOK_URL (a „Tai Chi” Apps Script /exec címe),
+#   TAICHI_SECRET (a „Tai Chi” Apps Script TAICHI_SECRET tulajdonsága)
 name: Kiadás (sarkadisandor.hu)
 
 on:
   push:
     branches: [kiadas]
-  workflow_dispatch:
-    inputs:
-      taichi_direct:
-        description: 'Közvetlen Tai Chi-jelentkezés a saját táblázatba (1 = be, 0 = marad a Google Űrlap)'
-        required: true
-        default: '1'
-        type: choice
-        options: ['1', '0']
 
 permissions:
   contents: read
@@ -28,8 +28,18 @@ jobs:
     runs-on: ubuntu-latest
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      TAICHI_DIRECT: ${{ inputs.taichi_direct || '1' }}
+      TAICHI_WEBHOOK_URL: ${{ secrets.TAICHI_WEBHOOK_URL }}
+      TAICHI_SECRET: ${{ secrets.TAICHI_SECRET }}
+      TAICHI_DIRECT: '1'
     steps:
+      - name: A titkok megléte
+        run: |
+          ok=1
+          [ -n "$CLOUDFLARE_API_TOKEN" ] || { echo "::error::Hiányzik a CLOUDFLARE_API_TOKEN GitHub-titok."; ok=0; }
+          echo "$TAICHI_WEBHOOK_URL" | grep -Eq '^https://script\.google\.com/macros/s/[A-Za-z0-9_-]+/exec$' \
+            || { echo "::error::A TAICHI_WEBHOOK_URL hiányzik, vagy nem /exec végű Apps Script-cím."; ok=0; }
+          [ "${#TAICHI_SECRET}" -ge 32 ] || { echo "::error::A TAICHI_SECRET hiányzik vagy túl rövid."; ok=0; }
+          [ "$ok" = 1 ]
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
@@ -41,22 +51,14 @@ jobs:
         run: npm test
       - name: Build
         run: npm run build
-      - name: Jelentkezésfogadó API feltöltése (sarkadi-kapcsolat)
+      - name: Tai Chi-fogadó telepítése (sarkadi-tai-chi)
         run: |
-          python3 scripts/package_callback_api.py
-          npx --yes wrangler@4 pages deploy deploy/callback-api --project-name=sarkadi-kapcsolat --branch=main --commit-dirty=true
-      - name: A Tai Chi-fogadó beállításának ellenőrzése
-        if: env.TAICHI_DIRECT == '1'
-        run: |
-          for i in $(seq 1 12); do
-            if curl -fsS 'https://sarkadi-kapcsolat.pages.dev/eletutak-talalkozasa/api/callback?tai-chi' | grep -q '"enabled":true'; then
-              echo "A Tai Chi-fogadó be van állítva."; exit 0
-            fi
-            sleep 10
-          done
-          echo "::error::A TAICHI_WEBHOOK_URL vagy a TAICHI_SECRET hiányzik a sarkadi-kapcsolat Production beállításaiból. Az oldal NEM került feltöltésre."
-          exit 1
-      - name: Weboldal feltöltése (sarkadi-site)
+          npx --yes wrangler@4 deploy --config wrangler.tai-chi.jsonc
+          umask 077
+          node -e 'process.stdout.write(JSON.stringify({TAICHI_WEBHOOK_URL:process.env.TAICHI_WEBHOOK_URL,TAICHI_SECRET:process.env.TAICHI_SECRET}))' > "$RUNNER_TEMP/taichi.json"
+          npx --yes wrangler@4 secret bulk "$RUNNER_TEMP/taichi.json" --config wrangler.tai-chi.jsonc
+          rm -f "$RUNNER_TEMP/taichi.json"
+      - name: Weboldal telepítése (sarkadi-site)
         run: |
           python3 scripts/package_site.py
           npx --yes wrangler@4 deploy --config wrangler.site.jsonc --keep-vars
@@ -66,4 +68,10 @@ jobs:
             code=$(curl -s -o /dev/null -w '%{http_code}' "https://sarkadisandor.hu$p"); echo "$p $code"
             [ "$code" = "200" ] || exit 1
           done
-          curl -fsS https://sarkadisandor.hu/release-version.json
+          for i in $(seq 1 12); do
+            if curl -fsS https://sarkadisandor.hu/tai-chi/api/jelentkezes | grep -q '"enabled":true'; then
+              echo "A Tai Chi-fogadó él."; curl -fsS https://sarkadisandor.hu/release-version.json; exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::A /tai-chi/api/jelentkezes nem jelez kész fogadót."; exit 1

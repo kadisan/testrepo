@@ -6,6 +6,7 @@ const prefix = '/eletutak-talalkozasa';
 // independently of this release. Do not change the old Pages production build.
 const legacyOrigin = 'https://b5ead318.eletutak-talalkozasa.pages.dev';
 const callbackOrigin = 'https://sarkadi-kapcsolat.pages.dev';
+const taiChiApi = '/tai-chi/api/jelentkezes';
 const files = new Set([
   '/', '/index.html', '/tai-chi', '/tai-chi/', '/tai-chi/index.html',
   '/config.js', '/robots.txt', '/sitemap.xml', '/release-version.json',
@@ -70,6 +71,12 @@ export async function handleSiteRequest(request, env = {}, {fetcher = fetch} = {
   const url = new URL(request.url);
   const preview = url.hostname.endsWith('.workers.dev');
   if (![host, 'www.'+host].includes(url.hostname) && !preview) return new Response('Not found', {status:404});
+  if (url.pathname === taiChiApi) {
+    // A Tai Chi-jelentkezés külön Workerben fut (sarkadi-tai-chi), saját titkokkal.
+    return env.TAICHI?.fetch ? env.TAICHI.fetch(request) : Response.json(
+      {ok:false,error:'Az online jelentkezés még nincs bekapcsolva. Hívj közvetlenül.'},
+      {status:503,headers:{'Cache-Control':'no-store, max-age=0','X-Content-Type-Options':'nosniff'}});
+  }
   const landing = url.pathname === prefix || url.pathname.startsWith(prefix+'/');
   const known = sitePath(url.pathname) || landing;
   if (!known) return preview ? new Response('Not found', {status:404}) : fetcher(request);

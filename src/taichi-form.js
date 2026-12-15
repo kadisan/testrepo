@@ -78,7 +78,7 @@ export function taiChiPrefilledUrl(config, values, today = budapestToday()) {
 // Közvetlen jelentkezés (2026-12-14): a saját fogadó a tulajdonos Google-táblázatába ment,
 // külön „Tai Chi-jelentkezések” lapra. Csak igazolt mentés után ad sikert.
 export function taiChiDirectEnabled(config) {
-  return config?.taiChiDirect === true && typeof config.callbackEndpoint === 'string' && /^\/(?![\/\\])/.test(config.callbackEndpoint);
+  return config?.taiChiDirect === true && typeof config.taiChiEndpoint === 'string' && /^\/(?![\/\\])/.test(config.taiChiEndpoint);
 }
 
 export function taiChiPayload(values, today = budapestToday()) {
@@ -189,7 +189,7 @@ export function initTaiChiForm(form, config) {
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), 55000);
       try {
-        const response = await fetch(config.callbackEndpoint, {
+        const response = await fetch(config.taiChiEndpoint, {
           method: 'POST', credentials: 'same-origin', cache: 'no-store', signal: controller.signal,
           headers: {'Content-Type': 'application/json', Accept: 'application/json'},
           body: JSON.stringify({...payload, requestId}),

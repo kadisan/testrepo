@@ -16,13 +16,11 @@ function reply(body, status = 200, extraHeaders = {}) {
   });
 }
 
-// Two independent owner receivers: Életutak callbacks (CALLBACK_*) and Tai Chi
-// sign-ups (TAICHI_*), each with its own Apps Script project, sheet and secret.
-function receiverConfiguration(env, prefix = 'CALLBACK') {
-  const secret = env?.[`${prefix}_SECRET`];
+function receiverConfiguration(env) {
+  const secret = env?.CALLBACK_SECRET;
   if (typeof secret !== 'string' || secret.length < 32 || secret.length > 512) return null;
   try {
-    const url = new URL(env[`${prefix}_WEBHOOK_URL`]);
+    const url = new URL(env.CALLBACK_WEBHOOK_URL);
     if (url.protocol !== 'https:' || url.hostname !== 'script.google.com' || url.port ||
         url.username || url.password || url.search || url.hash ||
         !/^\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(url.pathname)) return null;
@@ -66,58 +64,8 @@ async function readBody(request) {
   return JSON.parse(content);
 }
 
-const TEXT_CONTROL = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/;
-const EMAIL = /^[^\s@]{1,64}@[^\s@]+\.[^\s@]{2,}$/;
-
-function validDate(value) {
-  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return null;
-  const date = new Date(`${value}T12:00:00Z`);
-  return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value ? date : null;
-}
-
-// Tai Chi-jelentkezés (2026-12-14): a heti szerdai óra vagy más időpont kérése,
-// a zarándokutas Google-kérdések nélkül. Ugyanaz a fogadó, külön táblázatlap.
-function validateTaiChi(input) {
-  if (typeof input.requestId !== 'string' || !UUID.test(input.requestId)) return null;
-  if (typeof input.name !== 'string' || typeof input.phone !== 'string' || typeof input.email !== 'string') return null;
-  const name = input.name.trim();
-  const phone = input.phone.trim();
-  const email = input.email.trim();
-  if (!name || name.length > 120 || /[\u0000-\u001f\u007f]/.test(name)) return null;
-  const digits = phone.replace(/\D/g, '');
-  if (phone.length > 40 || !/^\+?[\d\s().-]+$/.test(phone) || digits.length < 7 || digits.length > 15) return null;
-  if (email.length > 254 || !EMAIL.test(email)) return null;
-  if (input.consent !== true) return null;
-  if (input.website !== undefined && (typeof input.website !== 'string' || input.website.trim())) return null;
-  const note = input.note === undefined ? '' : input.note;
-  if (typeof note !== 'string' || note.length > 1000 || TEXT_CONTROL.test(note)) return null;
-  let classDate = '';
-  let otherTime = '';
-  if (input.timeChoice === 'szerda') {
-    const date = validDate(input.classDate);
-    if (!date || date.getUTCDay() !== 3) return null;
-    classDate = input.classDate;
-  } else if (input.timeChoice === 'masik') {
-    if (typeof input.otherTime !== 'string') return null;
-    otherTime = input.otherTime.trim();
-    if (otherTime.length < 3 || otherTime.length > 160 || TEXT_CONTROL.test(otherTime)) return null;
-  } else {
-    return null;
-  }
-  return {
-    requestId: input.requestId.toLowerCase(),
-    program: 'tai-chi',
-    name, phone, email,
-    timeChoice: input.timeChoice,
-    classDate, otherTime,
-    note: note.trim(),
-    consent: true,
-  };
-}
-
 function validate(input) {
   if (!input || Array.isArray(input) || typeof input !== 'object') return null;
-  if (input.program === 'tai-chi') return validateTaiChi(input);
   if (typeof input.requestId !== 'string' || !UUID.test(input.requestId)) return null;
   if (typeof input.name !== 'string' || typeof input.phone !== 'string') return null;
   const name = input.name.trim();
@@ -218,33 +166,17 @@ async function deliverWithRetry(config, payload, fetcher, signal, retryTimeoutsM
 export async function handleCallbackRequest(request, env = {}, { fetcher = fetch, timeoutMs = 45000, retryTimeoutsMs = [8000, 16000] } = {}) {
   if (!sameOrigin(request)) return reply({ ok: false, error: 'A kérés erről az oldalról nem fogadható.' }, 403);
   const config = receiverConfiguration(env);
-  if (request.method === 'GET') {
-    // ?tai-chi reports the separate Tai Chi receiver; the plain GET stays Életutak-only.
-    if (new URL(request.url).searchParams.has('tai-chi')) return reply({ enabled: Boolean(receiverConfiguration(env, 'TAICHI')) });
-    return reply({ enabled: Boolean(config) });
-  }
+  if (request.method === 'GET') return reply({ enabled: Boolean(config) });
   if (request.method !== 'POST') return reply({ ok: false, error: 'Nem támogatott kérés.' }, 405, { Allow: 'GET, POST' });
+  if (!config) return reply({ ok: false, error: 'Az online visszahíváskérés még nincs bekapcsolva. Hívj közvetlenül.' }, 503);
   if (!/^application\/json(?:\s*;|$)/i.test(request.headers.get('Content-Type') || '')) {
     return reply({ ok: false, error: 'Hibás kérés.' }, 415);
   }
-  let input;
-  try {
-    input = await readBody(request);
-  } catch (error) {
-    return reply({ ok: false, error: 'Hibás vagy túl hosszú kérés.' }, error instanceof RangeError ? 413 : 400);
-  }
-  const taiChi = input?.program === 'tai-chi';
-  const target = taiChi ? receiverConfiguration(env, 'TAICHI') : config;
-  if (!target) {
-    return reply({ ok: false, error: taiChi
-      ? 'Az online jelentkezés még nincs bekapcsolva. Hívj közvetlenül.'
-      : 'Az online visszahíváskérés még nincs bekapcsolva. Hívj közvetlenül.' }, 503);
-  }
   let payload;
   try {
-    payload = validate(input);
-  } catch {
-    return reply({ ok: false, error: 'Hibás vagy túl hosszú kérés.' }, 400);
+    payload = validate(await readBody(request));
+  } catch (error) {
+    return reply({ ok: false, error: 'Hibás vagy túl hosszú kérés.' }, error instanceof RangeError ? 413 : 400);
   }
   if (!payload) return reply({ ok: false, error: 'Ellenőrizd a nevedet, telefonszámodat és a hozzájárulást.' }, 400);
 
@@ -253,7 +185,7 @@ export async function handleCallbackRequest(request, env = {}, { fetcher = fetch
   try {
     // Promise.race also bounds custom fetch adapters that do not observe abort.
     await Promise.race([
-      deliverWithRetry(target, payload, fetcher, controller.signal, retryTimeoutsMs),
+      deliverWithRetry(config, payload, fetcher, controller.signal, retryTimeoutsMs),
       new Promise((_, reject) => {
         timeout = setTimeout(() => { controller.abort(); reject(new Error('timeout')); }, timeoutMs);
       }),

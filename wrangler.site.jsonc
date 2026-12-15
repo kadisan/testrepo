@@ -10,6 +10,10 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "none"
   },
+  // A Tai Chi-jelentkezések külön Workere (wrangler.tai-chi.jsonc); előbb azt kell telepíteni.
+  "services": [
+    { "binding": "TAICHI", "service": "sarkadi-tai-chi" }
+  ],
   "vars": {
     "LANDING_ENABLED": "true"
   }

@@ -3,15 +3,19 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { runInNewContext } from 'node:vm';
+import { handleTaiChiRequest } from '../src/taichi-api.js';
 import { handleCallbackRequest } from '../src/callback-api.js';
+import { handleSiteRequest } from '../scripts/site-domain-worker.mjs';
 import { taiChiPayload, taiChiDirectEnabled, taiChiThanks } from '../src/taichi-form.js';
 
 const origin = 'https://sarkadisandor.hu';
-const endpoint = origin + '/eletutak-talalkozasa/api/callback';
+const endpoint = origin + '/tai-chi/api/jelentkezes';
 const requestId = '33d9a455-a930-42d0-912d-9127080f2f44';
-const env = {
+const eletutak = {
   CALLBACK_SECRET: 'a-test-secret-at-least-thirty-two-characters-long',
   CALLBACK_WEBHOOK_URL: 'https://script.google.com/macros/s/DEPLOYMENT_ID/exec',
+};
+const env = {
   TAICHI_SECRET: 'a-separate-tai-chi-secret-of-thirty-two-plus-chars',
   TAICHI_WEBHOOK_URL: 'https://script.google.com/macros/s/TAICHI_DEPLOYMENT/exec',
 };
@@ -38,32 +42,47 @@ test('the Tai Chi form builds a clean payload without the walking questions', ()
 
 test('direct mode stays off unless explicitly enabled with a same-site endpoint', () => {
   assert.equal(taiChiDirectEnabled({}), false);
-  assert.equal(taiChiDirectEnabled({ taiChiDirect: true, callbackEndpoint: '/eletutak-talalkozasa/api/callback' }), true);
-  assert.equal(taiChiDirectEnabled({ taiChiDirect: true, callbackEndpoint: 'https://evil.invalid/x' }), false);
-  assert.equal(taiChiDirectEnabled({ taiChiDirect: true, callbackEndpoint: '//evil.invalid/x' }), false);
+  assert.equal(taiChiDirectEnabled({ taiChiDirect: true, taiChiEndpoint: '/tai-chi/api/jelentkezes' }), true);
+  assert.equal(taiChiDirectEnabled({ taiChiDirect: true, callbackEndpoint: '/eletutak-talalkozasa/api/callback' }), false, 'az Életutak címe nem tartalék');
+  assert.equal(taiChiDirectEnabled({ taiChiDirect: true, taiChiEndpoint: 'https://evil.invalid/x' }), false);
+  assert.equal(taiChiDirectEnabled({ taiChiDirect: true, taiChiEndpoint: '//evil.invalid/x' }), false);
 });
 
 test('the API forwards a valid Tai Chi sign-up and rejects bad dates or a filled trap field', async () => {
   let sent, sentTo;
   const fetcher = async (url, init) => { sentTo = url; sent = JSON.parse(init.body); return Response.json({ ok: true, requestId }); };
-  const response = await handleCallbackRequest(post(signup), env, { fetcher });
+  const response = await handleTaiChiRequest(post(signup), env, { fetcher });
   assert.equal(response.status, 200);
   assert.deepEqual(await response.json(), { ok: true, requestId });
   assert.equal(sent.program, 'tai-chi');
   assert.equal(sent.classDate, '2027-01-06');
   assert.equal(sent.secret, env.TAICHI_SECRET, 'a Tai Chi saját kulcsa');
   assert.equal(sentTo, env.TAICHI_WEBHOOK_URL, 'a Tai Chi saját fogadója, nem az Életutaké');
-  const off = await handleCallbackRequest(post(signup), { CALLBACK_SECRET: env.CALLBACK_SECRET, CALLBACK_WEBHOOK_URL: env.CALLBACK_WEBHOOK_URL },
-    { fetcher: () => assert.fail('no fallback to the Életutak receiver') });
-  assert.equal(off.status, 503);
-  const status = async e => (await handleCallbackRequest(new Request(endpoint + '?tai-chi'), e)).json();
-  assert.deepEqual(await status(env), { enabled: true });
-  assert.deepEqual(await status({ CALLBACK_SECRET: env.CALLBACK_SECRET, CALLBACK_WEBHOOK_URL: env.CALLBACK_WEBHOOK_URL }), { enabled: false });
+  const off = await handleTaiChiRequest(post(signup), eletutak, { fetcher: () => assert.fail('no fallback to the Életutak receiver') });
+  assert.equal(off.status, 503, 'az Életutak kulcsaival nem működik');
+  assert.deepEqual(await (await handleTaiChiRequest(new Request(endpoint), env)).json(), { enabled: true });
+  assert.deepEqual(await (await handleTaiChiRequest(new Request(endpoint), eletutak)).json(), { enabled: false });
+  const notTaiChi = await handleTaiChiRequest(post({ ...signup, program: 'eletutak' }), env, { fetcher: () => assert.fail('no write') });
+  assert.equal(notTaiChi.status, 400);
   for (const bad of [{ classDate: '2027-01-07' }, { classDate: '2027-02-31' }, { email: 'nem-email' }, { website: 'spam' },
     { timeChoice: 'masik', otherTime: 'x' }, { consent: false }, { timeChoice: 'barmikor' }]) {
-    const res = await handleCallbackRequest(post({ ...signup, ...bad }), env, { fetcher: () => assert.fail('no write') });
+    const res = await handleTaiChiRequest(post({ ...signup, ...bad }), env, { fetcher: () => assert.fail('no write') });
     assert.equal(res.status, 400, JSON.stringify(bad));
   }
+});
+
+test('the site sends only /tai-chi/api/jelentkezes to the separate Tai Chi Worker; Életutak keeps its own API', async () => {
+  let seen;
+  const TAICHI = { fetch: async req => { seen = new URL(req.url).pathname; return Response.json({ ok: true }); } };
+  const res = await handleSiteRequest(post(signup), { TAICHI }, { fetcher: () => assert.fail('no origin fetch') });
+  assert.equal(res.status, 200);
+  assert.equal(seen, '/tai-chi/api/jelentkezes');
+  const missing = await handleSiteRequest(post(signup), {}, { fetcher: () => assert.fail('no origin fetch') });
+  assert.equal(missing.status, 503);
+  const callback = await handleSiteRequest(new Request(origin + '/eletutak-talalkozasa/api/callback'), { TAICHI: { fetch: () => assert.fail('Életutak must not reach Tai Chi') } },
+    { fetcher: () => assert.fail('no origin fetch') });
+  assert.equal(callback.status, 200);
+  assert.equal(typeof handleCallbackRequest, 'function');
 });
 
 function harness() {
@@ -119,7 +138,7 @@ function harness() {
 
 test('the separate Tai Chi Apps Script saves sign-ups once, in its own spreadsheet, with a Tai Chi notification', () => {
   const script = harness();
-  assert.equal(script.submit(signup, env.CALLBACK_SECRET).error, 'unauthorized', 'az Életutak kulcsa itt nem érvényes');
+  assert.equal(script.submit(signup, eletutak.CALLBACK_SECRET).error, 'unauthorized', 'az Életutak kulcsa itt nem érvényes');
   const first = script.submit(signup);
   const again = script.submit(signup);
   assert.equal(first.ok, true);

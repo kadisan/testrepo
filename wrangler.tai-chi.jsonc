@@ -1,0 +1,8 @@
+// Tai Chi-jelentkezések fogadója. Külön Worker, külön titkokkal; nincs saját nyilvános címe,
+// a sarkadi-site továbbítja neki a sarkadisandor.hu/tai-chi/api/jelentkezes kéréseket.
+{
+  "name": "sarkadi-tai-chi",
+  "main": "workers/tai-chi.mjs",
+  "compatibility_date": "2026-11-16",
+  "workers_dev": false
+}

@@ -495,3 +495,7 @@ A szerző kérte, hogy a weboldal ma este élesedjen, és a Cloudflare-oldali mu
 ### 2026-12-14 — Mozdulatkép-hármas és saját Tai Chi-jelentkezés
 
 A szerző jóváhagyta a három mozdulatkép („Oldalra lépés”, „Nyitás”, „Faállás”) beépítését a „Hová juthatsz el?” bevezetője és az állomások közé. Azt kérte, hogy a Tai Chi-jelentkezés a zarándokkérdések nélkül, közvetlenül a saját fogadóba (Google-táblázat, külön „Tai Chi-jelentkezések” lap) érkezzen. Jóváhagyott új feliratok: „Jelentkezem”; „Ez még nem helyfoglalás, és nem jár fizetési kötelezettséggel.”; „Köszönöm, megkaptam a jelentkezésedet.”; „Várlak a Kesztyűgyárban: [nap], 10:30-tól, érkezés 10:15-től.”; „Megkeresem a megfelelő termet, és értesítelek, hol és hogyan gyakorolhatunk.”; a hibaüzenet „A jelentkezést most nem sikerült elküldeni. Az adataid itt maradtak, próbáld újra, vagy hívj: +36 70 316 1897.”
+
+### 2026-12-15 — Három külön alprojekt, a Cloudflare-ben is
+
+A szerző döntése: a sarkadisandor.hu három külön alprojektje az Életutak, a Tai Chi és a zarándoklat. Ennek a technikai elnevezésekben is látszania kell. A Tai Chi saját Google Apps Script-projektet és táblázatot („Tai Chi”), saját Cloudflare Workert (`sarkadi-tai-chi`) és saját címet (`/tai-chi/api/jelentkezes`) kap. Semmi Tai Chi-adat nem fut Életutak nevű útvonalon, projekten vagy szkripten át.
