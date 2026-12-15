@@ -53,7 +53,7 @@ test('the API forwards a valid Tai Chi sign-up and rejects bad dates or a filled
   const fetcher = async (url, init) => { sentTo = url; sent = JSON.parse(init.body); return Response.json({ ok: true, requestId }); };
   const response = await handleTaiChiRequest(post(signup), env, { fetcher });
   assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), { ok: true, requestId });
+  assert.deepEqual(await response.json(), { ok: true, requestId, confirmationSent: false });
   assert.equal(sent.program, 'tai-chi');
   assert.equal(sent.classDate, '2027-01-06');
   assert.equal(sent.secret, env.TAICHI_SECRET, 'a Tai Chi saját kulcsa');
@@ -278,4 +278,12 @@ test('the optional health note needs its own explicit consent, stays out of ever
   script.clock.now = Date.parse('2027-12-16T12:00:00Z');
   script.context.emlekeztetoKuldes();
   assert.equal(sheet.rows[1][13], 'Törölve (egy év után)');
+});
+
+test('the site passes on whether the confirmation e-mail really went out', async () => {
+  for (const sent of [true, false]) {
+    const fetcher = async () => Response.json({ ok: true, requestId, confirmationSent: sent });
+    const body = await (await handleTaiChiRequest(post(signup), env, { fetcher })).json();
+    assert.equal(body.confirmationSent, sent);
+  }
 });

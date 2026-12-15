@@ -212,13 +212,14 @@ export async function handleTaiChiRequest(request, env = {}, { fetcher = fetch, 
   const controller = new AbortController();
   let timeout;
   try {
-    await Promise.race([
+    const result = await Promise.race([
       deliverWithRetry(config, payload, fetcher, controller.signal, retryTimeoutsMs),
       new Promise((_, reject) => {
         timeout = setTimeout(() => { controller.abort(); reject(new Error('timeout')); }, timeoutMs);
       }),
     ]);
-    return reply({ ok: true, requestId: payload.requestId });
+    // A köszönő szöveg csak akkor említi a visszaigazoló levelet, ha az tényleg elment.
+    return reply({ ok: true, requestId: payload.requestId, confirmationSent: result?.confirmationSent === true });
   } catch (error) {
     // A fogadó rövid hibakódja (pl. unauthorized, google_login_required) a hibakereséshez;
     // adatot vagy kulcsot nem tartalmaz.
