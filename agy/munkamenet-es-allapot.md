@@ -856,3 +856,11 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - Kiadás: `.github/workflows/kiadas.yml`, a `kiadas` ágra való feltöltés indítja. A Cloudflare-token és a két Tai Chi-titok GitHub-titok, chatbe nem kerül. Sorrend: titkok ellenőrzése → tesztek → build → `sarkadi-tai-chi` + titkai → `sarkadi-site` (`TAICHI_DIRECT=1`) → éles ellenőrzés (`/tai-chi/api/jelentkezes` → `{"enabled":true}`).
 - Ellenőrzés: node 56/56, build és `package_site.py` rendben (a csomagban `taiChiDirect: true`, `taiChiEndpoint: '/tai-chi/api/jelentkezes'`).
 - Következő: a szerző felveszi a három GitHub-titkot; Claude feltölti a `kiadas` ágat; közös próbajelentkezés.
+
+### 2026-12-15 — Claude: ÉLESÍTÉS (mozdulatképek + közvetlen Tai Chi-jelentkezés)
+
+- A szerző felvette a három GitHub-titkot (`CLOUDFLARE_API_TOKEN` — a kiszivárgott „sarkadi-site élesítés.” token újragenerálva (Roll), `TAICHI_WEBHOOK_URL`, `TAICHI_SECRET`).
+- Kiadás: a `kiadas` ágra feltöltve `d45ff87`; GitHub Actions futás `49509575985`, minden lépés sikeres. Telepítve: új `sarkadi-tai-chi` Worker titkokkal, `sarkadi-site` `TAICHI_DIRECT=1`-gyel. A `sarkadi-kapcsolat` (Életutak) érintetlen.
+- Éles ellenőrzés: `/`, `/tai-chi/`, `/eletutak-talalkozasa/`, adatkezelés 200; `release-version.json`: forrás `d45ff87`, `taiChiDirect: true`; `/tai-chi/api/jelentkezes` → `{"enabled":true}`; az Életutak fogadója továbbra is `{"enabled":true}`. Böngészőben 390 és 1440 px-en: a három mozdulatkép betölt, a gomb „Jelentkezem”, nincs kilógás és JS-hiba. Valódi beküldés még nem történt.
+- Visszaállítási pont (weboldal): `wrangler rollback 9a0099a5-14b5-4e84-ba47-770baa44a501 --config wrangler.site.jsonc` (a 12-14-i verzió).
+- Következő: közös próbajelentkezés (Tai Chi-táblázat + e-mail).
