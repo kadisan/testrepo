@@ -894,3 +894,9 @@ A `01-hero-C-visszahuzas.html` figurája az új, 1200 px-es kép (forrás: `refe
 - Forrás: időzített szövegfájl a repóban (megjelenés és lejárat dátummal); a Worker a lejárat után ajánló oldalt mutat. Ez ugyanaz a rendszer, mint a Drive-on rögzített hírlevél-bejegyzés terv (5–7 napos lejárat).
 - Értesítés: a meglévő 5–10 fős e-mailes Tai Chi-feliratkozók kapnak levelet a linkkel. Ekkora listához a Tai Chi Apps Script levélküldése elég; a GoHighLevel a nagyobb (200 fős) listához kell.
 - Nyitott, később eldöntendő: az aloldal neve; a lejárat hossza; lejárat után teljesen eltűnik-e vagy archívumba kerül; a meglévő feliratkozók hozzájárulásának igazolása.
+
+## 2026-12-15 — Tai Chi-írások: látványterv és archívum-összevetés (döntésre vár)
+
+- Látványterv: `agy/weboldal/tai-chi-irasok/iras-oldal-terv.html` (egyetlen önálló fájl), három nézettel: az írás (7 napig), lejárt állapot, a levél. Képernyőképek: `kepernyokepek/`. Asztali 1366 px és mobil 390 px, vízszintes túlcsordulás és JS-hiba nincs. Az írás szövege mintaszöveg.
+- Tárhely-összevetés: `agy/weboldal/tai-chi-irasok/archivum-tarhely-osszevetes.md`. Javaslat: privát GitHub-tároló (archívum, mestermásolat) + Cloudflare Workers KV 7 napos automatikus lejárattal. Mindkettő ingyenes, kártya nem kell. Ez felváltja a parkoló ötletben szereplő „időzített szövegfájl a repóban” megoldást, mert a nyilvános repóba írásszöveg nem kerül.
+- Következő: a szerző döntése a tervről, az új feliratokról, az aloldal nevéről és a privát tároló létrehozásáról. Még nem épül, nem éles.
